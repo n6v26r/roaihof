@@ -1,0 +1,118 @@
+{
+  "id": "A09",
+  "title": "Compact, resilient records across every viewport",
+  "thesis": "Keep the accepted compact result cards, but remove breakpoint cliffs, protect long identities, make state changes understandable, and validate all four complete frontends against the same real-data edge cases. All alternatives must use the exact supplied Catppuccin Mocha/Latte tokens, with differences expressed only through layout, typography, borders and palette accent selection.",
+  "changes": [
+    {
+      "id": "A09-1",
+      "title": "Replace the 761px table cliff with width-aware record layouts",
+      "files": [
+        "src/styles/app.css",
+        "src/components/RankingTable.tsx",
+        "src/components/ResultsTable.tsx"
+      ],
+      "rationale": "Current mobile card rules end at 760px, while desktop results immediately require 900px (compact 880px) and rankings 760px before page/panel padding. At 761px and common 768px tablets the available content is smaller than those minimums. Desktop preview tables reserve 354px for fixed non-name columns, leaving long school names vulnerable inside narrow panels. This is a source-confirmed risk; no claim of an observed 761px screenshot failure.",
+      "implementation": "Establish named inline-size containers on table sections; select the existing compact card form based on the actual available table width, not solely viewport width. Use separate thresholds for result and ranking tables, allow identity cells to wrap, and reserve intrinsic widths only for ranks/scores/years. Preserve semantic table markup and all displayed fields. If container queries are not used, move table transitions high enough to cover the content width and avoid an intermediate horizontal-scroll-only mode.",
+      "mobile": "Keep existing compact horizontal metric pairs at 320px. Long Romanian schools can use extra identity lines without pushing score/place outside the card. Do not truncate identities.",
+      "acceptance": [
+        "Visual snapshots at 320, 390, 760, 761, 768, 900, 1024 and 1440 widths for schools ranking, long school detail, national scoreboard and merged Lot scoreboard.",
+        "Every viewport has document.scrollWidth <= clientWidth; identity text and score/place bounding boxes do not intersect.",
+        "At 761/768px essential values are visible without horizontally scrolling the whole page, and layout does not abruptly become less usable than 760px."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A09-2",
+      "title": "Bring the first useful records into the initial mobile viewport",
+      "files": [
+        "src/styles/app.css",
+        "src/components/FilterBar.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/components/StatGrid.tsx"
+      ],
+      "rationale": "Baseline at 390px puts the home hero bottom at 483px, then stacks three tall summary cards. School detail hero ends at 635px, person at 576px. These large preambles delay the ranking/contest content even though historical user feedback repeatedly asks for compactness.",
+      "implementation": "Use one compact three-column summary strip on home and two to four compact metric columns on entity pages depending on available width. Put search on a full-width first row with circuit and stage as a paired second row on narrow screens. Reduce panel padding and title scale with clamp while increasing heading line-height enough for diacritics. Preserve all existing facts and filters, remove duplicated medal strings where the adjacent medal cells already present the same information.",
+      "mobile": "At 320px pair the selects using minmax(0,1fr), permit selected option clipping inside the select rather than page overflow, and maintain at least 40px control height. Keep entity titles fully readable.",
+      "acceptance": [
+        "At 390x844 home shows the beginning of a ranking or contest entry without scrolling; school/person detail shows the first content section rather than only metrics.",
+        "Compare hero and first-content positions to baseline metrics; shrink dead space without reducing body text below practical reading sizes.",
+        "Screenshot a two-line and four-line school heading in both themes and verify accents are not clipped."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A09-3",
+      "title": "Make discreet source links usable without widening mobile headings",
+      "files": [
+        "src/styles/app.css",
+        "src/components/ResultsTable.tsx"
+      ],
+      "rationale": "The desktop .result-source-cell width of 70px is never cleared in mobile rules, while its link is reduced to an unpadded 12px glyph at 72% opacity. This simultaneously wastes heading space and leaves a tiny low-contrast tap target.",
+      "implementation": "Reset mobile source cell width to auto; use a 32px minimum inline target with a 14-16px visible glyph and a clear focus outline. Keep transparent borderless appearance, source beside the contest name, and no repeated Source text. Give each source anchor an explicit accessible name from source.title and keep multi-source links individually reachable.",
+      "mobile": "Ensure adjacent source targets have enough separation, wrap the source group as a whole only when needed, and keep year on the same heading row when space permits.",
+      "acceptance": [
+        "Capture a multi-source result group and a single sparse result at 320/390px.",
+        "Check source target dimensions, accessible link names and keyboard focus; activating the correct link preserves its existing destination.",
+        "Verify the historical Lot hideSource behavior remains unchanged."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A09-4",
+      "title": "Give filters readable names and a recoverable empty state",
+      "files": [
+        "src/components/FilterBar.tsx",
+        "src/components/RankingTable.tsx",
+        "src/pages/RankingPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Circuit currently has only a decorative Filter icon as its label; stage is abbreviated ST; search relies on placeholder. Empty results show only No rows for this filter. These states can look broken and are poorly described to keyboard or screen-reader users.",
+      "implementation": "Add concise accessible names Circuit, Stage and Search names or usernames. Present a compact no-match state that repeats the active query and supplies a Clear search action while preserving circuit/stage selections. Indicate the number of matches with an unobtrusive polite status after filtering. Keep filtering logic and original ranking numbers intact.",
+      "mobile": "Search stays full-width and its clear action remains reachable at 320px. Keep empty-state copy to two short lines and one action.",
+      "acceptance": [
+        "Test legal name, diacritics, judge/mlcompete username and a query with no results under both merged and specific circuit scopes.",
+        "Clearing the query restores the scoped rows and original ranks.",
+        "Keyboard can operate both selects, search and clear; no layout shift pushes the search control out of reach while typing."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A09-5",
+      "title": "Preserve orientation when navigating to entity details",
+      "files": [
+        "src/components/layout/Header.tsx",
+        "src/styles/app.css",
+        "src/lib/router.tsx"
+      ],
+      "rationale": "Header active state only matches /rankings/*; /people/*, /schools/* and /counties/* lose their section indication. Mobile nav hides every label, leaving five unfamiliar unlabeled-looking icons. Current app navigation also lacks intentional destination focus.",
+      "implementation": "Map entity routes to their parent ranking navigation section, add aria-current to the active link, and use compact visible labels with icons on mobile. Remove the duplicated sr-only nav text when an accessible name is already supplied. On route navigation, focus the main heading or main region without altering link/open-new-tab semantics; do not steal focus on filter updates.",
+      "mobile": "Use five equal-width navigation cells with concise People/Schools/Counties/Sources labels and Home for Dashboard. Let the header wrap intentionally in the tablet interval.",
+      "acceptance": [
+        "Navigate ranking -> entity -> browser Back and check section state, scroll/focus behavior and no label clipping at 320/390/761px.",
+        "Tab through navigation and theme control in both themes.",
+        "Direct loads of each canonical nested route show the same selected section as in-app navigation."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A09-6",
+      "title": "Apply Catppuccin consistently to text, medals and interaction states",
+      "files": [
+        "src/styles/themes.css",
+        "src/styles/app.css",
+        "src/lib/appearance.ts",
+        "index.html"
+      ],
+      "rationale": "The non-negotiable palette replacement affects every surface and state; using the palette alone does not ensure muted 0.58rem labels, low-opacity links, medal chips or focus rings remain legible. Old baseline colors are intentionally obsolete, so comparing only against old screenshots cannot certify the new four alternatives.",
+      "implementation": "Keep canonical Mocha/Latte variables exact and map semantic roles to them: text/subtext1 for important copy, base/mantle/crust for surfaces, selected accent for focus/active controls, yellow/overlay/peach medal distinctions reinforced by visible counts. Avoid low-opacity text and theme-independent raw colors. Preserve explicit preference, OS-following default, and legacy dark/light migration; show the theme control state accessibly.",
+      "mobile": "Use readable subdued label sizes and preserve contrast under touch layouts; differentiate active navigation by shape/border as well as color.",
+      "acceptance": [
+        "Create separately approved visual baselines for each of four variants × Mocha/Latte at 390 and 1440 widths across home, ranking, person, school, county, contest, national scoreboard, merged Lot, international scoreboard and sources.",
+        "Run 320px and 761px layout/overflow assertions across the same route types; run state screenshots for filtering, empty query, source disclosure, top-list expansion and focus.",
+        "For critical text/control states verify computed contrast; verify exact palette variables, persistence after reload and early correct theme with OS preference and legacy values.",
+        "Use the corrected /people/dedu-razvan-matei route from person-metrics.json; the first metrics.json used a stale slug and initially captured Not found."
+      ],
+      "priority": "P0"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "commit": "f6ba424",
+  "description": "Original presentation with adjusted imports; data, routing, statistics and scoreboard model remain shared.",
+  "css": {
+    "source": "src/styles/app.css",
+    "snapshot": "src/styles/classic.css",
+    "sourceSha256": "66b743b0b688e037c8eb077f4ff40af29d0dbd292f61dbb6bf9747e2173042e8",
+    "transformations": [
+      "Scope every selector to data-design=classic",
+      "Map dark/light data-theme names to mocha/latte without changing colors"
+    ]
+  },
+  "files": [
+    {
+      "source": "src/components/ExpandableRankingBlock.tsx",
+      "snapshot": "src/classic/components/ExpandableRankingBlock.tsx",
+      "sourceSha256": "60a32da2570bae3ed67755f412c640c5e250ad8b751557ac2dbb36d796a3d97c"
+    },
+    {
+      "source": "src/components/FilterBar.tsx",
+      "snapshot": "src/classic/components/FilterBar.tsx",
+      "sourceSha256": "b3622140233ac8990584a3eade10789a0aab54254af07def9852575a2d380728"
+    },
+    {
+      "source": "src/components/GroupedResultsTable.tsx",
+      "snapshot": "src/classic/components/GroupedResultsTable.tsx",
+      "sourceSha256": "2926558588547e38bbed7c58b82b08f8cddda41137ed0df7cbd503e54961efb6"
+    },
+    {
+      "source": "src/components/RankingTable.tsx",
+      "snapshot": "src/classic/components/RankingTable.tsx",
+      "sourceSha256": "f1d441c76c83a843cfacff1c5fe1f79c2f8cb8bbce9fd80588d27e8d47ae663f"
+    },
+    {
+      "source": "src/components/ResultsTable.tsx",
+      "snapshot": "src/classic/components/ResultsTable.tsx",
+      "sourceSha256": "47447810f78c5fe3c9143ad8dc8216373ad2688bc5b8ba7726d84b2d320af184"
+    },
+    {
+      "source": "src/components/SourceCoverage.tsx",
+      "snapshot": "src/classic/components/SourceCoverage.tsx",
+      "sourceSha256": "9c6df0309d397df6d7562e107d179fcafb8a6f3f66fdcb2a65988e764c72dbc5"
+    },
+    {
+      "source": "src/components/StatGrid.tsx",
+      "snapshot": "src/classic/components/StatGrid.tsx",
+      "sourceSha256": "e1aa2f05c70b86b1cc70fb8a43dfd6f9fc64826bdc18a34f588bebe7319989c0"
+    },
+    {
+      "source": "src/components/SummaryCard.tsx",
+      "snapshot": "src/classic/components/SummaryCard.tsx",
+      "sourceSha256": "7680c7f3b55e830fe05ab6052693bd39d334a733610e6d5e0303011dedf34cbe"
+    },
+    {
+      "source": "src/pages/ContestFamilyPage.tsx",
+      "snapshot": "src/classic/pages/ContestFamilyPage.tsx",
+      "sourceSha256": "b1c0a229e58694766b456da362dfa839296272e5cacb2867d9f9817097988d9c"
+    },
+    {
+      "source": "src/pages/DashboardPage.tsx",
+      "snapshot": "src/classic/pages/DashboardPage.tsx",
+      "sourceSha256": "0d5d54f4e310f18931a02d82e8f9ca4a9c508e98ba29f9c472822024b95b22bd"
+    },
+    {
+      "source": "src/pages/EntityPages.tsx",
+      "snapshot": "src/classic/pages/EntityPages.tsx",
+      "sourceSha256": "1cb3f30d4648667c0e5c502b8e704e034603ba859dfcc8e4047d1b2541066961"
+    },
+    {
+      "source": "src/pages/NotFoundPage.tsx",
+      "snapshot": "src/classic/pages/NotFoundPage.tsx",
+      "sourceSha256": "abdcb00aa3a163e35332fe743808ab60e79eed757bb6eef3e2a8584ce29bc3a4"
+    },
+    {
+      "source": "src/pages/RankingPage.tsx",
+      "snapshot": "src/classic/pages/RankingPage.tsx",
+      "sourceSha256": "6902b6df558f38f1af19db46ba8b91a5a8ca4bcd80ef65c335c3eca1ad4d22eb"
+    },
+    {
+      "source": "src/pages/ScoreboardPage.tsx",
+      "snapshot": "src/classic/pages/ScoreboardPage.tsx",
+      "sourceSha256": "a7c18830b08ace36319fd282541b12344f4db6de8a8539303d3173b57d98a4bd"
+    },
+    {
+      "source": "src/pages/SourcesPage.tsx",
+      "snapshot": "src/classic/pages/SourcesPage.tsx",
+      "sourceSha256": "aa65f4280b418f82e73888086a66f465100af6f15bc5d76765e906a9252e0817"
+    },
+    {
+      "source": "src/components/layout/EntityPage.tsx",
+      "snapshot": "src/classic/components/layout/EntityPage.tsx",
+      "sourceSha256": "a9d07f9e61b61e1df40f16d4194c17c50b17a71e956a881e8e322d6671219612"
+    },
+    {
+      "source": "src/components/layout/SectionHeader.tsx",
+      "snapshot": "src/classic/components/layout/SectionHeader.tsx",
+      "sourceSha256": "75d776d94aa193fc4c24c7fdf25bfb6ab577ff57075d9f7aed23312f5de4b79b"
+    },
+    {
+      "source": "src/components/layout/Subheading.tsx",
+      "snapshot": "src/classic/components/layout/Subheading.tsx",
+      "sourceSha256": "4ec979b454b72f99dc8841b654b29a1f72b08fb6dad0f315e261318f8d7a2819"
+    }
+  ],
+  "preserved_nonvisual_fixes": [
+    "Sources contact destination retains the current #contact anchor.",
+    "Shared scoreboard model retains the grade 7 result-link correction."
+  ]
+}

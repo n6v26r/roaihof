@@ -31,11 +31,15 @@ async function main() {
     for (const routePath of paths) {
       const route = parseRoute(routePath);
       const routeSeo = seo.seoForRoute(route, indexes, dataset, routePath);
-      await writeRouteHtml(routePath, injectRouteHtml(baseHtml, seo.renderSeoTags(routeSeo), renderRoute(routePath)));
+      await writeRouteHtml(routePath, injectRouteHtml(
+        baseHtml, seo.renderSeoTags(routeSeo), renderRoute(routePath, 'new'), renderRoute(routePath, 'classic')
+      ));
     }
 
     const notFoundSeo = seo.seoForRoute({ name: 'not-found' }, indexes, dataset, '/404');
-    await writeFile(path.join(distDir, '404.html'), injectRouteHtml(baseHtml, seo.renderSeoTags(notFoundSeo), renderRoute('/404')));
+    await writeFile(path.join(distDir, '404.html'), injectRouteHtml(
+      baseHtml, seo.renderSeoTags(notFoundSeo), renderRoute('/404', 'new'), renderRoute('/404', 'classic')
+    ));
     await writeFile(path.join(distDir, 'sitemap.xml'), renderSitemap(paths, dataset.generatedAt, seo.absoluteUrl));
     await writeFile(path.join(distDir, 'robots.txt'), renderRobots(seo.SEO_ORIGIN));
 
@@ -45,7 +49,7 @@ async function main() {
   }
 }
 
-function injectRouteHtml(html, tags, bodyHtml) {
+function injectRouteHtml(html, tags, bodyHtml, classicHtml) {
   const stripped = html
     .replace(/<title\b[^>]*>[\s\S]*?<\/title>\s*/i, '')
     .replace(/\s*<(?:meta|link)\b[^>]*data-roaihof-seo=(?:"true"|'true')[^>]*>\s*/gi, '\n')
@@ -57,10 +61,14 @@ function injectRouteHtml(html, tags, bodyHtml) {
   if (!stripped.includes('<div id="root"></div>')) {
     throw new Error('Could not find root mount point in built index.html');
   }
+  if (!stripped.includes('<template id="classic-root"></template>')) {
+    throw new Error('Could not find Classic template in built index.html');
+  }
 
   return stripped
-    .replace('</head>', `${indent(tags, '  ')}\n</head>`)
-    .replace('<div id="root"></div>', `<div id="root">${bodyHtml}</div>`);
+    .replace('</head>', () => `${indent(tags, '  ')}\n</head>`)
+    .replace('<div id="root"></div>', () => `<div id="root">${bodyHtml}</div>`)
+    .replace('<template id="classic-root"></template>', () => `<template id="classic-root">${classicHtml}</template>`);
 }
 
 async function writeRouteHtml(routePath, html) {

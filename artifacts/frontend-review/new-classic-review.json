@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-10",
+  "status": "passed",
+  "scope": "New/Classic selection, cookie persistence, anonymous theme feedback, responsive Classic restoration",
+  "default_design": "New (Ledger)",
+  "optional_design": "Classic (original dashboard and panels)",
+  "browser_review": {
+    "reviewer": "classic_design",
+    "cases": 36,
+    "viewports": [
+      1440,
+      390,
+      320
+    ],
+    "color_schemes": [
+      "mocha",
+      "latte"
+    ],
+    "findings": [],
+    "results": [
+      {
+        "scheme": "dark",
+        "width": 1440,
+        "name": "home",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 1440,
+        "name": "menu",
+        "issues": []
+      },
+      {
+        "scheme": "dark",
+        "width": 1440,
+        "name": "profile",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 1440,
+        "name": "handle-hover",
+        "link": "rgb(186, 194, 222)",
+        "label": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)"
+      },
+      {
+        "scheme": "dark",
+        "width": 1440,
+        "name": "ranking",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 1440,
+        "name": "errors",
+        "errors": []
+      },
+      {
+        "scheme": "dark",
+        "width": 390,
+        "name": "home",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 390,
+        "name": "menu",
+        "issues": []
+      },
+      {
+        "scheme": "dark",
+        "width": 390,
+        "name": "profile",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 390,
+        "name": "handle-hover",
+        "link": "rgb(186, 194, 222)",
+        "label": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)"
+      },
+      {
+        "scheme": "dark",
+        "width": 390,
+        "name": "ranking",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 390,
+        "name": "errors",
+        "errors": []
+      },
+      {
+        "scheme": "dark",
+        "width": 320,
+        "name": "home",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 320,
+        "name": "menu",
+        "issues": []
+      },
+      {
+        "scheme": "dark",
+        "width": 320,
+        "name": "profile",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 320,
+        "name": "handle-hover",
+        "link": "rgb(186, 194, 222)",
+        "label": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)"
+      },
+      {
+        "scheme": "dark",
+        "width": 320,
+        "name": "ranking",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "dark",
+        "width": 320,
+        "name": "errors",
+        "errors": []
+      },
+      {
+        "scheme": "light",
+        "width": 1440,
+        "name": "home",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 1440,
+        "name": "menu",
+        "issues": []
+      },
+      {
+        "scheme": "light",
+        "width": 1440,
+        "name": "profile",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 1440,
+        "name": "handle-hover",
+        "link": "rgb(92, 95, 119)",
+        "label": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)"
+      },
+      {
+        "scheme": "light",
+        "width": 1440,
+        "name": "ranking",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 1440,
+        "name": "errors",
+        "errors": []
+      },
+      {
+        "scheme": "light",
+        "width": 390,
+        "name": "home",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 390,
+        "name": "menu",
+        "issues": []
+      },
+      {
+        "scheme": "light",
+        "width": 390,
+        "name": "profile",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 390,
+        "name": "handle-hover",
+        "link": "rgb(92, 95, 119)",
+        "label": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)"
+      },
+      {
+        "scheme": "light",
+        "width": 390,
+        "name": "ranking",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 390,
+        "name": "errors",
+        "errors": []
+      },
+      {
+        "scheme": "light",
+        "width": 320,
+        "name": "home",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 320,
+        "name": "menu",
+        "issues": []
+      },
+      {
+        "scheme": "light",
+        "width": 320,
+        "name": "profile",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 320,
+        "name": "handle-hover",
+        "link": "rgb(92, 95, 119)",
+        "label": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)"
+      },
+      {
+        "scheme": "light",
+        "width": 320,
+        "name": "ranking",
+        "issues": [],
+        "design": "classic"
+      },
+      {
+        "scheme": "light",
+        "width": 320,
+        "name": "errors",
+        "errors": []
+      }
+    ]
+  },
+  "tests": {
+    "production_build": "passed",
+    "ui_tests_passed": 44,
+    "browser_tests_passed": 62,
+    "browser_tests_skipped": 6,
+    "frozen_screenshots": 128,
+    "backend_tests_passed": 6,
+    "backend_subcases_passed": 21,
+    "race_detector": "passed",
+    "real_redis_lua": "passed in isolated local Redis",
+    "local_api_compile": "passed",
+    "seo_routes": 430
+  },
+  "coverage": [
+    "New and Classic use the exact Catppuccin themes with Lavender accents and neutral unhovered links.",
+    "Design cookie is applied before first paint and survives reload/navigation.",
+    "Cross-tab synchronization does not write preferences back or loop.",
+    "Keyboard selection, Escape, outside dismissal and independent light/dark choice.",
+    "Classic home, ranking, person, school, contest and Sources layouts.",
+    "Menu fits 320px and vote/design controls have 44px targets.",
+    "Vote loading, explicit save, repeat/change behavior and error/retry states.",
+    "Go endpoint validates same-origin requests, browser identity and storage confirmation; Lua updates are atomic."
+  ],
+  "visual_baseline_note": "128 reviewed images passed with updates disabled. The baseline capture initially had two mobile outside-click test failures because the menu covered the chosen heading. The test now clicks exposed header padding; the final frozen run has no failures.",
+  "storage": {
+    "provider": "Upstash Redis through Vercel",
+    "resource_name": "roaihof-theme-votes",
+    "resource_id": "store_wkf5QW8IQOvbbroi",
+    "plan": "free",
+    "paid_auto_upgrade": false,
+    "region": "fra1",
+    "status": "connected and verified against real storage",
+    "connected": true,
+    "project": "roaihof",
+    "environments": [
+      "production",
+      "preview",
+      "development"
+    ],
+    "credential_variables": [
+      "KV_REST_API_URL",
+      "KV_REST_API_TOKEN"
+    ],
+    "local_credentials": "gitignored .env.local; server-only",
+    "live_storage_verified": true,
+    "production_deployed": false,
+    "deployment_note": "The new API and frontend will collect public votes after the current code is deployed to Vercel. Local collection is working now.",
+    "dashboard_url": "https://vercel.com/d/dashboard/integrations/upstash/icfg_6aPnEi9WAzELgKmc2NiKKxeo/resources/store_wkf5QW8IQOvbbroi",
+    "verification": {
+      "api_get": "passed",
+      "first_vote": "passed",
+      "repeated_vote_does_not_increment": "passed",
+      "changed_vote_moves_count": "passed",
+      "cookie_reload_recovers_vote": "passed",
+      "test_vote_cleanup": "passed; only the fresh test voter and its contribution removed atomically",
+      "real_mobile_menu": "loaded real totals; both vote buttons enabled; no browser errors",
+      "production_endpoint": "not deployed or tested"
+    }
+  },
+  "limitations": [
+    "Chromium coverage does not certify Firefox, Safari or physical-device rendering.",
+    "Automated browser regressions intercept voting requests; a separate real-Upstash API smoke check passed and removed its test voter.",
+    "Public collection requires deployment of the current code. Vercel credentials are configured for all three environments."
+  ],
+  "integration_review": {
+    "reviewer": "vote_backend",
+    "material_findings_remaining": [],
+    "resolved": "Local companion now spawns the compiled binary directly; SIGTERM/SIGINT release port 5174 and remove temporary files. Two start/stop cycles passed.",
+    "vercel_route": "Nested api/theme-vote/index.go maps to /api/theme-vote; Host-preserving Vite proxy matches same-origin validation."
+  },
+  "superseded_by": "exact-classic-review.json"
+}

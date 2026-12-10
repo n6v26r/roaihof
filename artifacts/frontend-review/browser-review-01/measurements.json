@@ -1,0 +1,608 @@
+[
+  {
+    "theme": "mocha",
+    "width": 1440,
+    "errors": [],
+    "screenshots": [
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-home.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-inline-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-appearance.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-search-empty.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-scoreboard.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-breadcrumb-hover.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-breadcrumb-focus.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-1440-profile.png"
+    ],
+    "geometry": [
+      {
+        "name": "header",
+        "overflow": false,
+        "controls": [
+          {
+            "name": "Search site",
+            "x": 1113.484375,
+            "y": 15.5,
+            "width": 118.515625,
+            "height": 44
+          },
+          {
+            "name": "Appearance",
+            "x": 1236,
+            "y": 15.5,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Switch Mocha / Latte",
+            "x": 1280,
+            "y": 15.5,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Home",
+            "x": 491.203125,
+            "y": 15.5,
+            "width": 37.765625,
+            "height": 44
+          },
+          {
+            "name": "People",
+            "x": 552.96875,
+            "y": 15.5,
+            "width": 42.734375,
+            "height": 44
+          },
+          {
+            "name": "Schools",
+            "x": 619.703125,
+            "y": 15.5,
+            "width": 47.8125,
+            "height": 44
+          },
+          {
+            "name": "Counties",
+            "x": 691.515625,
+            "y": 15.5,
+            "width": 55.234375,
+            "height": 44
+          },
+          {
+            "name": "Sources",
+            "x": 770.75,
+            "y": 15.5,
+            "width": 49.0625,
+            "height": 44
+          }
+        ]
+      },
+      {
+        "name": "breadcrumb",
+        "x": 120,
+        "y": 106,
+        "width": 53.421875,
+        "height": 44,
+        "gapToHeading": 50.3125,
+        "overflow": false,
+        "scrollWidth": 53,
+        "clientWidth": 53
+      }
+    ],
+    "clearSearchFocus": true,
+    "searchPlaceholder": {
+      "available": 486,
+      "textWidth": 177.96836853027344
+    },
+    "parentNavigation": {
+      "url": "http://127.0.0.1:5173/contests/onia",
+      "focusedMain": true,
+      "h1": "ONIA"
+    }
+  },
+  {
+    "theme": "mocha",
+    "width": 390,
+    "errors": [],
+    "screenshots": [
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-home.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-inline-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-appearance.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-search-empty.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-scoreboard.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-breadcrumb-hover.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-breadcrumb-focus.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-390-profile.png"
+    ],
+    "geometry": [
+      {
+        "name": "header",
+        "overflow": false,
+        "controls": [
+          {
+            "name": "Search site",
+            "x": 254,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Appearance",
+            "x": 294,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Switch Mocha / Latte",
+            "x": 334,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Home",
+            "x": 16,
+            "y": 52,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "name": "People",
+            "x": 86.59375,
+            "y": 52,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "name": "Schools",
+            "x": 161.796875,
+            "y": 52,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "name": "Counties",
+            "x": 241.703125,
+            "y": 52,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "name": "Sources",
+            "x": 328.5,
+            "y": 52,
+            "width": 45.5,
+            "height": 42
+          }
+        ]
+      },
+      {
+        "name": "breadcrumb",
+        "x": 16,
+        "y": 111,
+        "width": 53.421875,
+        "height": 44,
+        "gapToHeading": 50.3125,
+        "overflow": false,
+        "scrollWidth": 53,
+        "clientWidth": 53
+      }
+    ],
+    "clearSearchFocus": true,
+    "searchPlaceholder": {
+      "available": 218,
+      "textWidth": 177.96836853027344
+    },
+    "parentNavigation": {
+      "url": "http://127.0.0.1:5173/contests/onia",
+      "focusedMain": true,
+      "h1": "ONIA"
+    }
+  },
+  {
+    "theme": "mocha",
+    "width": 320,
+    "errors": [],
+    "screenshots": [
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-home.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-inline-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-appearance.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-search-empty.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-scoreboard.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-breadcrumb-hover.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-breadcrumb-focus.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/mocha-320-profile.png"
+    ],
+    "geometry": [
+      {
+        "name": "header",
+        "overflow": false,
+        "controls": [
+          {
+            "name": "Search site",
+            "x": 184,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Appearance",
+            "x": 224,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Switch Mocha / Latte",
+            "x": 264,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Home",
+            "x": 16,
+            "y": 52,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "name": "People",
+            "x": 69.09375,
+            "y": 52,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "name": "Schools",
+            "x": 126.796875,
+            "y": 52,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "name": "Counties",
+            "x": 189.203125,
+            "y": 52,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "name": "Sources",
+            "x": 258.5,
+            "y": 52,
+            "width": 45.5,
+            "height": 42
+          }
+        ]
+      },
+      {
+        "name": "breadcrumb",
+        "x": 16,
+        "y": 111,
+        "width": 53.421875,
+        "height": 44,
+        "gapToHeading": 50.3125,
+        "overflow": false,
+        "scrollWidth": 53,
+        "clientWidth": 53
+      }
+    ],
+    "clearSearchFocus": true,
+    "searchPlaceholder": {
+      "available": 148,
+      "textWidth": 177.96836853027344
+    },
+    "parentNavigation": {
+      "url": "http://127.0.0.1:5173/contests/onia",
+      "focusedMain": true,
+      "h1": "ONIA"
+    }
+  },
+  {
+    "theme": "latte",
+    "width": 1440,
+    "errors": [],
+    "screenshots": [
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-home.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-inline-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-appearance.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-search-empty.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-scoreboard.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-breadcrumb-hover.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-breadcrumb-focus.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-1440-profile.png"
+    ],
+    "geometry": [
+      {
+        "name": "header",
+        "overflow": false,
+        "controls": [
+          {
+            "name": "Search site",
+            "x": 1113.484375,
+            "y": 15.5,
+            "width": 118.515625,
+            "height": 44
+          },
+          {
+            "name": "Appearance",
+            "x": 1236,
+            "y": 15.5,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Switch Mocha / Latte",
+            "x": 1280,
+            "y": 15.5,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Home",
+            "x": 491.203125,
+            "y": 15.5,
+            "width": 37.765625,
+            "height": 44
+          },
+          {
+            "name": "People",
+            "x": 552.96875,
+            "y": 15.5,
+            "width": 42.734375,
+            "height": 44
+          },
+          {
+            "name": "Schools",
+            "x": 619.703125,
+            "y": 15.5,
+            "width": 47.8125,
+            "height": 44
+          },
+          {
+            "name": "Counties",
+            "x": 691.515625,
+            "y": 15.5,
+            "width": 55.234375,
+            "height": 44
+          },
+          {
+            "name": "Sources",
+            "x": 770.75,
+            "y": 15.5,
+            "width": 49.0625,
+            "height": 44
+          }
+        ]
+      },
+      {
+        "name": "breadcrumb",
+        "x": 120,
+        "y": 106,
+        "width": 53.421875,
+        "height": 44,
+        "gapToHeading": 50.3125,
+        "overflow": false,
+        "scrollWidth": 53,
+        "clientWidth": 53
+      }
+    ],
+    "clearSearchFocus": true,
+    "searchPlaceholder": {
+      "available": 486,
+      "textWidth": 177.96836853027344
+    },
+    "parentNavigation": {
+      "url": "http://127.0.0.1:5173/contests/onia",
+      "focusedMain": true,
+      "h1": "ONIA"
+    }
+  },
+  {
+    "theme": "latte",
+    "width": 390,
+    "errors": [],
+    "screenshots": [
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-home.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-inline-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-appearance.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-search-empty.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-scoreboard.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-breadcrumb-hover.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-breadcrumb-focus.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-390-profile.png"
+    ],
+    "geometry": [
+      {
+        "name": "header",
+        "overflow": false,
+        "controls": [
+          {
+            "name": "Search site",
+            "x": 254,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Appearance",
+            "x": 294,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Switch Mocha / Latte",
+            "x": 334,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Home",
+            "x": 16,
+            "y": 52,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "name": "People",
+            "x": 86.59375,
+            "y": 52,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "name": "Schools",
+            "x": 161.796875,
+            "y": 52,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "name": "Counties",
+            "x": 241.703125,
+            "y": 52,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "name": "Sources",
+            "x": 328.5,
+            "y": 52,
+            "width": 45.5,
+            "height": 42
+          }
+        ]
+      },
+      {
+        "name": "breadcrumb",
+        "x": 16,
+        "y": 111,
+        "width": 53.421875,
+        "height": 44,
+        "gapToHeading": 50.3125,
+        "overflow": false,
+        "scrollWidth": 53,
+        "clientWidth": 53
+      }
+    ],
+    "clearSearchFocus": true,
+    "searchPlaceholder": {
+      "available": 218,
+      "textWidth": 177.96836853027344
+    },
+    "parentNavigation": {
+      "url": "http://127.0.0.1:5173/contests/onia",
+      "focusedMain": true,
+      "h1": "ONIA"
+    }
+  },
+  {
+    "theme": "latte",
+    "width": 320,
+    "errors": [],
+    "screenshots": [
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-home.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-inline-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-appearance.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-search-empty.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-search.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-scoreboard.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-breadcrumb-hover.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-breadcrumb-focus.png",
+      "/home/razv/stuff/roaihof/artifacts/frontend-review/browser-review-01/latte-320-profile.png"
+    ],
+    "geometry": [
+      {
+        "name": "header",
+        "overflow": false,
+        "controls": [
+          {
+            "name": "Search site",
+            "x": 184,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Appearance",
+            "x": 224,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Switch Mocha / Latte",
+            "x": 264,
+            "y": 8,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "name": "Home",
+            "x": 16,
+            "y": 52,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "name": "People",
+            "x": 69.09375,
+            "y": 52,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "name": "Schools",
+            "x": 126.796875,
+            "y": 52,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "name": "Counties",
+            "x": 189.203125,
+            "y": 52,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "name": "Sources",
+            "x": 258.5,
+            "y": 52,
+            "width": 45.5,
+            "height": 42
+          }
+        ]
+      },
+      {
+        "name": "breadcrumb",
+        "x": 16,
+        "y": 111,
+        "width": 53.421875,
+        "height": 44,
+        "gapToHeading": 50.3125,
+        "overflow": false,
+        "scrollWidth": 53,
+        "clientWidth": 53
+      }
+    ],
+    "clearSearchFocus": true,
+    "searchPlaceholder": {
+      "available": 148,
+      "textWidth": 177.96836853027344
+    },
+    "parentNavigation": {
+      "url": "http://127.0.0.1:5173/contests/onia",
+      "focusedMain": true,
+      "h1": "ONIA"
+    }
+  }
+]

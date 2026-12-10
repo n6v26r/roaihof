@@ -4,7 +4,8 @@ import type { Scoreboard } from '../features/scoreboards/scoreboards';
 import type { Dataset, RankingKind, RankingRow, Result } from './types';
 
 const DEFAULT_SEO_ORIGIN = 'https://roaihof.vercel.app';
-const SOCIAL_IMAGE_PATH = '/og.png';
+const SOCIAL_IMAGE_PATH = '/og-ledger.png';
+const SOCIAL_IMAGE_ALT = 'Romanian AI Hall Of Fame — people, schools, counties and AI competitions.';
 
 export const SEO_ORIGIN = normalizeOrigin(import.meta.env.VITE_SEO_ORIGIN || DEFAULT_SEO_ORIGIN);
 
@@ -416,12 +417,15 @@ function headTagsForSeo(seo: SeoMetadata): SeoHeadTag[] {
     { tag: 'meta', property: 'og:description', content: seo.description },
     { tag: 'meta', property: 'og:url', content: seo.url },
     { tag: 'meta', property: 'og:image', content: seo.imageUrl },
+    { tag: 'meta', property: 'og:image:type', content: 'image/png' },
+    { tag: 'meta', property: 'og:image:alt', content: SOCIAL_IMAGE_ALT },
     { tag: 'meta', property: 'og:image:width', content: '1200' },
     { tag: 'meta', property: 'og:image:height', content: '630' },
     { tag: 'meta', name: 'twitter:card', content: 'summary_large_image' },
     { tag: 'meta', name: 'twitter:title', content: seo.title },
     { tag: 'meta', name: 'twitter:description', content: seo.description },
-    { tag: 'meta', name: 'twitter:image', content: seo.imageUrl }
+    { tag: 'meta', name: 'twitter:image', content: seo.imageUrl },
+    { tag: 'meta', name: 'twitter:image:alt', content: SOCIAL_IMAGE_ALT }
   ];
   if (seo.noindex) tags.unshift({ tag: 'meta', name: 'robots', content: 'noindex,follow' });
   for (const value of seo.jsonLd) {

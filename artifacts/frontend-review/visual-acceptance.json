@@ -1,0 +1,125 @@
+{
+  "status": "accepted",
+  "reviewer": "Final parent visual acceptance with four browser-review reports",
+  "design": "new",
+  "browser_reviews": [
+    "browser-review-01.json",
+    "browser-review-02.json",
+    "browser-review-03.json",
+    "browser-review-04.json",
+    "new-classic-review.json",
+    "exact-classic-review.json"
+  ],
+  "checks": {
+    "production_build": "passed",
+    "ui_tests": 44,
+    "browser_tests_passed": 62,
+    "browser_tests_skipped": 6,
+    "frozen_screenshots": 128,
+    "seo_routes": 430,
+    "protected_existing_files": "unchanged",
+    "backend_tests_passed": 6,
+    "classic_reference_pixel_matches": 42
+  },
+  "resolved_findings": [
+    "Back link: 8px gap and 44px target.",
+    "Search: one X control per field; Clear restores input focus.",
+    "320px placeholder: measured 108.9px inside 148px field in both themes.",
+    "Hover: passive dividers stay neutral, including Counties and ONIA edition rows.",
+    "Profile username labels, links and underlines keep the same muted color at rest, hover and focus.",
+    "New/Classic menu restores cookie-backed design selection without cross-tab feedback loops.",
+    "Mobile menu and Classic layouts reviewed at 320, 390 and 1440px in both color schemes.",
+    "Dropdown aligned inside viewport on each side of the original 760px breakpoint.",
+    "Added menu cannot compress the Classic brand row into navigation at 761px.",
+    "44px palette hit target preserves the original 34px visible control and header height.",
+    "Vote totals are hidden from pages; New/Classic choices use icons.",
+    "Classic restored from f6ba424 and isolated from all New design styles."
+  ],
+  "prior_implementation_reviews": [
+    "overhaul-judge-02.json",
+    "overhaul-judge-03.json",
+    "overhaul-judge-04.json"
+  ],
+  "remaining_findings": [],
+  "directly_inspected_final_images": [
+    "../../tests/visual/__screenshots__/mocha-desktop/ledger-home.png",
+    "../../tests/visual/__screenshots__/mocha-mobile/ledger-hover-counties.png",
+    "../../tests/visual/__screenshots__/latte-mobile/ledger-username-focus.png",
+    "../../tests/visual/__screenshots__/latte-desktop/ledger-national.png",
+    "../../tests/visual/__screenshots__/mocha-mobile/global-search.png",
+    "../../public/og-ledger.png",
+    "brand/favicon-dark.png",
+    "brand/favicon-light.png",
+    "../../tests/visual/__screenshots__/mocha-mobile/ledger-home.png",
+    "../../tests/visual/__screenshots__/latte-desktop/ledger-username-focus.png",
+    "../../tests/visual/__screenshots__/latte-mobile/ledger-person.png",
+    "../../tests/visual/__screenshots__/mocha-desktop/new-theme-menu.png",
+    "../../tests/visual/__screenshots__/mocha-mobile/classic-theme-menu.png",
+    "../../tests/visual/__screenshots__/latte-desktop/classic-home.png"
+  ],
+  "limitations": [
+    "Chromium coverage; no physical Safari or Firefox validation."
+  ],
+  "follow_up_reviews": {
+    "reviewers": 2,
+    "browser_report": "latest-browser-review.json",
+    "source_report": "latest-code-review.json",
+    "browser_cases": 12,
+    "browser_checks_passed": 169,
+    "open_findings": 0
+  },
+  "seo_follow_up": "Generated metadata and internal links pass for all 430 pages after the link-only grade 7 fix.",
+  "designs": [
+    "new",
+    "classic"
+  ],
+  "current_review": "exact-classic-review.json",
+  "storage_dependency": {
+    "provider": "Upstash Redis through Vercel",
+    "resource_name": "roaihof-theme-votes",
+    "resource_id": "store_wkf5QW8IQOvbbroi",
+    "plan": "free",
+    "paid_auto_upgrade": false,
+    "region": "fra1",
+    "status": "connected and verified against real storage",
+    "connected": true,
+    "project": "roaihof",
+    "environments": [
+      "production",
+      "preview",
+      "development"
+    ],
+    "credential_variables": [
+      "KV_REST_API_URL",
+      "KV_REST_API_TOKEN"
+    ],
+    "local_credentials": "gitignored .env.local; server-only",
+    "live_storage_verified": true,
+    "production_deployed": false,
+    "deployment_note": "The new API and frontend will collect public votes after the current code is deployed to Vercel. Local collection is working now.",
+    "dashboard_url": "https://vercel.com/d/dashboard/integrations/upstash/icfg_6aPnEi9WAzELgKmc2NiKKxeo/resources/store_wkf5QW8IQOvbbroi",
+    "verification": {
+      "api_get": "passed",
+      "first_vote": "passed",
+      "repeated_vote_does_not_increment": "passed",
+      "changed_vote_moves_count": "passed",
+      "cookie_reload_recovers_vote": "passed",
+      "test_vote_cleanup": "passed; only the fresh test voter and its contribution removed atomically",
+      "real_mobile_menu": "loaded real totals; both vote buttons enabled; no browser errors",
+      "production_endpoint": "not deployed or tested"
+    }
+  },
+  "previous_image_comparison": {
+    "changed_images": 80,
+    "size_changes": 0,
+    "changed_regions": "Header and profile username text only",
+    "screenshots": 88
+  },
+  "latest_image_comparison": {
+    "screenshots": 128,
+    "unchanged_new_screenshots": 88,
+    "updated_classic_and_menu_screenshots": 40,
+    "independent_classic_pixel_matches": 42,
+    "frozen_result": "passed"
+  }
+}

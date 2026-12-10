@@ -1,0 +1,57 @@
+{
+  "id": "08",
+  "title": "Four complete skins, one deterministic frontend",
+  "thesis": "Deliver four visibly distinct, site-wide alternatives through shared semantic components and a small CSS design layer. Keep the existing static render, route identities, ranking semantics, and modest dependency footprint. The current dataset has 649 results, 255 people, 102 schools, 37 counties, and 415 search entries: this warrants avoiding redundant work, not introducing virtualization or a new data architecture.",
+  "changes": [
+    {
+      "id": "A08-1",
+      "title": "Use one full-site component tree with four independently selectable design layers",
+      "files": ["src/App.tsx", "src/styles/app.css", "src/styles/themes.css", "src/components/layout/Header.tsx", "src/lib/appearance.ts"],
+      "rationale": "App already routes every page through shared Header, table, filter, and EntityPage components. Duplicating those components for four designs would duplicate 1 MB of imported dataset handling and make result presentation diverge. Four options can be genuinely different through navigation layout, panel structure, density, typography, and accent while all route types remain functional.",
+      "implementation": "Use a validated data-design attribute with four finite values and named CSS selectors. Keep the canonical Catppuccin tokens in themes.css and theme state independent from design state. Put common layout and responsive behavior in shared CSS; give each alternative a complete token/layout contract for header, hero, filters, cards, tables, entity headers, family pages, and Sources. A compact labeled selector changes only data-design, retaining the current route and filters. Example bundles: compact index with mono headings; generous editorial layout with serif headings; restrained rounded directory cards; wide desktop navigation rail with a shared compact mobile header. Do not mount four React applications or add a component library.",
+      "mobile": "Every design must explicitly resolve at 320, 390, 768, and 1440 widths; the desktop rail must collapse before it squeezes table content. Keep shared compact result rows and long-name wrapping in all four.",
+      "acceptance": "All four choices work on every existing route, preserve link destinations and displayed values, and persist across navigation. Switching designs changes presentation without a reload or lost input. Build output contains one dataset and one component tree. Exact Mocha/Latte palette values remain identical across designs.",
+      "priority": "P0"
+    },
+    {
+      "id": "A08-2",
+      "title": "Keep theme and design selection deterministic through prerender hydration",
+      "files": ["index.html", "src/main.tsx", "src/entry-server.tsx", "src/lib/appearance.ts", "src/components/layout/Header.tsx", "src/styles/themes.css"],
+      "rationale": "main.tsx hydrates prerendered markup while entry-server.tsx renders without window. Browser-only preferences used in first-render component branching would make four alternatives introduce hydration mismatches. The parent has already begun an early Catppuccin theme bootstrap; extend that safe architecture to design preference rather than branching server content.",
+      "implementation": "Apply validated theme/design attributes to document.documentElement before stylesheet paint. Keep initial React markup deterministic and render theme icons through CSS or synchronize any selected control after mount. Reuse the same default design and valid-value whitelist on server and client. Preserve OS light/dark following, stored dark/light migration to latte/mocha, storage exception handling, and system-theme updates. Preferences must not alter canonical routes, metadata, or result DOM identities.",
+      "mobile": "Test cold navigation and reload under a light OS preference with explicit Mocha and under a dark OS preference with explicit Latte, including localStorage unavailable. Avoid a tall placeholder toolbar that shifts the content after hydration.",
+      "acceptance": "Direct-load each representative nested prerendered route in every design/theme with no hydration or console errors. The first captured frame uses the selected palette. Explicit preferences survive reload; system preference follows OS until overridden. Existing SEO and route tests still pass.",
+      "priority": "P0"
+    },
+    {
+      "id": "A08-3",
+      "title": "Separate ranking aggregation from search-only filtering",
+      "files": ["src/pages/RankingPage.tsx", "src/pages/DashboardPage.tsx", "src/lib/stats.ts", "src/lib/stats.test.ts"],
+      "rationale": "Both pages memoize aggregateRanking using the entire filters object, so every query keystroke recomputes placement overrides, international stats, aggregation, and sorting. aggregateRanking already assigns ranks before its private filterRankingRows step, and existing tests require those original ranks and username annotations to remain intact. This is a concrete avoidable cost, although the present dataset is small and no latency claim should be made without measurement.",
+      "implementation": "Expose/reuse the existing query-only filter helper. Memoize the unfiltered ranked scope by kind/circuit/stage, then filter that stable array by query. Keep aggregateRanking's public behavior for callers and preserve all sorting/placement logic. Memoize dashboard searchItems by query. If optimizing searchItems, slice the first 12 matches before adding username annotations, preserving current match order. Add no debounce delay or virtualization by default.",
+      "mobile": "Exercise incremental search with Romanian diacritics and external usernames on a throttled mobile CPU. Input should remain immediately editable; clearing the input restores the same scope and original ranks.",
+      "acceptance": "Existing stats tests pass unchanged; a focused equivalence check compares query filtering against aggregateRanking for people, schools, counties, circuits, and stages. Ranked IDs, ranks, and matched usernames are identical. A browser trace confirms query changes do not rerun aggregation. Treat this as a modest optimization, not a reason to change data generation.",
+      "priority": "P2"
+    },
+    {
+      "id": "A08-4",
+      "title": "Keep one semantic table DOM and centralize the phone-to-desktop layout contract",
+      "files": ["src/components/RankingTable.tsx", "src/components/ResultsTable.tsx", "src/components/resultsTableModel.ts", "src/styles/app.css"],
+      "rationale": "RankingTable and ResultsTable already share their desktop and compact mobile presentation through CSS. Current CSS has table minimum widths of 760–900px and switches at 760px, leaving tablet widths prone to unnecessary inner scrolling. Four designs should not each invent separate desktop/mobile markup or reinterpret the display model.",
+      "implementation": "Keep one data-row tree keyed by existing IDs and reuse resultsTableModel without semantic edits. Define shared responsive table rules once, with design tokens limited to padding, rules, radius, and typography. Make container sizing and min-width:0 explicit; allow readable long-name wrapping while preserving score/place tokens and stacked Lot destinations. Use a single agreed tablet breakpoint or container-query rule based on actual available content width, especially for a navigation-rail design. Avoid a virtualization package at 255 people.",
+      "mobile": "Validate 320px and 390px compact cards, 768px and 1024px tablet layout, and narrow desktop panels. Preserve year/contest context for one-result profiles and compact stacked Lot destination cells. Touch targets can expand without making visible source icons larger.",
+      "acceptance": "No document-level horizontal overflow, clipped long names, overlapping source controls, or split numeric values. Same row IDs/content exist in every design at every viewport. Browser text search and direct crawlable links keep working. Manual review includes the smallest viewport and the narrowest desktop panel.",
+      "priority": "P1"
+    },
+    {
+      "id": "A08-5",
+      "title": "Make visual regression a repeatable matrix plus semantic parity checks",
+      "files": ["package.json", "playwright.config.ts", "tests/frontend.visual.spec.ts", "tests/frontend.behavior.spec.ts", "src/entry-server.tsx"],
+      "rationale": "@playwright/test is already installed, but package.json has no visual-test command and the repository search found no Playwright configuration. An intentional redesign cannot be validated by asserting zero pixel difference from the old UI. The parent has captured old screenshots; use them to inspect content regressions and establish deliberately reviewed new baselines for each alternative.",
+      "implementation": "Add a Playwright command with deterministic OS theme, stored preference, design, viewport, disabled motion, loaded fonts, and stable screenshot names. Capture a full representative route matrix in both palettes, with broad coverage at 390 and 1440 plus 320/768 edge cases. Verify console/hydration errors, document overflow, active route controls, and identical ranked IDs across designs. Cover username search, no-results state, Show all/Show 3, expanded Sources, single-result profile, national board, and merged Lot board. Review first-run screenshots before accepting baselines, then rerun the same snapshots.",
+      "mobile": "At least one screenshot per design/theme at 320px and 768px must include long school/contestant names, visible navigation labels, focus styles, and stacked Lot metrics. Confirm controls remain reachable with keyboard and touch-sized hit boxes.",
+      "acceptance": "A fresh production build serves direct nested routes correctly; existing UI tests and repeat visual snapshots pass. Reviewed screenshots are available for all four alternatives and both themes. Any intended pixel change is documented; no snapshot is approved solely because the baseline was regenerated.",
+      "priority": "P0"
+    }
+  ]
+}

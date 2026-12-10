@@ -1,0 +1,135 @@
+{
+  "id": "A10",
+  "title": "Find, compare, and trace",
+  "thesis": "Make the existing archive feel like one coherent set of journeys: find a person by name or username, understand the ranking scope, open a result, and trace its official source. Apply these improvements across all four working alternatives using exactly the supplied Catppuccin Mocha and Latte tokens; alternatives may vary geometry, typography, and token accent, never result semantics or canonical routes. Preserve raw score/max, original ranks, stage ordering, compact mobile result rows, source helpers, SSR/SEO, and user-authored Sources copy.",
+  "changes": [
+    {
+      "id": "A10-1",
+      "title": "Make search the primary, correctly scoped action",
+      "files": [
+        "src/components/FilterBar.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/pages/RankingPage.tsx",
+        "src/components/RankingTable.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Current FilterBar puts search after two selects and labels it only Search. Home search covers all entity types while those same filters only affect the people preview. Visitors finding a known username should immediately understand what is searched and why a result matched.",
+      "implementation": "Give the search field an explicit label and a contextual placeholder: Name or username on people ranking, Search schools/counties on those rankings, and People, schools, counties on home. Put search first visually and in DOM. On home visually separate global search from the compact ranking-scope controls placed with the People ranking section. Retain searchItems and aggregateRanking logic, original ranks, and existing @matchedUsername rendering. Keep matched username next to the name with wrapping and exact Catppuccin-token treatment; avoid introducing any result count into the idle homepage.",
+      "mobile": "Make search full width and put the two scope selects in one row below the relevant ranking heading. Preserve 44px touch targets and a readable input font to avoid browser zoom. Long legal names and @usernames must wrap without pushing rank outside the viewport.",
+      "acceptance": [
+        "At 320, 390, 768 and 1440 widths both themes show the search label and full editable field without horizontal page scroll.",
+        "Search a real judge username and a real mlcompete username: same person match and displayed original rank as baseline.",
+        "Homepage search results remain global; ranking-scope controls are visually associated only with the ranking preview.",
+        "Screenshot query state, long matched username, and diacritic-name match in all four alternatives."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A10-2",
+      "title": "Give filtered and empty states a clear recovery path",
+      "files": [
+        "src/components/FilterBar.tsx",
+        "src/pages/RankingPage.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/components/RankingTable.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Current empty states say only No rows for this filter or No search matches. Filters have no reset action; visitors can confuse an empty scope with missing people.",
+      "implementation": "Add explicitly named Circuit and Stage controls, a search-clear action shown only for a nonempty query, and Reset filters shown only when controls differ from defaultFilters. Clearing a query preserves circuit/stage; resetting restores all defaults. Put a concise live region beside the controls for result changes without announcing every table cell. Let RankingTable receive an optional empty-state action/content from the page so an empty filtered view can offer Clear search or Reset filters while keeping the table model untouched. Do not recalculate ranks or invent an archive-empty claim.",
+      "mobile": "Place recovery actions in the control strip with sufficient touch targets and space; use a single concise empty-state block rather than a tall illustration. No content shifts that move the focused field while typing.",
+      "acceptance": [
+        "Choose a narrow circuit/stage then search for a guaranteed nonexistent name; the page explains no matches and offers recovery.",
+        "Clear search preserves selected scope; Reset filters restores merged/all/empty.",
+        "Keyboard can reach every control, trigger reset, and continue typing with visible focus.",
+        "Visual snapshots cover empty home search and empty people/schools ranking in both themes for all alternatives."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A10-3",
+      "title": "Carry section context into person and scoreboard drilldowns",
+      "files": [
+        "src/components/layout/Header.tsx",
+        "src/components/layout/EntityPage.tsx",
+        "src/pages/EntityPages.tsx",
+        "src/pages/ScoreboardPage.tsx",
+        "src/pages/ContestFamilyPage.tsx",
+        "src/lib/router.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "The header marks only exact ranking-prefix routes active, so entity detail loses its parent section. Scoreboard return navigation is hidden behind a bare year chip. Visitors moving home → contest → scoreboard or people → profile need an obvious next and return step.",
+      "implementation": "Map person/school/county routes to their corresponding active nav item and set aria-current=page on applicable nav links. Keep visible short navigation labels on phones. Add one compact parent link in entity/scoreboard headings (People, Schools, Counties, or family) using existing canonical hrefs; scoreboard year metadata need not double as an unexplained return link. Keep standard anchors for hashes, external schemes, modifier clicks, targets and downloads; intercept only eligible internal route links. Focus main heading after client route navigation without disturbing native browser behavior.",
+      "mobile": "Use one compact wrap-safe parent link above the heading, not a long breadcrumb chain. Nav text should remain readable with a horizontally scrollable strip if needed, rather than icon-only ambiguity.",
+      "acceptance": [
+        "Open a person directly and confirm People is active; repeat school/county.",
+        "Home → ROAI → a Lot scoreboard has a visible route back to ROAI and browser Back works.",
+        "Ctrl/Cmd-click opens a canonical link normally; external official-source links retain their current destinations and behavior.",
+        "Capture long person/school headings at 320/390 and keyboard focus at 768 in each alternative."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A10-4",
+      "title": "Turn summary decoration into compact navigation",
+      "files": [
+        "src/components/SummaryCard.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/components/StatGrid.tsx",
+        "src/components/layout/EntityPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Homepage summary cards are inert and occupy roughly three large rows on mobile; repeated entries/nominale metadata and large entity stat blocks delay actual rankings and results. People, Schools and Counties are meaningful destinations that already exist.",
+      "implementation": "Make the three SummaryCard items real AppLinks to their ranking routes, with the whole card providing a focus/hover affordance and accessible name from visible label/count. Use one compact three-column summary row on normal phone widths or a single horizontal metric strip. Remove redundant entries/nominale metadata from the hero and retain concise archive-year context. Compress entity StatGrid layout while preserving every currently intended statistic and its precise national/Lot/international meaning; do not turn stats into new filters without a clear contract.",
+      "mobile": "Keep primary search and the first useful ranking/contest content near the initial viewport, reduce vertical margins, and keep numeric labels legible rather than shrinking tiny text. Summary links can stack only at genuinely necessary widths.",
+      "acceptance": [
+        "Each summary card can be activated by touch or keyboard and opens its corresponding canonical ranking.",
+        "At 390x844 home shows useful ranking or contest navigation without scrolling through three decorative card rows.",
+        "Long entity names plus stats neither overlap nor push horizontal overflow at 320px.",
+        "Compare top-of-page and full-page snapshots in both themes/all alternatives; no unexpected count or result-semantic changes."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A10-5",
+      "title": "Make contest editions easy to scan and traverse",
+      "files": [
+        "src/pages/ContestFamilyPage.tsx",
+        "src/pages/ScoreboardPage.tsx",
+        "src/components/layout/SectionHeader.tsx",
+        "src/features/scoreboards/scoreboards.ts",
+        "src/styles/app.css"
+      ],
+      "rationale": "Family pages already have the right family → year → scoreboard structure, but generic cards and repeated titles make grade/stage selection harder than necessary. Scoreboard context should remain explicit while drilldown feels consistent with entity navigation.",
+      "implementation": "Retain descending year and scoreboardOrder exactly. Present each year section as an aligned compact list of link rows, with scoreboard title as primary text and existing subtitle as secondary context; use a small directional affordance instead of an unexplained bare numeric code. If result count is retained, give it an accessible results label without adding dominant copy. For multi-year families add a compact year-jump navigation using real section IDs/native anchors; do not add duplicate route records or alter scoreboards. Apply the same section-title rhythm and link affordance in all four alternatives.",
+      "mobile": "Use wrapping link rows with title/grade on the left and a small directional marker on the right, no multi-column card squeeze. Make rows at least 44px high. Short year links can wrap instead of forcing the entire viewport wide.",
+      "acceptance": [
+        "Every family-year-stage/grade link still opens the exact baseline scoreboard href.",
+        "Verify National → Baraj → Lot → International order remains unchanged wherever present.",
+        "ROAI Lot merged target chips and hidden row-source policy remain untouched; ONIA class titles retain class context.",
+        "Capture oldest/newest year sections and one national, Lot, Baraj, international scoreboard in each alternative/theme."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A10-6",
+      "title": "Keep provenance available without making it dominate results",
+      "files": [
+        "src/components/ResultsTable.tsx",
+        "src/components/GroupedResultsTable.tsx",
+        "src/components/SourceCoverage.tsx",
+        "src/pages/SourcesPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "People need to validate a result with its official source, but source internals and repetitive grouped metadata are not the primary task. Historical feedback explicitly wants a discreet source icon beside contest title and grouped native disclosures on Sources.",
+      "implementation": "Keep existing result-source and official-source helper destinations intact. Give result source icons specific accessible labels and generous invisible hit area while clearing inherited fixed table-cell width in mobile card layouts. Use consistent link/focus treatment for official sources and source coverage entries. Preserve current grouped native details, URL deduplication, source IDs, TODO conditional behavior, AI disclaimer and contact copy in the dirty SourcesPage file; refine its CSS for clear disclosure hierarchy and wrap long URLs/IDs inside their container. If reducing visual density, demote repetitive counts/status text through hierarchy rather than removing provenance.",
+      "mobile": "Keep the visible source glyph discreet and adjacent to contest title with a 44px activation region that does not collide with the title. Sources summaries wrap their text, and expanded long links never widen the page.",
+      "acceptance": [
+        "Open a result source and scoreboard official-source link and verify their hrefs are unchanged.",
+        "ROAI Lot scoreboards still omit per-row sources.",
+        "Expand every provenance group at 320/390 and verify no overflow, clipped source IDs or overlapping chevron/count.",
+        "Snapshot collapsed and expanded Sources, a sparse one-result profile and a merged Lot profile for every alternative in both themes; manually review changed regions instead of treating first-run snapshot generation as proof."
+      ],
+      "priority": "P0"
+    }
+  ]
+}

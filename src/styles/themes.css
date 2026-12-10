@@ -1,0 +1,121 @@
+/* The supplied Catppuccin palettes are shared by every design. */
+:root:not([data-design="classic"]), :root:not([data-design="classic"])[data-theme="mocha"] {
+  color-scheme: dark;
+  --rosewater: #f5e0dc;
+  --flamingo: #f2cdcd;
+  --pink: #f5c2e7;
+  --mauve: #cba6f7;
+  --red: #f38ba8;
+  --maroon: #eba0ac;
+  --peach: #fab387;
+  --yellow: #f9e2af;
+  --green: #a6e3a1;
+  --teal: #94e2d5;
+  --sky: #89dceb;
+  --sapphire: #74c7ec;
+  --blue: #89b4fa;
+  --lavender: #b4befe;
+  --text: #cdd6f4;
+  --subtext1: #bac2de;
+  --subtext0: #a6adc8;
+  --overlay2: #9399b2;
+  --overlay1: #7f849c;
+  --overlay0: #6c7086;
+  --surface2: #585b70;
+  --surface1: #45475a;
+  --surface0: #313244;
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+  --inverted-text: var(--crust);
+}
+
+:root:not([data-design="classic"])[data-theme="latte"] {
+  color-scheme: light;
+  --rosewater: #dc8a78;
+  --flamingo: #dd7878;
+  --pink: #ea76cb;
+  --mauve: #8839ef;
+  --red: #d20f39;
+  --maroon: #e64553;
+  --peach: #fe640b;
+  --yellow: #df8e1d;
+  --green: #40a02b;
+  --teal: #179299;
+  --sky: #04a5e5;
+  --sapphire: #209fb5;
+  --blue: #1e66f5;
+  --lavender: #7287fd;
+  --text: #4c4f69;
+  --subtext1: #5c5f77;
+  --subtext0: #6c6f85;
+  --overlay2: #7c7f93;
+  --overlay1: #8c8fa1;
+  --overlay0: #9ca0b0;
+  --surface2: #acb0be;
+  --surface1: #bcc0cc;
+  --surface0: #ccd0da;
+  --base: #eff1f5;
+  --mantle: #e6e9ef;
+  --crust: #dce0e8;
+  --inverted-text: var(--base);
+}
+
+:root:not([data-design="classic"]) {
+  --bg: var(--base);
+  --panel: var(--base);
+  --panel-2: var(--mantle);
+  --panel-3: var(--surface0);
+  --line: var(--surface0);
+  --line-strong: var(--surface2);
+  --muted: var(--subtext0);
+  --faint: var(--subtext0);
+  --accent: var(--lavender);
+  --green-2: var(--accent);
+  --amber: var(--yellow);
+  --cyan: var(--sapphire);
+  --violet: var(--mauve);
+  --shadow: none;
+  --grid-line: transparent;
+  --grid-line-strong: transparent;
+  --header-bg: var(--base);
+  --panel-bg: var(--base);
+  --accent-bg: var(--mantle);
+  --hover-bg: var(--mantle);
+  --accent-soft-bg: var(--mantle);
+  --group-title-bg: var(--mantle);
+  --mobile-cell-bg: transparent;
+  --option-text: var(--text);
+  --option-bg: var(--base);
+  --username-judge: var(--accent);
+  --username-mlcompete: var(--accent);
+  --result-pill-text: var(--text);
+  --result-pill-bg: var(--mantle);
+  --qualification-text: var(--accent);
+  --qualification-bg: var(--mantle);
+  --gold-text: var(--yellow);
+  --gold-bg: var(--mantle);
+  --silver-text: var(--subtext1);
+  --silver-bg: var(--mantle);
+  --bronze-text: var(--peach);
+  --bronze-bg: var(--mantle);
+  --honorable-bg: var(--mantle);
+  --font-body: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: var(--font-body);
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --radius: 4px;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Preserve the supplied primitives; darker medal inks keep Latte counts readable. */
+:root:not([data-design="classic"])[data-theme="latte"] {
+  --gold-text: color-mix(in srgb, var(--yellow) 65%, black);
+  --bronze-text: color-mix(in srgb, var(--peach) 65%, black);
+}
+
+:root:not([data-design="classic"]) ::selection {
+  background: var(--surface1);
+  color: var(--text);
+}

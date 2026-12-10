@@ -1,0 +1,15 @@
+/* Medal meaning stays visible in every layout, including zero counts. */
+:root:not([data-design="classic"]) .m-gold, :root:not([data-design="classic"]) .medal-gold, :root:not([data-design="classic"]) [data-medal="gold"] { --medal-color: var(--yellow); --medal-ink: var(--gold-text); }
+:root:not([data-design="classic"]) .m-silver, :root:not([data-design="classic"]) .medal-silver, :root:not([data-design="classic"]) [data-medal="silver"] { --medal-color: var(--overlay2); --medal-ink: var(--silver-text); }
+:root:not([data-design="classic"]) .m-bronze, :root:not([data-design="classic"]) .medal-bronze, :root:not([data-design="classic"]) [data-medal="bronze"] { --medal-color: var(--peach); --medal-ink: var(--bronze-text); }
+
+:root:not([data-design="classic"])[data-design] .medal-stack b {
+  color: var(--medal-ink);
+}
+:root:not([data-design="classic"])[data-design] .medal-pill:is(.medal-gold, .medal-silver, .medal-bronze) {
+  color: var(--medal-ink);
+}
+:root:not([data-design="classic"])[data-design] .stat-card[data-medal] dt { color: var(--medal-ink); }
+:root:not([data-design="classic"])[data-design] .stat-card[data-medal] dd {
+  color: var(--medal-ink);
+}

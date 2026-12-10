@@ -1,0 +1,41 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 900
+  },
+  "before": [],
+  "after": [
+    {
+      "design": "ledger",
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "heading": "Romanian AI Hall Of Fame",
+      "pageWidth": 390,
+      "height": 986,
+      "heroBottom": 255.03125
+    },
+    {
+      "design": "ledger",
+      "name": "school",
+      "path": "/schools/school-colegiul-national-de-informatica-tudor-vianu",
+      "width": 390,
+      "heading": "Colegiul Național de Informatică \"Tudor Vianu\"",
+      "pageWidth": 390,
+      "height": 10678,
+      "heroBottom": 558.34375,
+      "firstRowHeight": 132.1875
+    },
+    {
+      "design": "ledger",
+      "name": "person",
+      "path": "/people/dedu-razvan-matei",
+      "width": 390,
+      "heading": "Dedu Răzvan-Matei",
+      "pageWidth": 390,
+      "height": 1861,
+      "heroBottom": 495.65625,
+      "firstRowHeight": 137
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Romanian AI Hall Of Fame</title>
+  <desc id="description">The roaihof directory of people, schools, counties and Romanian AI competitions, in the minimal Ledger design.</desc>
+  <rect width="1200" height="630" fill="#1e1e2e"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#cdd6f4">
+    <text x="64" y="83" font-size="32" font-weight="800" letter-spacing="-2">roaihof<tspan fill="#b4befe">.</tspan></text>
+    <path d="M64 112H1136" stroke="#313244"/>
+    <text x="64" y="218" font-size="60" font-weight="550" letter-spacing="-3">Romanian AI Hall Of Fame</text>
+    <g fill="#bac2de" font-size="12" font-weight="500" letter-spacing="1.4">
+      <text x="64" y="286">BROWSE THE RANKINGS</text>
+      <text x="784" y="286">COMPETITIONS</text>
+    </g>
+    <g fill="none" stroke="#313244">
+      <path d="M64 310H680M64 382H680M64 454H680M64 526H680"/>
+      <path d="M784 310H1136M784 354H1136M784 398H1136M784 442H1136M784 486H1136"/>
+    </g>
+    <g font-size="28" font-weight="500" letter-spacing="-.7">
+      <text x="64" y="356">People</text>
+      <text x="64" y="428">Schools</text>
+      <text x="64" y="500">Counties</text>
+    </g>
+    <g fill="none" stroke="#cdd6f4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M658 346h16m-6-6 6 6-6 6M658 418h16m-6-6 6 6-6 6M658 490h16m-6-6 6 6-6 6"/>
+      <path d="M1118 332h12m-5-5 5 5-5 5M1118 376h12m-5-5 5 5-5 5M1118 420h12m-5-5 5 5-5 5M1118 464h12m-5-5 5 5-5 5M1118 508h12m-5-5 5 5-5 5"/>
+    </g>
+    <g font-size="18" font-weight="500">
+      <text x="784" y="338">ONIA</text>
+      <text x="784" y="382">ROAI</text>
+      <text x="784" y="426">IAIO</text>
+      <text x="784" y="470">IOAI</text>
+      <text x="784" y="514">CEOAI</text>
+    </g>
+    <text x="64" y="589" fill="#bac2de" font-size="13">roaihof.vercel.app</text>
+  </g>
+</svg>

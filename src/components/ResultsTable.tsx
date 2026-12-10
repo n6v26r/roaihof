@@ -52,19 +52,19 @@ export function ResultsTable({
 
   return (
     <div className="table-shell">
-      <table className={compact ? 'data-table results-table compact-table' : 'data-table results-table'}>
+      <table aria-label="Competition results" className={compact ? 'data-table results-table compact-table' : 'data-table results-table'}>
         <thead>
           <tr>
-            {showYear ? <th>Year</th> : null}
-            {showContest ? <th>Contest</th> : null}
-            {showContestant ? <th>Contestant</th> : null}
-            {showSchool ? <th>School</th> : null}
-            {showCounty ? <th>County</th> : null}
-            {showPlace ? <th>Place</th> : null}
-            {showScore ? <th>Score</th> : null}
-            {showResult ? <th>Result</th> : null}
-            {showMedal ? <th>Medal</th> : null}
-            {showSource ? <th>Source</th> : null}
+            {showYear ? <th scope="col">Year</th> : null}
+            {showContest ? <th scope="col">Contest</th> : null}
+            {showContestant ? <th scope="col">Contestant</th> : null}
+            {showSchool ? <th scope="col">School</th> : null}
+            {showCounty ? <th scope="col">County</th> : null}
+            {showPlace ? <th scope="col">Place</th> : null}
+            {showScore ? <th scope="col">Score</th> : null}
+            {showResult ? <th scope="col">Result</th> : null}
+            {showMedal ? <th scope="col">Medal</th> : null}
+            {showSource ? <th scope="col">Source</th> : null}
           </tr>
         </thead>
         <tbody>
@@ -141,8 +141,8 @@ export function ResultsTable({
                     {sourceLinks.length > 0 ? (
                       <span className="source-link-stack">
                         {sourceLinks.map((source) => (
-                          <a href={source.url} target="_blank" rel="noreferrer" className="icon-link" title={source.title} key={source.id}>
-                            <ExternalLink size={15} />
+                          <a href={source.url} target="_blank" rel="noreferrer" className="icon-link" title={source.title} aria-label={`Source: ${source.title}`} key={source.id}>
+                            <ExternalLink size={15} aria-hidden="true" />
                           </a>
                         ))}
                       </span>

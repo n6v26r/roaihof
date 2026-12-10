@@ -1,0 +1,1560 @@
+{
+  "timestamp": "2026-12-10T16:07:55.409Z",
+  "origin": "http://127.0.0.1:5173",
+  "status": "passed",
+  "caseCount": 12,
+  "checks": 169,
+  "passed": 169,
+  "failures": [],
+  "errors": [],
+  "cases": [
+    {
+      "id": "mocha-1440-mcbun03",
+      "path": "/people/burloi-emil-andrei",
+      "theme": "mocha",
+      "width": 1440,
+      "layout": {
+        "viewport": 1440,
+        "documentWidth": 1440,
+        "bodyWidth": 1440,
+        "header": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 76,
+          "width": 1440,
+          "height": 76
+        },
+        "brand": {
+          "left": 120,
+          "right": 197.546875,
+          "top": 20.6875,
+          "bottom": 54.296875,
+          "width": 77.546875,
+          "height": 33.609375
+        },
+        "actions": {
+          "left": 1157.484375,
+          "right": 1320,
+          "top": 15.5,
+          "bottom": 59.5,
+          "width": 162.515625,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 513.203125,
+            "right": 550.96875,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 37.765625,
+            "height": 44
+          },
+          {
+            "left": 574.96875,
+            "right": 617.703125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 42.734375,
+            "height": 44
+          },
+          {
+            "left": 641.703125,
+            "right": 689.515625,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 47.8125,
+            "height": 44
+          },
+          {
+            "left": 713.515625,
+            "right": 768.75,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 55.234375,
+            "height": 44
+          },
+          {
+            "left": 792.75,
+            "right": 841.8125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 49.0625,
+            "height": 44
+          }
+        ],
+        "controls": [
+          {
+            "left": 1157.484375,
+            "right": 1276,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 118.515625,
+            "height": 44
+          },
+          {
+            "left": 1280,
+            "right": 1320,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-mocha-1440-mcbun03.png"
+    },
+    {
+      "id": "mocha-1440-Goga",
+      "path": "/people/ilie-goga-radu",
+      "theme": "mocha",
+      "width": 1440,
+      "layout": {
+        "viewport": 1440,
+        "documentWidth": 1440,
+        "bodyWidth": 1440,
+        "header": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 76,
+          "width": 1440,
+          "height": 76
+        },
+        "brand": {
+          "left": 120,
+          "right": 197.546875,
+          "top": 20.6875,
+          "bottom": 54.296875,
+          "width": 77.546875,
+          "height": 33.609375
+        },
+        "actions": {
+          "left": 1157.484375,
+          "right": 1320,
+          "top": 15.5,
+          "bottom": 59.5,
+          "width": 162.515625,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 513.203125,
+            "right": 550.96875,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 37.765625,
+            "height": 44
+          },
+          {
+            "left": 574.96875,
+            "right": 617.703125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 42.734375,
+            "height": 44
+          },
+          {
+            "left": 641.703125,
+            "right": 689.515625,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 47.8125,
+            "height": 44
+          },
+          {
+            "left": 713.515625,
+            "right": 768.75,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 55.234375,
+            "height": 44
+          },
+          {
+            "left": 792.75,
+            "right": 841.8125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 49.0625,
+            "height": 44
+          }
+        ],
+        "controls": [
+          {
+            "left": 1157.484375,
+            "right": 1276,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 118.515625,
+            "height": 44
+          },
+          {
+            "left": 1280,
+            "right": 1320,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-mocha-1440-Goga.png"
+    },
+    {
+      "id": "mocha-390-mcbun03",
+      "path": "/people/burloi-emil-andrei",
+      "theme": "mocha",
+      "width": 390,
+      "layout": {
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "header": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 95,
+          "width": 390,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 294,
+          "right": 374,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 86.59375,
+            "right": 126.21875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 161.796875,
+            "right": 206.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 241.703125,
+            "right": 292.921875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 328.5,
+            "right": 374,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 294,
+            "right": 334,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 334,
+            "right": 374,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-mocha-390-mcbun03.png"
+    },
+    {
+      "id": "mocha-390-Goga",
+      "path": "/people/ilie-goga-radu",
+      "theme": "mocha",
+      "width": 390,
+      "layout": {
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "header": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 95,
+          "width": 390,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 294,
+          "right": 374,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 86.59375,
+            "right": 126.21875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 161.796875,
+            "right": 206.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 241.703125,
+            "right": 292.921875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 328.5,
+            "right": 374,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 294,
+            "right": 334,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 334,
+            "right": 374,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-mocha-390-Goga.png"
+    },
+    {
+      "id": "mocha-320-mcbun03",
+      "path": "/people/burloi-emil-andrei",
+      "theme": "mocha",
+      "width": 320,
+      "layout": {
+        "viewport": 320,
+        "documentWidth": 320,
+        "bodyWidth": 320,
+        "header": {
+          "left": 0,
+          "right": 320,
+          "top": 0,
+          "bottom": 95,
+          "width": 320,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 224,
+          "right": 304,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 69.09375,
+            "right": 108.71875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 126.796875,
+            "right": 171.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 189.203125,
+            "right": 240.421875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 258.5,
+            "right": 304,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 224,
+            "right": 264,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 264,
+            "right": 304,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@mcbun03",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-mocha-320-mcbun03.png"
+    },
+    {
+      "id": "mocha-320-Goga",
+      "path": "/people/ilie-goga-radu",
+      "theme": "mocha",
+      "width": 320,
+      "layout": {
+        "viewport": 320,
+        "documentWidth": 320,
+        "bodyWidth": 320,
+        "header": {
+          "left": 0,
+          "right": 320,
+          "top": 0,
+          "bottom": 95,
+          "width": 320,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 224,
+          "right": 304,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 69.09375,
+            "right": 108.71875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 126.796875,
+            "right": 171.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 189.203125,
+            "right": 240.421875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 258.5,
+            "right": 304,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 224,
+            "right": 264,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 264,
+            "right": 304,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(186, 194, 222)",
+        "pill": "rgb(186, 194, 222)",
+        "link": "rgb(186, 194, 222)",
+        "underline": "rgb(186, 194, 222)",
+        "decoration": "underline",
+        "muted": "rgb(186, 194, 222)",
+        "text": "@Goga",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-mocha-320-Goga.png"
+    },
+    {
+      "id": "latte-1440-mcbun03",
+      "path": "/people/burloi-emil-andrei",
+      "theme": "latte",
+      "width": 1440,
+      "layout": {
+        "viewport": 1440,
+        "documentWidth": 1440,
+        "bodyWidth": 1440,
+        "header": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 76,
+          "width": 1440,
+          "height": 76
+        },
+        "brand": {
+          "left": 120,
+          "right": 197.546875,
+          "top": 20.6875,
+          "bottom": 54.296875,
+          "width": 77.546875,
+          "height": 33.609375
+        },
+        "actions": {
+          "left": 1157.484375,
+          "right": 1320,
+          "top": 15.5,
+          "bottom": 59.5,
+          "width": 162.515625,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 513.203125,
+            "right": 550.96875,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 37.765625,
+            "height": 44
+          },
+          {
+            "left": 574.96875,
+            "right": 617.703125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 42.734375,
+            "height": 44
+          },
+          {
+            "left": 641.703125,
+            "right": 689.515625,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 47.8125,
+            "height": 44
+          },
+          {
+            "left": 713.515625,
+            "right": 768.75,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 55.234375,
+            "height": 44
+          },
+          {
+            "left": 792.75,
+            "right": 841.8125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 49.0625,
+            "height": 44
+          }
+        ],
+        "controls": [
+          {
+            "left": 1157.484375,
+            "right": 1276,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 118.515625,
+            "height": 44
+          },
+          {
+            "left": 1280,
+            "right": 1320,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-latte-1440-mcbun03.png"
+    },
+    {
+      "id": "latte-1440-Goga",
+      "path": "/people/ilie-goga-radu",
+      "theme": "latte",
+      "width": 1440,
+      "layout": {
+        "viewport": 1440,
+        "documentWidth": 1440,
+        "bodyWidth": 1440,
+        "header": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 76,
+          "width": 1440,
+          "height": 76
+        },
+        "brand": {
+          "left": 120,
+          "right": 197.546875,
+          "top": 20.6875,
+          "bottom": 54.296875,
+          "width": 77.546875,
+          "height": 33.609375
+        },
+        "actions": {
+          "left": 1157.484375,
+          "right": 1320,
+          "top": 15.5,
+          "bottom": 59.5,
+          "width": 162.515625,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 513.203125,
+            "right": 550.96875,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 37.765625,
+            "height": 44
+          },
+          {
+            "left": 574.96875,
+            "right": 617.703125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 42.734375,
+            "height": 44
+          },
+          {
+            "left": 641.703125,
+            "right": 689.515625,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 47.8125,
+            "height": 44
+          },
+          {
+            "left": 713.515625,
+            "right": 768.75,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 55.234375,
+            "height": 44
+          },
+          {
+            "left": 792.75,
+            "right": 841.8125,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 49.0625,
+            "height": 44
+          }
+        ],
+        "controls": [
+          {
+            "left": 1157.484375,
+            "right": 1276,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 118.515625,
+            "height": 44
+          },
+          {
+            "left": 1280,
+            "right": 1320,
+            "top": 15.5,
+            "bottom": 59.5,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-latte-1440-Goga.png"
+    },
+    {
+      "id": "latte-390-mcbun03",
+      "path": "/people/burloi-emil-andrei",
+      "theme": "latte",
+      "width": 390,
+      "layout": {
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "header": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 95,
+          "width": 390,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 294,
+          "right": 374,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 86.59375,
+            "right": 126.21875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 161.796875,
+            "right": 206.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 241.703125,
+            "right": 292.921875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 328.5,
+            "right": 374,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 294,
+            "right": 334,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 334,
+            "right": 374,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-latte-390-mcbun03.png"
+    },
+    {
+      "id": "latte-390-Goga",
+      "path": "/people/ilie-goga-radu",
+      "theme": "latte",
+      "width": 390,
+      "layout": {
+        "viewport": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390,
+        "header": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 95,
+          "width": 390,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 294,
+          "right": 374,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 86.59375,
+            "right": 126.21875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 161.796875,
+            "right": 206.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 241.703125,
+            "right": 292.921875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 328.5,
+            "right": 374,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 294,
+            "right": 334,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 334,
+            "right": 374,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-latte-390-Goga.png"
+    },
+    {
+      "id": "latte-320-mcbun03",
+      "path": "/people/burloi-emil-andrei",
+      "theme": "latte",
+      "width": 320,
+      "layout": {
+        "viewport": 320,
+        "documentWidth": 320,
+        "bodyWidth": 320,
+        "header": {
+          "left": 0,
+          "right": 320,
+          "top": 0,
+          "bottom": 95,
+          "width": 320,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 224,
+          "right": 304,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 69.09375,
+            "right": 108.71875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 126.796875,
+            "right": 171.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 189.203125,
+            "right": 240.421875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 258.5,
+            "right": 304,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 224,
+            "right": 264,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 264,
+            "right": 304,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@mcbun03",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-latte-320-mcbun03.png"
+    },
+    {
+      "id": "latte-320-Goga",
+      "path": "/people/ilie-goga-radu",
+      "theme": "latte",
+      "width": 320,
+      "layout": {
+        "viewport": 320,
+        "documentWidth": 320,
+        "bodyWidth": 320,
+        "header": {
+          "left": 0,
+          "right": 320,
+          "top": 0,
+          "bottom": 95,
+          "width": 320,
+          "height": 95
+        },
+        "brand": {
+          "left": 16,
+          "right": 88.03125,
+          "top": 14.40625,
+          "bottom": 45.59375,
+          "width": 72.03125,
+          "height": 31.1875
+        },
+        "actions": {
+          "left": 224,
+          "right": 304,
+          "top": 8,
+          "bottom": 52,
+          "width": 80,
+          "height": 44
+        },
+        "navigation": [
+          {
+            "left": 16,
+            "right": 51.015625,
+            "top": 52,
+            "bottom": 94,
+            "width": 35.015625,
+            "height": 42
+          },
+          {
+            "left": 69.09375,
+            "right": 108.71875,
+            "top": 52,
+            "bottom": 94,
+            "width": 39.625,
+            "height": 42
+          },
+          {
+            "left": 126.796875,
+            "right": 171.125,
+            "top": 52,
+            "bottom": 94,
+            "width": 44.328125,
+            "height": 42
+          },
+          {
+            "left": 189.203125,
+            "right": 240.421875,
+            "top": 52,
+            "bottom": 94,
+            "width": 51.21875,
+            "height": 42
+          },
+          {
+            "left": 258.5,
+            "right": 304,
+            "top": 52,
+            "bottom": 94,
+            "width": 45.5,
+            "height": 42
+          }
+        ],
+        "controls": [
+          {
+            "left": 224,
+            "right": 264,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          },
+          {
+            "left": 264,
+            "right": 304,
+            "top": 8,
+            "bottom": 52,
+            "width": 40,
+            "height": 44
+          }
+        ]
+      },
+      "rest": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "hover": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": false
+      },
+      "focus": {
+        "label": "rgb(92, 95, 119)",
+        "pill": "rgb(92, 95, 119)",
+        "link": "rgb(92, 95, 119)",
+        "underline": "rgb(92, 95, 119)",
+        "decoration": "underline",
+        "muted": "rgb(92, 95, 119)",
+        "text": "@Goga",
+        "focused": true
+      },
+      "screenshot": "latest-browser-review/latest-latte-320-Goga.png"
+    }
+  ],
+  "screenshots": [
+    "latest-browser-review/latest-mocha-1440-mcbun03.png",
+    "latest-browser-review/latest-mocha-1440-Goga.png",
+    "latest-browser-review/latest-mocha-390-mcbun03.png",
+    "latest-browser-review/latest-mocha-390-Goga.png",
+    "latest-browser-review/latest-mocha-320-mcbun03.png",
+    "latest-browser-review/latest-mocha-320-Goga.png",
+    "latest-browser-review/latest-latte-1440-mcbun03.png",
+    "latest-browser-review/latest-latte-1440-Goga.png",
+    "latest-browser-review/latest-latte-390-mcbun03.png",
+    "latest-browser-review/latest-latte-390-Goga.png",
+    "latest-browser-review/latest-latte-320-mcbun03.png",
+    "latest-browser-review/latest-latte-320-Goga.png"
+  ],
+  "manualVisualReview": {
+    "status": "passed",
+    "screenshotsInspected": [
+      "/tmp/roaihof-review-context/latest-mocha-1440-mcbun03.png",
+      "/tmp/roaihof-review-context/latest-mocha-1440-Goga.png",
+      "/tmp/roaihof-review-context/latest-mocha-390-mcbun03.png",
+      "/tmp/roaihof-review-context/latest-mocha-390-Goga.png",
+      "/tmp/roaihof-review-context/latest-mocha-320-mcbun03.png",
+      "/tmp/roaihof-review-context/latest-mocha-320-Goga.png",
+      "/tmp/roaihof-review-context/latest-latte-1440-mcbun03.png",
+      "/tmp/roaihof-review-context/latest-latte-1440-Goga.png",
+      "/tmp/roaihof-review-context/latest-latte-390-mcbun03.png",
+      "/tmp/roaihof-review-context/latest-latte-390-Goga.png",
+      "/tmp/roaihof-review-context/latest-latte-320-mcbun03.png",
+      "/tmp/roaihof-review-context/latest-latte-320-Goga.png"
+    ],
+    "findings": [
+      "All twelve profile viewport screenshots were visually inspected; no clipping, overlap, unexpected colors, or header alignment issues were found.",
+      "Palette icon and menu are absent. Search and the sun/moon theme toggle remain aligned at 1440, 390, and 320 pixels.",
+      "Both profile handles share the mlcompete label color and matching underline; computed-color checks confirm unchanged color on hover and focus."
+    ]
+  }
+}

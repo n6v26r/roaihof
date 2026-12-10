@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-10",
+  "status": "passed",
+  "scope": "Four complete frontend alternatives sharing existing routes, data and result semantics.",
+  "designs": [
+    "ledger",
+    "editorial",
+    "studio",
+    "terminal"
+  ],
+  "themes": [
+    "mocha",
+    "latte"
+  ],
+  "build": {
+    "command": "npm run build",
+    "status": "passed",
+    "prerendered_routes": 430,
+    "note": "Existing embedded-data JavaScript chunk still triggers the Vite >500 kB advisory."
+  },
+  "ui_tests": {
+    "command": "npm run test:ui",
+    "status": "passed",
+    "files": 5,
+    "passed": 42
+  },
+  "visual_regression": {
+    "command": "CHROMIUM_PATH=/usr/bin/chromium npm run test:visual",
+    "status": "passed",
+    "mode": "Frozen baselines; no snapshot update flag in final run.",
+    "passed": 48,
+    "failed": 0,
+    "skipped": 8,
+    "skip_reason": "Duplicate edge-width cases are skipped in mobile projects; each edge width runs once per theme and design in desktop projects.",
+    "duration_seconds_approx": 102,
+    "browser": "Chromium 158.0.8127.36 Arch Linux",
+    "projects": [
+      "mocha-desktop",
+      "latte-desktop",
+      "mocha-mobile",
+      "latte-mobile"
+    ],
+    "screenshot_viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "additional_layout_widths": [
+      320,
+      761,
+      1024,
+      1280
+    ],
+    "snapshot_count": 292,
+    "max_diff_pixel_ratio": 0.001,
+    "coverage": [
+      "13 route types per design and theme",
+      "Expanded source disclosures",
+      "Search and no-match states",
+      "Original ranks retained after filtering",
+      "Competition and stage filters and reset",
+      "Top-three ranking disclosure",
+      "Merged Lot target/value records",
+      "Guest results",
+      "Internal navigation and destination focus",
+      "Accessible compact-table column headers",
+      "Keyboard skip link and appearance controls",
+      "Appearance persistence and legacy preferences",
+      "OS theme changes",
+      "All 26 canonical palette colors, inverted-text and color-scheme",
+      "No horizontal page overflow",
+      "Mobile place/score and result/medal pairing",
+      "No browser console or page errors"
+    ],
+    "baseline_policy": "Intentional redesign images were reviewed by J05, defects corrected, then compared against a frozen final set. The before-design measurements are saved separately."
+  },
+  "independent_reviews": {
+    "code": "code-review.json",
+    "visual": "visual-acceptance.json",
+    "status": "accepted",
+    "open_findings": 0
+  },
+  "protected_existing_files": {
+    "src/generated/app-data.json": {
+      "sha256": "31716d364f7803a0c8d66e3006142781855a017ed6b633cdbdbe4994bbf32f4f",
+      "unchanged": true
+    },
+    "public/data/app.json": {
+      "sha256": "31716d364f7803a0c8d66e3006142781855a017ed6b633cdbdbe4994bbf32f4f",
+      "unchanged": true
+    },
+    "src/pages/SourcesPage.tsx": {
+      "sha256": "bde6b11597e55f27f3de9c02f228a62e031e72df6d7ef987473cbfad08201d40",
+      "unchanged": true
+    }
+  },
+  "limitations": [
+    "Chromium visual baselines do not certify Firefox, Safari or physical-device rendering.",
+    "Different browser versions or system fonts can require a fresh screenshot review."
+  ],
+  "preview_server": "http://127.0.0.1:5173",
+  "comparison_gallery": "index.html",
+  "layout_measurements": "layout-metrics.json"
+}

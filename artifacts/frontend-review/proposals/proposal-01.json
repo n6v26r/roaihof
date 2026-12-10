@@ -1,0 +1,171 @@
+{
+  "id": "A01",
+  "title": "Archive: competition-first compact ledger",
+  "thesis": "Make the site read as a fast index of competitions and people. A short global shell, prominent search, vertical competition index and compact statistical strip keep useful records close to the top on every device. Use exact user-supplied Catppuccin Mocha and Latte palettes with clear rules rather than oversized bordered cards.",
+  "history_constraints": [
+    "NEW USER NON-NEGOTIABLE: every alternative uses EXACT supplied Catppuccin Mocha dark and Latte light palettes; data-theme=mocha/latte; preserve OS detection and migrate existing dark/light storage.",
+    "Retain vertical, separate contest families and edition drilldown.",
+    "Preserve all result/stat semantics and short labels, including explicit user choice Honorable.",
+    "Retain three-row top-list disclosure and the Sources disclaimer.",
+    "No backend, dependency, generated-data or dirty SourcesPage edits."
+  ],
+  "complete_site_strategy": {
+    "home": "Compact search heading, a single summary line, competition index before people preview in DOM; desktop narrow index plus wide preview.",
+    "rankings": "Short title and unified toolbar above dense ledger tables.",
+    "person_school_county": "Small breadcrumbs, readable title, related links, compact metric strip, existing top-list disclosures and results.",
+    "contest_family": "Breadcrumb and title followed by clean edition sections; national cards remain before Lot.",
+    "scoreboard": "Family return link, compact title/meta and metric strip above existing results.",
+    "sources_not_found": "Inherit the same shell, spacing, rules, links and focus treatment through CSS; keep current content untouched.",
+    "themes": "Exact supplied Catppuccin Mocha/Latte tokens only. Use blue for active navigation and links, surface borders and muted overlay text; distinguish this alternative through compact ledger layout and typography, not an off-palette color. Map legacy dark/light storage to mocha/latte and retain OS preference behavior."
+  },
+  "changes": [
+    {
+      "id": "A01-1",
+      "title": "Compact labeled shell with active section and contextual return navigation",
+      "files": [
+        "src/App.tsx",
+        "src/components/layout/Header.tsx",
+        "src/lib/router.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Current mobile nav is icon-only; entity routes lose their active ranking section, and contest/scoreboard pages lack obvious parent navigation. A short consistent shell improves wayfinding without adding prose.",
+      "implementation": "Keep five main destinations. Render text labels below icons on mobile in one 44px-minimum row; make active People/Schools/Counties include their detail paths and add aria-current. Add a skip link to the main landmark. Add a compact breadcrumb/back link above detail and family/scoreboard headings (People > current, Contests > family > scoreboard) using existing route information. Route changes focus the page heading or main landmark while preserving modifier-click behavior.",
+      "mobile": "Brand row plus single labeled navigation row; all five targets fit at 320px with 11px short labels and >=44px target height. Breadcrumbs wrap before long current-page text rather than forcing horizontal scrolling.",
+      "acceptance": [
+        "At 320, 390, 768 and 1440 widths all navigation labels and focus rings are visible.",
+        "Person, school and county routes retain correct active section; every scoreboard has a working family link.",
+        "Keyboard can skip to main; regular links, modifier-click, Back and Forward retain expected navigation.",
+        "Changing a design variant does not change dataset or route semantics."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A01-2",
+      "title": "Put the competition index and real content above decorative totals",
+      "files": [
+        "src/pages/DashboardPage.tsx",
+        "src/components/SummaryCard.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Home currently repeats raw entries/nominale and places three large summary cards ahead of the actual index; below 760px those stack vertically. This conflicts with repeated user requests for minimal useful content.",
+      "implementation": "Replace oversized hero metadata and three card blocks with short title, search controls, year coverage and one inline summary line for people/schools/counties. Remove entries and nominale display. Place the vertical competition list before people preview in DOM. At desktop use a ~320px competition column beside the wider ranking; at narrower widths stack contest index then ranking. Preserve family ordering and links.",
+      "mobile": "One summary row wraps naturally, with no 92px statistic cards. Competition index remains five compact full-width 48px-minimum links. At 390x844 first competition should appear before y=460 with at least two links visible.",
+      "acceptance": [
+        "Home has no horizontal overflow at 320px or 200% zoom.",
+        "Five contest family links remain visible and vertical; year editions remain off home.",
+        "Search results and people preview continue responding correctly to filters.",
+        "Desktop preview table has enough name width and no unnecessary empty equal-height panel."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A01-3",
+      "title": "Use one search-first compact toolbar across home and rankings",
+      "files": [
+        "src/components/FilterBar.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/pages/RankingPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Search is currently last in the DOM and controls are named by icons/ST. Consistent compact controls reduce header height and improve accessibility without changing filtering logic.",
+      "implementation": "Render search first with an explicit accessible name, then circuit/stage selectors with explicit labels. Preserve current values and option semantics. Use one grid: wide search plus two selectors on desktop, full-width search then two equal selectors on phone. Add a clear/reset button only while non-default filters are active and keep it within the toolbar.",
+      "mobile": "Search and each selector meet 44px target height. Two selectors fit at 320px using minmax(0,1fr), no placeholder truncation that hides the selected competition. Search has a short descriptive placeholder.",
+      "acceptance": [
+        "All controls have names in accessibility tree and tab in visible order.",
+        "Filtering matches baseline result IDs for the same values.",
+        "Reset restores default filters without route reload.",
+        "At 320/390 and with long selections controls remain inside the panel."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A01-4",
+      "title": "Replace large entity stat blocks with a compact semantic metric strip",
+      "files": [
+        "src/components/layout/EntityPage.tsx",
+        "src/components/StatGrid.tsx",
+        "src/pages/EntityPages.tsx",
+        "src/pages/ScoreboardPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Long school titles plus 6–7 70px+ cards can consume the mobile viewport. History specifically flags this and asks for compactness and no irrelevant stats.",
+      "implementation": "Keep statItems unchanged; render definition-list metric cells in a wrapping strip below title/meta, separating medal trio visually from participation/selection values. Use 30–38px desktop titles and 26–30px mobile titles, generous line-height for Romanian names, and modest border rules. Render related-school/county links as compact text chips with wrapping rather than tall blocks. Apply consistently to people, schools, counties and scoreboards.",
+      "mobile": "At >=390px use three metric columns; at 320px allow two if labels require it. Keep values and labels together; do not hide relevant stats or change counts. Long school names wrap by word, not letter.",
+      "acceptance": [
+        "Same stat labels/values and result row counts as baseline across all stages.",
+        "Long school and scoreboard titles do not overlap metrics or chips at 320px.",
+        "Typical person page exposes first result section in first 844px viewport.",
+        "Metric reading order and accessible definition semantics remain meaningful in both themes."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A01-5",
+      "title": "Apply a coherent ledger visual system to every route",
+      "files": [
+        "src/styles/app.css",
+        "src/components/layout/SectionHeader.tsx",
+        "src/components/RankingTable.tsx",
+        "src/components/ResultsTable.tsx",
+        "src/App.tsx",
+        "index.html"
+      ],
+      "rationale": "A working alternative should look intentionally designed beyond the home page. Existing generic classes cover every route and allow a consistent change without rewriting protected Sources content.",
+      "implementation": "Introduce variant-scoped design tokens referencing only the exact user-supplied Catppuccin Mocha/Latte palette; use blue accents, restrained surface/overlay borders, radius near 4px and no large shadows/grid texture. Use data-theme=mocha/latte with legacy dark/light storage migration and OS detection. Unify section headers, card links, tables, chips, sources details, buttons and empty states. Use compact 8/12/16/24px spacing scale and tabular numeric alignment. Preserve medal/qualification categories via approved palette colors; add text names for medal triplets via accessible labels rather than relying solely on color. Add one shared focus-visible ring across anchors, buttons, inputs, selects and summary.",
+      "mobile": "Preserve existing compact row transformation, with consistent full-row boundaries instead of nested heavy boxes. Do not shrink source/toggle targets below usable touch size. Reduce decorative padding but retain >=44px primary action targets.",
+      "acceptance": [
+        "Screenshot matrix includes home, all three rankings, person, school, county, contest family, national scoreboard, Lot scoreboard, international scoreboard, Sources closed/open and not-found.",
+        "Both light and dark palettes maintain legible text, medal distinctions and visible focus.",
+        "No clipped names/chips, unexplained card gaps, nested scrollbar collisions or inconsistent heading sizes.",
+        "Sources current text and hierarchy remain unchanged.",
+        "Every theme color resolves to the exact supplied Catppuccin palette; Mocha/Latte theme values, OS detection and dark/light migration all work."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A01-6",
+      "title": "Make top-list disclosure and long-page navigation predictable",
+      "files": [
+        "src/components/ExpandableRankingBlock.tsx",
+        "src/components/GroupedResultsTable.tsx",
+        "src/components/layout/Subheading.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "County pages can be very long and top-list expansion increases length substantially. Compact accessible disclosure plus direct section links improves navigation while respecting the established three-row default.",
+      "implementation": "Give each expandable block a stable controlled-region ID and aria-expanded/aria-controls. Keep Show all/Show 3 with concise visible wording. Add stable section IDs to existing result group headings; where at least two groups exist, a small inline section-link row can be placed above results. Keep full result data visible; links only scroll/focus, not hide or regroup. Use scroll-margin-top to account for desktop sticky header.",
+      "mobile": "Section links wrap as text actions in one/two lines with adequate touch padding; no sticky bar consuming screen height. Disclosure remains aligned with title, wrapping only when necessary.",
+      "acceptance": [
+        "Default top lists still show at most three rows and expand/collapse correctly with keyboard.",
+        "Expanded state is announced; collapsing returns focus without jumping to an unrelated section.",
+        "Section links reach unobscured headings and do not interfere with SPA route handling.",
+        "No year/contest/contestant context is removed for single-row groups."
+      ],
+      "priority": "P2"
+    }
+  ],
+  "risks": [
+    "Do not generalize old Baraj-removal history into a new data change: later sessions/current source may intentionally restore it.",
+    "Global CSS changes need checks on Sources disclosure and tablet widths, not only home screenshots.",
+    "Breadcrumb/focus work must respect prerender/SSR and not depend on window during initial render.",
+    "Compact metric and navigation labels must be validated at 320px and 200% zoom; fewer pixels should not mean smaller touch targets."
+  ],
+  "visual_validation": {
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "states": [
+      "mocha",
+      "latte",
+      "keyboard focus",
+      "filtered/empty search",
+      "top list expanded",
+      "Sources disclosure open"
+    ],
+    "comparison": "Capture baseline and new implementation at identical routes/data/viewport; inspect differences for planned hierarchy changes versus accidental clipping, overflow or lost context. Exact pixel equality is not expected for redesign; maintain new variant baselines for subsequent regressions.",
+    "functional": "Existing Vitest suite plus focused browser checks for route navigation, filters, disclosure and no console errors."
+  }
+}

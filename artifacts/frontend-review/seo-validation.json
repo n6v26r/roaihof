@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "routes_checked": 430,
+  "route_breakdown": {
+    "home": 1,
+    "rankings": 3,
+    "sources": 1,
+    "contests": 5,
+    "people": 255,
+    "schools": 102,
+    "counties": 37,
+    "scoreboards": 26
+  },
+  "json_ld_blocks": 860,
+  "json_ld_types": {
+    "WebSite": 1,
+    "Dataset": 2,
+    "BreadcrumbList": 429,
+    "ItemList": 34,
+    "ProfilePage": 255,
+    "EducationalOrganization": 102,
+    "AdministrativeArea": 37
+  },
+  "build_assets_checked": [
+    "/assets/index-DI-eSjGz.js",
+    "/assets/index-DkCcnc93.css",
+    "/favicon.svg"
+  ],
+  "duplicate_titles": {},
+  "errors": [],
+  "links_examined": 27449,
+  "scope": "Local production build; external destinations, deployment and search-engine indexing not checked.",
+  "internal_links_valid": true,
+  "routes": 430,
+  "canonical_urls_match_sitemap": true,
+  "social_image": "/og-ledger.png",
+  "dimensions": [
+    1200,
+    630
+  ],
+  "unique_social_tags_and_alt_text": true,
+  "favicon": "/favicon.svg?v=ledger",
+  "missing_route_noindex": true,
+  "fixed_issue": "ROAI 2025 grade 7 guest links now target the existing national ranking on all four affected pages.",
+  "internal_and_external_links_checked": 27449,
+  "classic_prerender": "Each inert Classic template has exactly one h1; default active content also has exactly one h1. Templates are removed before hydration."
+}

@@ -69,6 +69,7 @@ const contestScoreboardIds: Record<string, string> = {
   'roai-2026-baraj': 'roai-2026-baraj',
   'roai-2026-lot-ceoai': 'roai-2026-lot',
   'roai-2026-lot-iaio': 'roai-2026-lot',
+  'roai-2025-national-clasa-7': 'roai-2025-national-ranking',
   'roai-2025-national-clasa-9': 'roai-2025-clasa-9',
   'roai-2025-national-clasa-10': 'roai-2025-clasa-10',
   'roai-2025-national-clasa-11': 'roai-2025-clasa-11',

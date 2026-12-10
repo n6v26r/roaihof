@@ -1,0 +1,64 @@
+/* One interaction palette, applied after every layout's structural styles. */
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(a, button, summary, select) {
+  text-decoration-color: var(--accent);
+}
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell a, :root:not([data-design="classic"])[data-design][data-theme] .app-shell a :is(strong, svg, code) {
+  color: var(--text);
+}
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(a, button, summary, select):is(:hover, :focus-visible), :root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(a, button, summary):is(:hover, :focus-visible) :is(strong, svg, code) {
+  color: var(--accent);
+}
+
+/* Link metadata can stay muted; the name, icon and underline identify the action. */
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(a, button, summary) :is(span, small) {
+  text-decoration-color: var(--accent);
+}
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(a, button, summary, input, select):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(input[type="radio"], input[type="checkbox"]) {
+  accent-color: var(--accent);
+}
+
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(.field, .directory-search, .search-dialog-field):focus-within {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(.field, .directory-search, .search-dialog-field) :is(input, select):focus-visible {
+  outline: none;
+}
+:root:not([data-design="classic"])[data-design][data-theme] .app-shell :is(.field, .directory-search, .search-dialog-field):focus-within > svg {
+  color: var(--accent);
+}
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell .nav-link:is(.active, [aria-current="page"]) {
+  border-bottom-color: var(--accent);
+}
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell :is(.medal-honorable, .result-qualification, .result-guest) {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Hovering a row must not recolor the rule that separates it from its neighbor. */
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell .scoreboard-card:is(:hover, :focus-visible) {
+  border-color: var(--line);
+}
+
+/* The active navigation underline carries the accent; its other edges stay neutral. */
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell .nav-link:hover {
+  border-color: var(--line);
+  border-bottom-color: transparent;
+}
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell .nav-link:is(.active, [aria-current="page"]) {
+  border-color: var(--line);
+  border-bottom-color: var(--accent);
+}
+
+/* Profile handles keep the label's muted ink, including on hover and focus. */
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell .username-pill:is(.mlcompete, .judge) {
+  color: var(--muted);
+}
+:root:not([data-design="classic"])[data-design="ledger"][data-theme] .app-shell .username-pill:is(.mlcompete, .judge) a {
+  color: inherit;
+  text-decoration-color: currentColor;
+}

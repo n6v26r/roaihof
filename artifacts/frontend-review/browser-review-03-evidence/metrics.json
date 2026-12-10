@@ -1,0 +1,1303 @@
+{
+  "captures": [
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-home.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-schools",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-schools.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-contest",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-contest.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 73.125,
+          "height": 44,
+          "top": 94,
+          "right": 305.125,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Contests"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-onia-backlink",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-onia-backlink.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 53.421875,
+          "height": 44,
+          "top": 94,
+          "right": 285.421875,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "ONIA"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-filtered",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-filtered.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-global-search",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-global-search.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-person",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-person.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 62.046875,
+          "height": 44,
+          "top": 94,
+          "right": 294.046875,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "People"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-school",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-school.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 66.828125,
+          "height": 44,
+          "top": 94,
+          "right": 298.828125,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-menu",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-menu.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 66.828125,
+          "height": 44,
+          "top": 94,
+          "right": 298.828125,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-sources-open",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-sources-open.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "height": 1000,
+      "name": "journal-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-journal-home.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-home.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-schools",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-schools.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-contest",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-contest.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 73.125,
+          "height": 44,
+          "top": 74,
+          "right": 93.125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Contests"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-onia-backlink",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-onia-backlink.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 53.421875,
+          "height": 44,
+          "top": 74,
+          "right": 73.421875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "ONIA"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-filtered",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-filtered.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-global-search",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-global-search.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-person",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-person.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 62.046875,
+          "height": 44,
+          "top": 74,
+          "right": 82.046875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "People"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-school",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-school.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-menu",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-menu.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "studio-sources-open",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-sources-open.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "height": 844,
+      "name": "journal-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-390-journal-home.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-home.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-schools",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-schools.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-contest",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-contest.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 73.125,
+          "height": 44,
+          "top": 74,
+          "right": 93.125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Contests"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-onia-backlink",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-onia-backlink.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 53.421875,
+          "height": 44,
+          "top": 74,
+          "right": 73.421875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "ONIA"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-filtered",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-filtered.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-global-search",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-global-search.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-person",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-person.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 62.046875,
+          "height": 44,
+          "top": 74,
+          "right": 82.046875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "People"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-school",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-school.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-menu",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-menu.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "studio-sources-open",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-sources-open.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "height": 844,
+      "name": "journal-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/mocha-320-journal-home.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-home.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-schools",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-schools.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-contest",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-contest.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 73.125,
+          "height": 44,
+          "top": 94,
+          "right": 305.125,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Contests"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-onia-backlink",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-onia-backlink.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 53.421875,
+          "height": 44,
+          "top": 94,
+          "right": 285.421875,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "ONIA"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-filtered",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-filtered.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-global-search",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-global-search.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-person",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-person.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 62.046875,
+          "height": 44,
+          "top": 94,
+          "right": 294.046875,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "People"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-school",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-school.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 66.828125,
+          "height": 44,
+          "top": 94,
+          "right": 298.828125,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-menu",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-menu.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 232,
+          "y": 94,
+          "width": 66.828125,
+          "height": 44,
+          "top": 94,
+          "right": 298.828125,
+          "bottom": 138,
+          "left": 232
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "studio-sources-open",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-studio-sources-open.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "height": 1000,
+      "name": "journal-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-1440-journal-home.png",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-home.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-schools",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-schools.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-contest",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-contest.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 73.125,
+          "height": 44,
+          "top": 74,
+          "right": 93.125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Contests"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-onia-backlink",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-onia-backlink.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 53.421875,
+          "height": 44,
+          "top": 74,
+          "right": 73.421875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "ONIA"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-filtered",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-filtered.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-global-search",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-global-search.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-person",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-person.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 62.046875,
+          "height": 44,
+          "top": 74,
+          "right": 82.046875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "People"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-school",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-school.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-menu",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-menu.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "studio-sources-open",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-studio-sources-open.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "height": 844,
+      "name": "journal-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-390-journal-home.png",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-home.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-schools",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-schools.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-contest",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-contest.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 73.125,
+          "height": 44,
+          "top": 74,
+          "right": 93.125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Contests"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-onia-backlink",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-onia-backlink.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 53.421875,
+          "height": 44,
+          "top": 74,
+          "right": 73.421875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "ONIA"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-filtered",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-filtered.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-global-search",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-global-search.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-person",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-person.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 62.046875,
+          "height": 44,
+          "top": 74,
+          "right": 82.046875,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "People"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-school",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-school.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-menu",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-menu.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": {
+        "box": {
+          "x": 20,
+          "y": 74,
+          "width": 66.828125,
+          "height": 44,
+          "top": 74,
+          "right": 86.828125,
+          "bottom": 118,
+          "left": 20
+        },
+        "display": "inline-flex",
+        "gap": "8px",
+        "label": "Schools"
+      }
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "studio-sources-open",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-studio-sources-open.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "height": 844,
+      "name": "journal-home",
+      "path": "artifacts/frontend-review/browser-review-03-evidence/latte-320-journal-home.png",
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "overflow": [],
+      "trail": null
+    }
+  ],
+  "errors": [],
+  "interactions": [
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "action": "Studio Schools click then ArrowRight",
+      "selected": "Counties\n37"
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "action": "ONIA parent link",
+      "path": "/contests/onia"
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "action": "Filter ROAI/Lot/query then reset",
+      "query": "",
+      "competition": "merged"
+    },
+    {
+      "theme": "mocha",
+      "width": 1440,
+      "action": "Journal competition, parent, then first person",
+      "path": "/people/petrean-roland"
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "action": "Studio Schools click then ArrowRight",
+      "selected": "Counties\n37"
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "action": "ONIA parent link",
+      "path": "/contests/onia"
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "action": "Filter ROAI/Lot/query then reset",
+      "query": "",
+      "competition": "merged"
+    },
+    {
+      "theme": "mocha",
+      "width": 390,
+      "action": "Journal competition, parent, then first person",
+      "path": "/people/petrean-roland"
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "action": "Studio Schools click then ArrowRight",
+      "selected": "Counties\n37"
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "action": "ONIA parent link",
+      "path": "/contests/onia"
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "action": "Filter ROAI/Lot/query then reset",
+      "query": "",
+      "competition": "merged"
+    },
+    {
+      "theme": "mocha",
+      "width": 320,
+      "action": "Journal competition, parent, then first person",
+      "path": "/people/petrean-roland"
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "action": "Studio Schools click then ArrowRight",
+      "selected": "Counties\n37"
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "action": "ONIA parent link",
+      "path": "/contests/onia"
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "action": "Filter ROAI/Lot/query then reset",
+      "query": "",
+      "competition": "merged"
+    },
+    {
+      "theme": "latte",
+      "width": 1440,
+      "action": "Journal competition, parent, then first person",
+      "path": "/people/petrean-roland"
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "action": "Studio Schools click then ArrowRight",
+      "selected": "Counties\n37"
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "action": "ONIA parent link",
+      "path": "/contests/onia"
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "action": "Filter ROAI/Lot/query then reset",
+      "query": "",
+      "competition": "merged"
+    },
+    {
+      "theme": "latte",
+      "width": 390,
+      "action": "Journal competition, parent, then first person",
+      "path": "/people/petrean-roland"
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "action": "Studio Schools click then ArrowRight",
+      "selected": "Counties\n37"
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "action": "ONIA parent link",
+      "path": "/contests/onia"
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "action": "Filter ROAI/Lot/query then reset",
+      "query": "",
+      "competition": "merged"
+    },
+    {
+      "theme": "latte",
+      "width": 320,
+      "action": "Journal competition, parent, then first person",
+      "path": "/people/petrean-roland"
+    }
+  ]
+}

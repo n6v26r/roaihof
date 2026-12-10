@@ -1,0 +1,14 @@
+{
+  "session_count": 41,
+  "scope": "Frontend redesign, theme preferences, and explicitly requested anonymous theme voting. Existing data and Sources edits preserved.",
+  "requirements": [
+    "Minimal, consistent Ledger design with mobile compatibility.",
+    "New uses exact Catppuccin Mocha and Latte palettes with lavender accents and neutral unhovered links.",
+    "Classic preserves the previous committed design and its original colors.",
+    "Preserve ranking, guest, Baraj, Lot, source, and SEO semantics.",
+    "Persist design preference in a cookie; collect anonymous changeable votes without displaying totals.",
+    "Validate visual regressions, keyboard interaction, navigation, and stable theme initialization across viewports."
+  ],
+  "review_history": "Ten frontend proposals and five judges informed four working alternatives; Ledger was selected for the final New design.",
+  "privacy": "Session transcripts, identifiers, paths, and detailed historical summaries are excluded from this public artifact."
+}

@@ -1,0 +1,40 @@
+.classic-brand { display: none; }
+:root[data-design="classic"] .brand-wordmark { display: none; }
+:root[data-design="classic"] .classic-brand { display: contents; }
+:root[data-design="classic"] .header-actions { display: flex; align-items: center; gap: 10px; }
+/* Only the newly added controls use these aliases; original Classic CSS is unchanged. */
+:root[data-design="classic"] .theme-menu { --base: var(--panel); --mantle: var(--panel-2); --surface1: var(--line); --crust: var(--bg); width: 34px; height: 34px; flex: 0 0 auto; }
+/* A 44px hit area around the original 34px control keeps the header geometry intact. */
+:root[data-design="classic"] .design-toggle { position: absolute; left: -5px; top: -5px; width: 44px; height: 44px; min-height: 44px; border: 0; border-radius: 0; background: transparent; isolation: isolate; }
+:root[data-design="classic"] .design-toggle::before { content: ''; position: absolute; inset: 5px; z-index: -1; border: 1px solid var(--line); background: var(--panel); }
+:root[data-design="classic"] .design-toggle:hover { color: var(--green-2); }
+:root[data-design="classic"] .design-toggle:is(:hover, [aria-expanded="true"])::before { border-color: var(--line-strong); background: var(--panel-2); }
+:root[data-design="classic"] .page-main:focus { outline: none; }
+:root[data-design="classic"] .skip-link { position: fixed; top: 8px; left: 12px; z-index: 100; transform: translateY(-160%); padding: 10px 16px; background: var(--panel); color: var(--text); border: 2px solid var(--green); }
+:root[data-design="classic"] .skip-link:focus { transform: none; }
+.theme-menu { position: relative; }
+.design-toggle { display: grid; place-items: center; width: 40px; min-height: 44px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: var(--muted); cursor: pointer; }
+.design-toggle:hover, .design-toggle[aria-expanded="true"] { background: var(--mantle); color: var(--accent); }
+.theme-menu-panel { position: absolute; z-index: 60; top: calc(100% + 10px); right: 0; width: 292px; max-width: calc(100vw - 32px); max-height: calc(100dvh - 82px); overflow-y: auto; overscroll-behavior: contain; padding: 20px; border: 1px solid var(--surface1); border-radius: 6px; background: var(--base); color: var(--text); box-shadow: 0 12px 32px color-mix(in srgb, var(--crust) 25%, transparent); }
+.design-options { min-width: 0; margin: 0; padding: 0; border: 0; }
+.design-options legend { margin-bottom: 12px; padding: 0; font-size: .85rem; font-weight: 600; }
+.design-options-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.design-option { position: relative; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); cursor: pointer; font-size: .85rem; }
+.design-option:has(input:checked) { border-color: var(--accent); }
+.design-option:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+.design-option input { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.design-option svg { flex-shrink: 0; }
+.theme-vote { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.theme-vote > p { margin: 0; font-size: .82rem; line-height: 1.5; }
+.theme-vote-actions { display: flex; gap: 8px; margin: 12px 0; }
+.theme-vote-actions button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 80px; min-height: 44px; padding: 8px 12px; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 3px; }
+.theme-vote-actions button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--mantle); }
+.theme-vote-actions button:disabled { opacity: .5; cursor: default; }
+.theme-vote .theme-vote-status { color: var(--muted); font-size: .75rem; min-height: 2.25em; }
+.theme-vote-retry { min-height: 36px; padding: 0; border: 0; color: var(--text); background: transparent; font-size: .8rem; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) { .theme-menu-panel { right: -44px; } }
+@media (max-width: 760px) { :root[data-design="classic"] .theme-menu-panel { left: auto; right: -44px; } }
+@media (min-width: 761px) {
+  :root[data-design="classic"] .brand-row { min-width: 298px; }
+  :root[data-design="classic"] .theme-menu-panel { left: 0; right: auto; }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "scheme": "dark",
+    "placeholder": "Search archive",
+    "textWidth": 108.91220092773438,
+    "inputWidth": 148,
+    "fits": true
+  },
+  {
+    "scheme": "light",
+    "placeholder": "Search archive",
+    "textWidth": 108.91220092773438,
+    "inputWidth": 148,
+    "fits": true
+  }
+]

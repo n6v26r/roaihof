@@ -1,0 +1,234 @@
+{
+  "reviewer": "browser_reviewer_03",
+  "reviewed_on": "2026-12-10",
+  "status": "archived_after_user_selected_ledger_only",
+  "ownership_disclosure": "I implemented StudioHome.tsx and studio.css earlier in this task. Studio observations are a disclosed implementation-owner review. I did not implement Journal.",
+  "source_edits_during_this_review": [],
+  "target": "http://127.0.0.1:5173",
+  "requested_scope": {
+    "designs": [
+      "studio",
+      "editorial"
+    ],
+    "widths": [
+      1440,
+      390,
+      320
+    ],
+    "themes": [
+      "mocha",
+      "latte"
+    ],
+    "studio_routes": [
+      "home",
+      "People ranking",
+      "ONIA family",
+      "ONIA national scoreboard",
+      "person",
+      "school",
+      "Sources"
+    ],
+    "journal_routes": [
+      "home",
+      "ONIA family via card",
+      "person via honor roll"
+    ]
+  },
+  "performed_scope": {
+    "captured_states": 66,
+    "interaction_checkpoints": 24,
+    "geometry_checked_states": 66,
+    "visually_inspected_states": 23,
+    "visual_review_detail": "Inspected all eleven captured Studio/Journal states at 320px and 390px in Mocha through contact sheets, plus the full 1440px Mocha ONIA scoreboard. Also opened individual person and global-search images for detail. Latte and other desktop states were captured and geometry-checked; their manual image review was stopped when the user selected Ledger only.",
+    "interactions": [
+      "Click Studio Schools tab, then ArrowRight to Counties.",
+      "Open ONIA competition and national scoreboard, then activate the ONIA parent link.",
+      "Navigate to People, choose ROAI/Lot filters, search username query \"razv\", then reset filters.",
+      "Open global search, enter \"razv\", and open Dedu R\u0103zvan-Matei.",
+      "Navigate to Schools and open the long Tudor Vianu school identity.",
+      "Open Appearance and dismiss with Escape.",
+      "Open Sources and expand its first provenance group.",
+      "Open Journal ONIA competition, return through its parent link, then open the first honor-roll person."
+    ],
+    "scope_change": "The parent relayed the latest user request to retain Ledger only and remove other designs. Further Studio/Journal inspection stopped immediately."
+  },
+  "findings": [
+    {
+      "id": "BR03-01",
+      "severity": "minor",
+      "scope": "shared global search dialog",
+      "status": "resolved_by_parent_css",
+      "finding": "A filled global search field showed two adjacent X glyphs: Chromium native search cancel and the explicit Close search button. This looked cramped and made the two nearby actions visually ambiguous at 320px and 390px.",
+      "evidence": [
+        "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-global-search.png",
+        "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-global-search.png"
+      ],
+      "proposed_fix": "Suppress the native search cancel button only inside .search-dialog-field, preserving the accessible explicit Close search action.",
+      "resolution": "The parent applied the scoped native-cancel suppression in overhaul.css. The source change is confirmed; this reviewer did not take a post-fix browser capture because the user switched to Ledger only."
+    },
+    {
+      "id": "BR03-02",
+      "severity": "user_reported_alignment",
+      "scope": "shared ONIA parent link",
+      "status": "resolved_and_browser_verified",
+      "finding": "The user had reported a cramped ONIA back link.",
+      "resolution": "Fresh browser captures show inline-flex alignment, 8px gap and a 44px-high target at 1440px, 390px and 320px in both themes. Activating the link returned to the ONIA family.",
+      "evidence": [
+        "artifacts/frontend-review/browser-review-03-evidence/mocha-1440-studio-onia-backlink.png",
+        "artifacts/frontend-review/browser-review-03-evidence/mocha-390-studio-onia-backlink.png",
+        "artifacts/frontend-review/browser-review-03-evidence/mocha-320-studio-onia-backlink.png"
+      ],
+      "measurements": [
+        {
+          "theme": "mocha",
+          "width": 1440,
+          "trail": {
+            "box": {
+              "x": 232,
+              "y": 94,
+              "width": 53.421875,
+              "height": 44,
+              "top": 94,
+              "right": 285.421875,
+              "bottom": 138,
+              "left": 232
+            },
+            "display": "inline-flex",
+            "gap": "8px",
+            "label": "ONIA"
+          }
+        },
+        {
+          "theme": "mocha",
+          "width": 390,
+          "trail": {
+            "box": {
+              "x": 20,
+              "y": 74,
+              "width": 53.421875,
+              "height": 44,
+              "top": 74,
+              "right": 73.421875,
+              "bottom": 118,
+              "left": 20
+            },
+            "display": "inline-flex",
+            "gap": "8px",
+            "label": "ONIA"
+          }
+        },
+        {
+          "theme": "mocha",
+          "width": 320,
+          "trail": {
+            "box": {
+              "x": 20,
+              "y": 74,
+              "width": 53.421875,
+              "height": 44,
+              "top": 74,
+              "right": 73.421875,
+              "bottom": 118,
+              "left": 20
+            },
+            "display": "inline-flex",
+            "gap": "8px",
+            "label": "ONIA"
+          }
+        },
+        {
+          "theme": "latte",
+          "width": 1440,
+          "trail": {
+            "box": {
+              "x": 232,
+              "y": 94,
+              "width": 53.421875,
+              "height": 44,
+              "top": 94,
+              "right": 285.421875,
+              "bottom": 138,
+              "left": 232
+            },
+            "display": "inline-flex",
+            "gap": "8px",
+            "label": "ONIA"
+          }
+        },
+        {
+          "theme": "latte",
+          "width": 390,
+          "trail": {
+            "box": {
+              "x": 20,
+              "y": 74,
+              "width": 53.421875,
+              "height": 44,
+              "top": 74,
+              "right": 73.421875,
+              "bottom": 118,
+              "left": 20
+            },
+            "display": "inline-flex",
+            "gap": "8px",
+            "label": "ONIA"
+          }
+        },
+        {
+          "theme": "latte",
+          "width": 320,
+          "trail": {
+            "box": {
+              "x": 20,
+              "y": 74,
+              "width": 53.421875,
+              "height": 44,
+              "top": 74,
+              "right": 73.421875,
+              "bottom": 118,
+              "left": 20
+            },
+            "display": "inline-flex",
+            "gap": "8px",
+            "label": "ONIA"
+          }
+        }
+      ]
+    }
+  ],
+  "other_observations": {
+    "overflow": "No document overflow or clipped inspected heading/control/provenance region was found by geometry checks in 66 states.",
+    "runtime_errors": [],
+    "mobile": "The reviewed phone states retain labeled bottom navigation, wrap long identities, align paired result metrics, and fit appearance/search dialogs. The ONIA parent link is readable and no longer cramped.",
+    "neutral_links": "In the visually inspected current Mocha captures, resting entity links are neutral text; interaction underlines and focus states use lavender. Some screenshots retain intentional hover/focus from the preceding click.",
+    "journal": "The manually inspected 320px and 390px Journal homes show separate vertical competition entries with readable years and no colliding type."
+  },
+  "evidence_directory": "artifacts/frontend-review/browser-review-03-evidence",
+  "metrics_file": "artifacts/frontend-review/browser-review-03-evidence/metrics.json",
+  "contact_sheets": [
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-1440-1.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-1440-2.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-1440-3.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-320-1.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-320-2.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-320-3.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-390-1.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-390-2.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-latte-390-3.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-1440-1.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-1440-2.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-1440-3.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-320-1.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-320-2.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-320-3.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-390-1.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-390-2.jpg",
+    "artifacts/frontend-review/browser-review-03-evidence/contact-mocha-390-3.jpg"
+  ],
+  "blocking_findings": [],
+  "limitations": [
+    "This report does not claim all 66 captured images were manually inspected.",
+    "The user changed scope to Ledger only before remaining manual image review and the native-cancel fix recapture.",
+    "No broad tests, production screenshot acceptance, backend edits, data changes or protected Sources copy changes were performed by this reviewer."
+  ]
+}

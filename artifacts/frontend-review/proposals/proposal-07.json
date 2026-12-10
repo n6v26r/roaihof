@@ -1,0 +1,67 @@
+{
+  "id": "A07",
+  "title": "Studio: compact dashboard with a side navigation",
+  "thesis": "A complete, distinct app-like frontend: a 208px desktop navigation rail frames a calm Catppuccin canvas, softly rounded shared cards organize information, and dense horizontal records remain central. Every existing route keeps its content and behavior. On phones the rail becomes a short brand bar plus five visibly labelled navigation items, with no drawer required. System sans typography, tabular numerical values, one mauve action accent, and restrained borders make home, rankings, entities, contests, scoreboards and Sources one consistent product.",
+  "changes": [
+    {
+      "id": "A07-1",
+      "title": "Replace the desktop header with a persistent contextual navigation rail",
+      "files": ["src/App.tsx", "src/components/layout/Header.tsx", "src/styles/app.css"],
+      "rationale": "The current horizontal header consumes width, and entity detail routes lose their active ranking section. A rail establishes a distinct dashboard alternative while preserving all five destinations and useful context.",
+      "implementation": "Scope the alternative with data-design=studio. At >=1100px render the existing Header as a 208px sticky full-height left rail; app-shell is a 208px/minmax(0,1fr) grid and page-main plus home footer occupy the second column. Stack brand and theme switch, then navigation links with icon and text. Use a rounded mantle active row with mauve icon and a visible slim side marker; aria-current=page derives from canonical route families, including /people/, /schools/ and /counties/ detail routes according to current actual route prefixes. Keep the existing links and DOM order; no backend routes or data branches. Collapse the shell before it would squeeze wide result tables.",
+      "mobile": "Below 1100px return Header to normal document flow. At <=760px use a compact brand row and a five-column navigation row with 16px icons above 11px visible labels; use Home as the short Dashboard label if necessary. Each link has >=44px height. No fixed bottom bar, icon-only links, or overlay drawer; main content is never covered.",
+      "acceptance": "At 1440px the main content has at least 1160px before its internal padding. At 768px and 1024px the rail is absent. At 320px all five labels fit with no horizontal scrolling. Every primary and entity detail route has the correct active context and keyboard-visible focus.",
+      "priority": "high"
+    },
+    {
+      "id": "A07-2",
+      "title": "Turn the home hero and summary cards into a compact workspace heading",
+      "files": ["src/pages/DashboardPage.tsx", "src/components/SummaryCard.tsx", "src/components/FilterBar.tsx", "src/styles/app.css"],
+      "rationale": "The baseline phone screenshot spends roughly 680px before the first ranking section because the hero and three summary cards stack vertically. Compressing that space exposes the actual content without discarding statistics or contest-family navigation.",
+      "implementation": "Use a modest 32px desktop title with the existing short contest labels and years on one subdued metadata line. Present existing People/Schools/Counties values in a shared three-cell summary strip, each with a small icon, short label and tabular value; retain all values and accessible labels. Place search first in the filter toolbar, with circuit and stage beside it on wide screens. Beneath the heading use a minmax(0,1.7fr)/minmax(280px,1fr) grid for People ranking and Contests with align-items:start. Keep ONIA, ROAI, IAIO, IOAI, CEOAI strictly vertical inside the contest card, and keep editions on family pages.",
+      "mobile": "Title is 24-28px with line-height 1.15. Search is one full-width 44px field, followed by two 44px select fields in equal columns. Summary stays three columns with labels above values; avoid per-summary 92px minimum heights. Home content grid becomes one column, maintaining the existing ranking then contests order.",
+      "acceptance": "At 390px/844px the first ranking record is visible within the first viewport. At 320px both selects remain readable and all summary labels/values remain visible. Dashboard still shows eight ranked entries, all five family links, and identical summary values before and after the redesign.",
+      "priority": "high"
+    },
+    {
+      "id": "A07-3",
+      "title": "Apply one rounded surface and typography system throughout every route",
+      "files": ["src/styles/app.css", "src/styles/themes.css", "src/components/layout/SectionHeader.tsx", "src/components/layout/Subheading.tsx"],
+      "rationale": "The existing terminal panels, separately boxed cells, heavy shadows and monospace metadata create unnecessary visual layers. Consistent shape and spacing make this alternative recognizably distinct without adding decorative prose.",
+      "implementation": "Use a mantle page canvas, base cards, surface0 borders, 12px major-card corners and 8px controls. Use the existing system sans stack for copy and headings; reserve monospace for identifiers and use font-variant-numeric:tabular-nums for values. Define shared 8/12/16/24px spacing and remove grid background and heavy shadows. Section headers sit inside cards with a single bottom divider, section actions remain inline at the right, and nested entity blocks use dividers rather than another raised card. Set long headings to line-height 1.15 with overflow-wrap:break-word and min-width:0 on grid children. Extend the same rules to empty states, search matches, SourceCoverage cards, native provenance disclosures, NotFound and footer.",
+      "mobile": "Use 12px page gutters, 12px major-card padding, 8px row gaps and 20-26px headings based on context. Do not truncate contestant/school names or add oversized whitespace to satisfy a decorative card pattern. Display flex headings with wrap so compact actions can remain alongside short section titles.",
+      "acceptance": "Home, all ranking kinds, person/school/county, family, national/Lot/international scoreboards, Sources expanded/collapsed and NotFound share the same radius/spacing/type tokens. The longest school and person names wrap without clipped diacritics or intersection with metrics at 320, 390, 768 and 1440px.",
+      "priority": "high"
+    },
+    {
+      "id": "A07-4",
+      "title": "Unify entity and scoreboard headers around a compact statistics band",
+      "files": ["src/components/layout/EntityPage.tsx", "src/components/StatGrid.tsx", "src/pages/ContestFamilyPage.tsx", "src/pages/RankingPage.tsx", "src/styles/app.css"],
+      "rationale": "Profiles and scoreboards can show up to seven full-size stat cards before results. A consistent metric band preserves all statistics while making these pages useful sooner, and supplies a complete-page strategy beyond the dashboard.",
+      "implementation": "EntityPage renders its title, existing usernames and metadata, followed by a compact bordered statistics band inside the same card. StatGrid keeps its existing item-generation logic and every stage-specific statistic; only presentation changes. On wide screens use repeat(auto-fit,minmax(104px,1fr)) with 54-62px metric cells and separators; each value is beside or below its short label. Keep plain subdued judge/mlcompete username treatment. RankingPage uses the same heading rhythm and toolbar as home. Family edition sections remain stacked by year with short title/grade/stage scoreboard rows and unobtrusive counts. Do not alter source text or grouped disclosure logic in the protected SourcesPage file.",
+      "mobile": "Stats use three columns where labels fit; exceptionally long labels may use two columns at 320px. Let each label wrap naturally, keeping each cell approximately 52-64px tall. Keep Top school/contestant blocks initially limited to three entries with the existing Show all toggle. Scoreboard official links and school/county metadata wrap as compact links instead of dominating the header.",
+      "acceptance": "All entity/scoreboard statistics equal the baseline, including national-only entity aggregates, guest semantics, Baraj exclusions and Lot destination counts. At 390px profiles with seven statistics use at most three metric rows and show the next section in the first viewport except genuinely long names. Top-list expansion and family scoreboard navigation remain functional.",
+      "priority": "high"
+    },
+    {
+      "id": "A07-5",
+      "title": "Keep desktop tables dense and phone result records horizontal",
+      "files": ["src/components/RankingTable.tsx", "src/components/ResultsTable.tsx", "src/components/GroupedResultsTable.tsx", "src/styles/app.css"],
+      "rationale": "History explicitly rejects tall mobile label/value forms and forced horizontal desktop tables. The current compact grouping is valuable; the redesign should refine its space and touch behavior without changing interpretation of results.",
+      "implementation": "Keep native table structure and current resultsTableModel rules. Use calm mantle table headers, a single row divider, 12-14px body text and tabular place/score columns. Name cells flex and wrap while score tokens remain together. On mobile preserve the current ordered grid: contest/source/year heading, optional contestant/school, then place+score and prize/result+medal pairs. Retain Lot destination stacks and qualification once. Remove decorative pill fill from absent metrics. Reset the lingering 70px result-source-cell width to auto for mobile, keeping the visible icon discreet with a padded, non-overlapping hit target.",
+      "mobile": "Ranking records place rank at the start of the first line and the name beside it where possible, with a second compact statistics row; allow long names to wrap. Results stay compact with short metadata labels at >=11px, source hit targets at least 36x36px and other interactive targets >=44px. Do not add a visible Source label, full-width medal rows or separate vertical labels for every cell.",
+      "acceptance": "At 320px and 390px there is no document overflow, no name/score overlap, no empty 70px source spacer, and no broken score denominator. Verify a sparse single-result person, a long school, two-target ROAI Lot, guest rows, zero score, international medals and search with preserved original ranks. Existing data/model unit tests remain unchanged and passing.",
+      "priority": "high"
+    },
+    {
+      "id": "A07-6",
+      "title": "Enforce exact Catppuccin themes and capture full-route visual acceptance",
+      "files": ["src/styles/themes.css", "src/App.tsx", "index.html", "src/components/FilterBar.tsx", "src/styles/app.css"],
+      "rationale": "The user makes the canonical Mocha/Latte palette mandatory across all four frontends. Appearance checks must cover the entire route family and interactions, because tablet overflow and mobile vertical density have regressed repeatedly.",
+      "implementation": "Keep the supplied data-theme=mocha and data-theme=latte token blocks exactly. Studio sets --accent:var(--mauve), uses text/subtext1/subtext0 for readable text, mantle/base/surface0 for geometry, and palette colors for semantic medals only. No added color literals or external font request. Preserve OS-derived initial theme and migrate stored dark/light to mocha/latte before paint; user overrides persist. Give search/circuit/stage explicit accessible names, use visible mauve focus rings, and ensure the variant selector preserves the active route and theme. Capture approved screenshots after intentional redesign, then compare repeat renders rather than treating expected baseline redesign differences as failures.",
+      "mobile": "Run Mocha and Latte at 320, 390, 768, 1024 and 1440px; tablet widths must trigger the single-column shell appropriately. Include keyboard focus, expanded provenance, search results and Show all states. Use text color for small Latte medal numerals where yellow/peach text would be too low contrast, retaining palette border/icon cues.",
+      "acceptance": "Visual regression matrix includes home, three rankings, person, school, county, family, national scoreboard, merged Lot, international scoreboard, Sources and NotFound in both themes. Browser assertions verify document scrollWidth<=innerWidth, no clipped headings, all visible links within viewport bounds, full working navigation, explicit theme persistence and OS preference fallback. Screenshot-review long names and target chips before approving a baseline.",
+      "priority": "required"
+    }
+  ]
+}

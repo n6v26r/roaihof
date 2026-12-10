@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { dataset } from '../app/data';
+import { buildScoreboards } from '../features/scoreboards/scoreboards';
+import { scoreboardRouteForContest } from '../lib/format';
 import { mergeDisplayRows, scoreboardHrefForResult } from './resultsTableModel';
 
 const contests = new Map(dataset.contests.map((contest) => [contest.id, contest]));
@@ -15,6 +17,28 @@ describe('results table model', () => {
     expect(scoreboardHrefForResult(roaiBaraj!, contests.get(roaiBaraj!.contestId)!)).toBe('/scoreboards/roai-2026-baraj');
     expect(scoreboardHrefForResult(oniaResult!, contests.get(oniaResult!.contestId)!)).toBe('/scoreboards/onia-2026-clasa-10');
     expect(scoreboardHrefForResult(oniaGuest!, contests.get(oniaGuest!.contestId)!)).toBe('/scoreboards/onia-2026-clasa-8');
+  });
+
+  it('routes the ROAI 2025 grade 7 guest to the national ranking', () => {
+    const guest = dataset.results.find((result) => result.contestId === 'roai-2025-national-clasa-7');
+
+    expect(guest).toBeDefined();
+    expect(scoreboardHrefForResult(guest!, contests.get(guest!.contestId)!)).toBe('/scoreboards/roai-2025-national-ranking');
+    expect(scoreboardRouteForContest(guest!.contestId)).toBe('/scoreboards/roai-2025-national-ranking');
+    for (const grade of ['9', '10', '11', '12']) {
+      const result = dataset.results.find((row) => row.contestId === `roai-2025-national-clasa-${grade}`)!;
+      expect(scoreboardHrefForResult(result, contests.get(result.contestId)!)).toBe(`/scoreboards/roai-2025-clasa-${grade}`);
+    }
+  });
+
+  it('routes every result to an existing scoreboard', () => {
+    const scoreboardPaths = new Set(buildScoreboards(dataset).map((scoreboard) => `/scoreboards/${scoreboard.id}`));
+
+    for (const result of dataset.results) {
+      const contest = contests.get(result.contestId)!;
+      expect(scoreboardPaths.has(scoreboardHrefForResult(result, contest)), result.id).toBe(true);
+      expect(scoreboardPaths.has(scoreboardRouteForContest(contest.id)), contest.id).toBe(true);
+    }
   });
 
   it('shows ONIA grade 8 guests as status rows', () => {

@@ -6,11 +6,14 @@
   "scripts": {
     "data:generate": "GOCACHE=/tmp/roaihof-gocache go run ./cmd/roaihof-data",
     "dev": "npm run data:generate && vite --host 127.0.0.1",
+    "dev:api": "node scripts/dev-api.mjs",
     "build": "tsc -b && vite build && node scripts/generate-seo.mjs",
     "build:with-data": "npm run data:generate && npm run build",
     "preview": "vite preview --host 127.0.0.1",
     "test:go": "GOCACHE=/tmp/roaihof-gocache go test ./...",
-    "test:ui": "vitest run",
+    "test:ui": "vitest run src",
+    "test:visual": "playwright test",
+    "test:visual:update": "playwright test --update-snapshots=all",
     "test": "npm run test:go && npm run test:ui"
   },
   "dependencies": {
@@ -19,6 +22,7 @@
     "react-dom": "^19.2.7"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.2",

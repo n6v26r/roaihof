@@ -1,0 +1,92 @@
+{
+  "id": "A04",
+  "title": "Accessible field guide",
+  "thesis": "A compact, readable full-site alternative with named navigation and controls, reliable keyboard movement, and restrained Catppuccin accents. Its accessibility fixes should be shared by all four working frontends; the field-guide layout uses always-visible nav labels, simple section dividers, and compact horizontal mobile records.",
+  "changes": [
+    {
+      "id": "A04-1",
+      "title": "Make client-side navigation announce and focus the destination",
+      "files": [
+        "src/App.tsx",
+        "src/components/layout/Header.tsx",
+        "src/lib/router.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "navigateTo scrolls to the top but leaves keyboard focus on the prior control. Header active state also disappears on person/school/county detail routes. The main landmark has no skip target.",
+      "implementation": "Add a first-focusable skip link to main#main-content with tabIndex=-1. After pathname changes (excluding initial hydration), focus the destination h1 or main using preventScroll so keyboard users resume at new content. Add aria-current=\"page\" to actual active page links and associate entity routes with their parent navigation section using aria-current=\"location\". Keep modified-click, target, external URL, download and hash anchor behavior intact in AppLink.",
+      "mobile": "The skip link appears only on focus and never reserves mobile layout space; keep the header static on narrow screens.",
+      "acceptance": "Tab exposes the skip link; Enter moves focus to main. An internal navigation moves focus to the new h1; browser back updates focus and title. Entity routes visibly mark their related People/Schools/Counties section. Ctrl/Cmd-click retains browser behavior.",
+      "priority": "P0"
+    },
+    {
+      "id": "A04-2",
+      "title": "Give filters real names and communicate result changes",
+      "files": [
+        "src/components/FilterBar.tsx",
+        "src/pages/RankingPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "The Circuit label contains only an aria-hidden icon, Stage is named only ST, and Search depends on a placeholder. Search/filter result changes have no concise assistive announcement.",
+      "implementation": "Provide explicit Circuit, Stage and Search names using visually hidden label text or compact visible labels. Replace the ST abbreviation where it obscures the field meaning. Group controls with a semantic labeled form/search region or role=group. Announce the resulting row count in a small polite status region after changes; debounce search announcements to avoid interruption. Add a concise clear-search affordance only when text is entered. Keep existing filters and ranking logic unchanged.",
+      "mobile": "Controls have at least 44px height, use width:minmax(0,1fr), and search can span both columns. At 320px, labels and native selects must fit without clipped text.",
+      "acceptance": "Every filter is discoverable by accessible name; keyboard typing/selecting filters updates results and a single polite count. Clearing search restores original rank positions. No extra long explanatory copy or duplicated metadata is introduced.",
+      "priority": "P0"
+    },
+    {
+      "id": "A04-3",
+      "title": "Preserve mobile navigation labels and practical touch targets",
+      "files": [
+        "src/components/layout/Header.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "At <=760px the five navigation labels are hidden with font-size:0, leaving unfamiliar icons. Theme and nav controls are 34-40px tall, and source icons shrink to a 12px hit area.",
+      "implementation": "For the field-guide alternative show compact text labels under or beside icons in the existing five-column navigation, using 10-11px labels and a 44-48px button height. Raise theme/expand control hit areas to 44px without enlarging decorative icons. For inline source links use a transparent padded hit area of at least 24px plus spacing, aiming for 44px where the row allows; remove the residual 70px source-cell width on mobile rather than adding a box.",
+      "mobile": "Test at 320,390,768px. Retain compact horizontal results and the icon beside contest title; avoid turning rows into verbose vertical cards.",
+      "acceptance": "All five destinations have visible readable names at 320px, no document horizontal overflow, no overlapped targets. Screenshots show compact header height and consistent spacing across all routes.",
+      "priority": "P1"
+    },
+    {
+      "id": "A04-4",
+      "title": "Name provenance links and strengthen focus treatment",
+      "files": [
+        "src/components/ResultsTable.tsx",
+        "src/components/SourceCoverage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Result source links have only a title attribute and a decorative unlabeled SVG, while mobile CSS dims them with opacity:0.72. Most links lack a consistent explicit focus-visible treatment.",
+      "implementation": "Give each icon link an aria-label such as \"Source: [title] (opens in new tab)\" and mark its ExternalLink SVG aria-hidden. Keep the existing official source URLs and provenance model. Apply a shared two-pixel focus-visible outline using canonical --blue or --mauve with offset, ensuring overflow containers do not clip it. Use --subtext0 or stronger text tokens for small provenance metadata instead of opacity reductions; retain a subtle icon-only appearance on mobile.",
+      "mobile": "Provide unobstructed touch targets beside contest labels with no label repetition or button border. Long source titles remain accessible names rather than visible overflowing copy.",
+      "acceptance": "Every source link has a unique useful accessible name and visible keyboard focus in both themes. Focus rings remain visible at card/table edges; sources still open their original URLs.",
+      "priority": "P0"
+    },
+    {
+      "id": "A04-5",
+      "title": "Make ranking and disclosure meaning available beyond color",
+      "files": [
+        "src/components/RankingTable.tsx",
+        "src/components/ResultsTable.tsx",
+        "src/components/ExpandableRankingBlock.tsx"
+      ],
+      "rationale": "Three medal values are distinguished visually only by color; table headers have no scope, and the Show all control does not expose expanded state or its associated region.",
+      "implementation": "Add scope=col to table headers and concise hidden captions appropriate to rankings/results. Give medal counts accessible Gold/Silver/Bronze names, retaining terse visible values and color. Give each expandable ranking block a stable useId region id, aria-controls and aria-expanded; retain Show all N/Show 3 wording and keep focus on the disclosure after toggling. Ensure mobile display changes preserve table semantics in the accessibility tree.",
+      "mobile": "No new visible per-cell labels or vertical metadata are required. The disclosure target grows through padding; the initial list still contains three rows.",
+      "acceptance": "Accessibility snapshot exposes the table, headers, distinct medal counts and disclosure state. Keyboard expansion and collapse preserve focus and display the correct number of rows. Original rank values and statistical semantics remain untouched.",
+      "priority": "P1"
+    },
+    {
+      "id": "A04-6",
+      "title": "Expose the mandatory Catppuccin theme state consistently",
+      "files": [
+        "src/App.tsx",
+        "src/components/layout/Header.tsx",
+        "src/styles/app.css",
+        "index.html"
+      ],
+      "rationale": "Current theme names are dark/light and the button has only the generic label Switch theme. All alternatives require exact canonical Mocha/Latte variables and data-theme values.",
+      "implementation": "Adopt the exact supplied [data-theme=mocha] and [data-theme=latte] palettes; derive semantic colors only from these tokens without overriding canonical names. Migrate saved dark/light to mocha/latte before paint and preserve OS preference when no explicit preference is saved. Share reactive theme state with the header so its accessible label states the destination, e.g. \"Switch to Catppuccin Latte (light)\". Use canonical --text and --subtext0 for readable small labels; validate color contrast for actual token pairs rather than modifying the palette.",
+      "mobile": "Keep the theme switch compact with a 44px hit area; theme changes must not change dimensions or cause horizontal shift.",
+      "acceptance": "Both palettes exactly match user-provided hex values and color-scheme declarations. Legacy storage, OS-light first visit, toggle and reload work without an initial wrong-theme flash. All four alternatives render both palettes with no layout movement or unreadable focus/metadata.",
+      "priority": "P0"
+    }
+  ]
+}

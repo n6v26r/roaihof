@@ -1,0 +1,104 @@
+{
+  "judge": "overhaul-judge-02",
+  "scope": "Independent frontend code and browser interaction review of the revised four-layout implementation",
+  "status": "accepted",
+  "environment": {
+    "source": "Current shared workspace, read-only review",
+    "browser": "System Chromium via Playwright",
+    "url": "http://127.0.0.1:5173",
+    "viewports": [
+      "390x844",
+      "1440x500",
+      "1440x320"
+    ],
+    "themes": [
+      "mocha",
+      "latte"
+    ]
+  },
+  "findings": [
+    {
+      "id": "J02-01",
+      "severity": "P2",
+      "title": "Global search input loses its visible keyboard focus indicator",
+      "location": "src/styles/overhaul.css, .search-dialog-field input",
+      "affectedDesigns": [
+        "ledger",
+        "editorial",
+        "studio",
+        "terminal"
+      ],
+      "evidence": "After opening Search, tabbing to Close and Shift+Tab back, the input matches :focus-visible but computed outline is none 0px, border is 0px and box-shadow is none. Its parent also has no active outline. Reproduced in Chromium at desktop and mobile widths.",
+      "requestedChange": "Restore an input focus-visible outline or a visible focus-within treatment on its field, consistent with the existing directory and ranking inputs.",
+      "status": "resolved",
+      "resolutionEvidence": "Rechecked all four alternatives after the parent added .search-dialog-field:focus-within. The field has a 1px Lavender border and 1px Lavender underline shadow while focused (Latte rgb(114,135,253)); Escape restores the opening button."
+    },
+    {
+      "id": "J02-02",
+      "severity": "P2",
+      "title": "Terminal appearance theme choices are unreachable in a short desktop window",
+      "location": "src/styles/designs.css, .appearance-popover; src/styles/terminal.css, sticky .site-header",
+      "affectedDesigns": [
+        "terminal"
+      ],
+      "evidence": "At 1440x320, clicking the Mocha radio times out after scrolling the page to y=908; the sticky header keeps the popover bottom at y=425.1875, outside the 320px viewport. Ledger/Journal successfully scroll their static headers; Studio successfully scrolls its height-bounded popover.",
+      "requestedChange": "Bound popover height to the viewport and enable internal vertical scrolling, as Studio already does.",
+      "status": "resolved",
+      "resolutionEvidence": "Repeated the exact 1440x320 browser check. All four Mocha radio clicks succeed with page scrollY=0. Popover bottoms are Ledger 289.5px, Journal 292px, Studio 288px and Terminal 281.5px, all within the 320px viewport. Internal overflow is auto."
+    },
+    {
+      "id": "J02-03",
+      "severity": "P2",
+      "status": "resolved",
+      "title": "Sticky identity rails prevent reading lower statistics in short windows",
+      "location": "src/styles/editorial.css and src/styles/terminal.css, desktop .entity-heading sticky rules",
+      "affectedDesigns": [
+        "editorial",
+        "terminal"
+      ],
+      "evidence": "At 1440x500 on the Tudor Vianu school page, Journal identity is 568.296875px tall and remains at top 28 / bottom 596.296875 after the page scrolls 800px. Terminal identity is 415.21875px tall and remains at top 88 / bottom 503.21875. Lower identity content stays below the viewport until the long result-column boundary is reached. Ledger and Studio use static identity and scroll normally.",
+      "requestedChange": "Use a static identity rail, or apply sticky positioning only when its entire height fits the viewport.",
+      "resolutionEvidence": "Repeated the Tudor Vianu school-page check at 1440x500. All four identity sections now compute position:static; Journal moves from top 156px to -644px and Terminal from 122px to -678px after scrolling 800px, so all profile statistics pass normally through the viewport."
+    }
+  ],
+  "acceptedEvidence": [
+    "Preview initialization uses tab-scoped sessionStorage. The shared storage listener only reads and applies preferences; it does not write them back. applyDesign emits no event when the design is unchanged, removing the reported feedback-loop mechanism.",
+    "Prepaint and runtime preference priorities agree for query previews, session previews and saved defaults.",
+    "The four homepage components have different information architecture: Ledger search/directory, Journal competition archive, Studio tabbed identity browser, Terminal scoped rankings. Inactive layouts use display:none and do not expose interactive content to normal keyboard navigation.",
+    "At 390x844 Studio ArrowRight selects Schools and updates the panel label plus /rankings/schools link; End selects Counties and updates its ranking destination.",
+    "At 390x844 Ledger inline search for 'razv' yields six results; Clear search restores the directory.",
+    "At 390x844 Terminal Schools search for 'Vianu' produces the expected school record with original rank 2.",
+    "Journal retains the exact five canonical competition destinations in order: ONIA, ROAI, IAIO, IOAI, CEOAI.",
+    "Closing global search with Escape restores focus to its opening button in each alternative.",
+    "No browser page errors occurred during the reviewed interactions.",
+    "Final recheck confirmed all four Search focus treatments resolve to the requested Latte Lavender, the shared Appearance popover scrolls internally in short windows, and all profile identity rails scroll normally.",
+    "The final shared medal stylesheet is imported after design styles, preserving consistent colored counts and profile medal labels across alternatives; subtle table dots remain in overhaul.css. Canonical theme primitives remain separate from derived medal inks."
+  ],
+  "votes": [
+    {
+      "design": "ledger",
+      "vote": "accept",
+      "requiredFindings": [],
+      "assessment": "The directory structure, interactions, focus and compact-height overlays pass review."
+    },
+    {
+      "design": "editorial",
+      "vote": "accept",
+      "requiredFindings": [],
+      "assessment": "The competition archive structure and profile identity now pass review, including short windows."
+    },
+    {
+      "design": "studio",
+      "vote": "accept",
+      "requiredFindings": [],
+      "assessment": "The keyboard-operable browse structure and responsive overlays pass review."
+    },
+    {
+      "design": "terminal",
+      "vote": "accept",
+      "requiredFindings": [],
+      "assessment": "The working ranking structure passes review after compact-height popover and identity-rail repairs."
+    }
+  ],
+  "limits": "This review covers current source and targeted live interactions. Full screenshot regression and production prerender validation are owned by the parent review; no claim is made here that those suites passed."
+}

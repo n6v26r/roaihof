@@ -1,0 +1,67 @@
+{
+  "id": "A05",
+  "title": "Scoreboard Terminal",
+  "thesis": "A complete technical scoreboard frontend using a compact, square-edged shell, aligned data columns, monospace numbers, and thin Catppuccin dividers. Preserve the existing domain presentation and responsive compact rows while making every route feel like the same useful competition console. All colors must come from the user's exact Mocha/Latte tokens; green and lavender supply this alternative's accents.",
+  "changes": [
+    {
+      "id": "A05-1",
+      "title": "A single Catppuccin terminal design system across all routes",
+      "files": ["src/styles/app.css", "src/App.tsx", "index.html", "src/components/layout/Header.tsx"],
+      "rationale": "Current CSS duplicates the old olive theme through root, light, and prefers-color-scheme blocks, including bespoke medal and username colors. A full-site alternative needs one coherent token mapping rather than localized recolors.",
+      "implementation": "Install the supplied [data-theme=mocha] and [data-theme=latte] blocks verbatim. Alias existing semantic background, panel, line, muted and medal variables to those palette tokens; never overwrite primitive --green or --text. Use base for content, mantle for shell/header, surface0 for neutral separators, overlay0 for emphasized borders, green for primary links, and lavender for keyboard focus. For Terminal use square corners, no drop shadows and no decorative background grid. Keep system sans for names/body and a local monospace stack for section labels, years and numbers. Update startup and toggling to mocha/latte; migrate legacy dark/light localStorage values and honor OS preference before first paint. Reuse shared components on home, ranking, entity, family, scoreboard, sources and not-found routes.",
+      "mobile": "Keep body and names at least 14px, labels at least 12px; use the same token mapping and hierarchy at 320px rather than a separate palette or font system.",
+      "acceptance": "Both theme attributes match the required names; computed primitive hex values match the user's palette; no old olive color appears. Refresh/deep-link and theme switching show no flash or hydration errors. Screenshot all route types in both themes.",
+      "priority": "P0"
+    },
+    {
+      "id": "A05-2",
+      "title": "Compress the page shell into an intentional scoreboard masthead",
+      "files": ["src/styles/app.css", "src/components/layout/Header.tsx", "src/pages/DashboardPage.tsx", "src/components/SummaryCard.tsx", "src/components/layout/EntityPage.tsx", "src/components/StatGrid.tsx"],
+      "rationale": "The 390px home baseline has three tall summary boxes and a large hero before the first ranking row. Desktop Lot stats contain substantial empty vertical space. Compact hierarchy moves useful records into view without removing any result information.",
+      "implementation": "Use one compact branded top bar and a restrained 24-32px route title rather than the current 4.2rem hero. Convert home summary cards into a single horizontal three-cell metric strip with small label and tabular value. Convert entity stats into a dense wrapping strip below title/meta using identical separators and spacing. Keep existing labels and stats intact. Make title areas, section headers, filter rows, contest rows and provenance summaries share an 8/12/16px spacing scale and one border weight. Preserve top alignment of dashboard columns.",
+      "mobile": "Home summary stays three columns with minmax(0,1fr); entity stats wrap to two or three columns according to content. Home's first ranking record should start above approximately 600px at 390px viewport width. Long school names wrap naturally and never push their following sections sideways.",
+      "acceptance": "390px screenshot includes first useful ranking content materially earlier than baseline; mobile summary does not stack into three tall cards. 320px, 768px and 1440px screenshots show complete titles and balanced stat strips with no clipping or internal empty slabs.",
+      "priority": "P1"
+    },
+    {
+      "id": "A05-3",
+      "title": "Make numeric alignment and row rhythm the defining desktop feature",
+      "files": ["src/styles/app.css", "src/components/RankingTable.tsx", "src/components/ResultsTable.tsx", "src/components/GroupedResultsTable.tsx"],
+      "rationale": "Names, rank, score and qualification are the primary comparison points. Present baseline Lot values are left-aligned inside independently sized chips, which creates a jagged metric column despite adequate desktop space.",
+      "implementation": "Add semantic column classes where absent. Keep name and institution columns flexible and left aligned, make rank/score/count cells tabular-nums and right aligned, and give metric columns stable width ranges. Use concise uppercase or letter-spaced table headings in monospace while retaining the existing label strings. Render each Lot target/value pair as a two-column inline grid so target labels align left and values align right across both stacked target rows. Use a single thin bottom rule per record and a subtle surface0 hover background; avoid extra boxes around missing values. Use text at normal weight for context and strong weight only for the main clickable name.",
+      "mobile": "The aligned desktop table is only for widths with adequate space. Preserve compact responsive rows below the breakpoint rather than forcing a horizontally scrolled desktop table. Rank/score tokens do not wrap internally, but long names and school names may wrap.",
+      "acceptance": "At 768, 1024 and 1440px, long names do not collide with rank or score and no column is unexpectedly truncated. Two-target Lot chips remain visually aligned, preserve both destinations and preserve raw score/max. Original ranks and trophy order stay unchanged during search.",
+      "priority": "P1"
+    },
+    {
+      "id": "A05-4",
+      "title": "Refine mobile records into compact ledger rows",
+      "files": ["src/styles/app.css", "src/components/RankingTable.tsx", "src/components/ResultsTable.tsx"],
+      "rationale": "History explicitly rejects tall mobile label/value cards and forced desktop tables. Current result source cells also retain a desktop 70px width after becoming tiny mobile icons, creating unnecessary blank space.",
+      "implementation": "For rankings use a narrow leading rank column, a flexible name/context column, then a short full-width metrics line; place repeated short metric labels only where needed for comprehension. For results retain existing year/contest heading, place and score row, result and medal row, and stacked Lot destinations. Remove independent cell fills and card-like borders, using base background and a single record divider. Reset mobile result-source-cell width to auto and flex-basis auto; keep the small source glyph visually next to contest text while providing a padded interactive target. Maintain domain-controlled column visibility and single-result year/contest context.",
+      "mobile": "Use minmax(0,1fr) for text areas, overflow-wrap:anywhere only on names/URLs rather than numeric tokens, and 44px touch targets via padding or invisible hit area where layout permits. The 320px case must retain both destination labels and both values without overlap.",
+      "acceptance": "At 320, 390 and 412px there is no document horizontal overflow. Person, school, county, national scoreboard and merged Lot screenshots show no overlapping content, orphaned source glyph or truncated score. Long records may grow naturally, but ordinary records are no taller than baseline and keep context.",
+      "priority": "P1"
+    },
+    {
+      "id": "A05-5",
+      "title": "Present filters and navigation as accessible compact controls",
+      "files": ["src/components/layout/Header.tsx", "src/components/FilterBar.tsx", "src/styles/app.css"],
+      "rationale": "The mobile navigation currently hides every text label via font-size:0, while circuit selection is icon-only and stage uses ST. A technical aesthetic can retain terse controls while making destinations and keyboard focus obvious.",
+      "implementation": "Keep existing navigation labels visible in a compact two-line icon-and-label mobile tab row; include aria-current and recognize person/school/county detail routes as their parent section. Give each filter an explicit accessible name, expose Search first in reading and visual order, and place the two selects on the next row at mobile widths. Use a single 2px lavender focus-visible outline and green active tab rule on all interactive components. Keep compact control surfaces square and visually related to metric strips.",
+      "mobile": "Five equal minmax(0,1fr) navigation columns fit 320px with 11-12px labels; every tab and control has a 44px touch target. Search is full width; selects share remaining width and keep their selected text readable.",
+      "acceptance": "Keyboard traversal reaches each control with visible focus; screen readers announce Search, circuit and stage names. At 320px all five existing labels remain legible. Browser theme toggling and route changes preserve active states and filtering behavior.",
+      "priority": "P1"
+    },
+    {
+      "id": "A05-6",
+      "title": "Approve the terminal frontend with route-wide visual regression coverage",
+      "files": ["src/styles/app.css", "src/pages/ContestFamilyPage.tsx", "src/components/SourceCoverage.tsx", "src/pages/SourcesPage.tsx"],
+      "rationale": "A complete alternative must include the quieter family, provenance and empty/not-found routes. Changes to dense table styles often fail at tablet widths or under the Latte palette even when home desktop looks correct.",
+      "implementation": "Style contest family rows, coverage cells, provenance disclosure summaries, todo rows and empty states with the same thin dividers, type scale and compact spacings. Preserve current SourcesPage prose and behavior without rewriting its existing user edits. Capture deterministic before/after screenshots for home, people/schools/counties rankings, long-name profile, long-school page, county page, contest family, national scoreboard, merged Lot, international scoreboard, sources and 404; establish accepted new baselines after reviewing intentional design differences. Include a second run comparison to catch unstable rendering.",
+      "mobile": "Use 320, 390, 768 and 1440px coverage in both palettes. Expand one provenance group and one Top list; search a username and a lower-ranked contestant; inspect long source URLs, single-result groups and two-target Lot records.",
+      "acceptance": "Screenshots and bounding-box checks show no offscreen elements, overlaps, hidden text or broken focus rings across routes; console has no errors. Both palettes use the same layout. Existing frontend tests and production/prerender build pass without generated dataset or backend changes.",
+      "priority": "P0"
+    }
+  ]
+}

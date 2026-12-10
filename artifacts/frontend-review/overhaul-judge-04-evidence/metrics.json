@@ -1,0 +1,714 @@
+{
+  "records": [
+    {
+      "route": "home",
+      "theme": "mocha",
+      "width": 1440,
+      "documentWidth": 1440,
+      "accent": "#b4befe",
+      "lavender": "#b4befe",
+      "selectedTabBorder": "rgb(180, 190, 254)",
+      "nav": {
+        "x": 0,
+        "y": 72,
+        "width": 176,
+        "height": 928,
+        "top": 72,
+        "right": 176,
+        "bottom": 1000,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 72,
+        "top": 0,
+        "right": 1440,
+        "bottom": 72,
+        "left": 0
+      },
+      "search": {
+        "x": 1197.484375,
+        "y": 14,
+        "width": 118.515625,
+        "height": 44,
+        "top": 14,
+        "right": 1316,
+        "bottom": 58,
+        "left": 1197.484375
+      },
+      "navTargets": [
+        {
+          "text": "Home",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "People",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "Schools",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "Counties",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "Sources",
+          "width": 143,
+          "height": 44
+        }
+      ],
+      "medals": [
+        {
+          "label": "Gold: 3",
+          "color": "rgb(249, 226, 175)",
+          "dot": "rgb(249, 226, 175)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Silver: 0",
+          "color": "rgb(186, 194, 222)",
+          "dot": "rgb(147, 153, 178)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Bronze: 0",
+          "color": "rgb(250, 179, 135)",
+          "dot": "rgb(250, 179, 135)",
+          "dotWidth": "5px"
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-1440-home.png",
+      "keyboardSelected": "Schools\n102",
+      "schoolCount": 5,
+      "clickSelected": "Counties\n37",
+      "footerClearance": {
+        "footerBottom": 999.671875,
+        "navTop": 72
+      }
+    },
+    {
+      "route": "school",
+      "theme": "mocha",
+      "width": 1440,
+      "documentWidth": 1440,
+      "profileMedals": [
+        {
+          "medal": "gold",
+          "label": "Aur",
+          "value": "6",
+          "labelColor": "rgb(249, 226, 175)",
+          "valueColor": "rgb(249, 226, 175)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "silver",
+          "label": "Argint",
+          "value": "6",
+          "labelColor": "rgb(186, 194, 222)",
+          "valueColor": "rgb(186, 194, 222)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "bronze",
+          "label": "Bronz",
+          "value": "9",
+          "labelColor": "rgb(250, 179, 135)",
+          "valueColor": "rgb(250, 179, 135)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        }
+      ],
+      "tableMedals": [
+        {
+          "class": "m-gold",
+          "label": "Aur: 3",
+          "color": "rgb(249, 226, 175)",
+          "dot": "rgb(249, 226, 175)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-silver",
+          "label": "Argint: 0",
+          "color": "rgb(186, 194, 222)",
+          "dot": "rgb(147, 153, 178)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-bronze",
+          "label": "Bronz: 0",
+          "color": "rgb(250, 179, 135)",
+          "dot": "rgb(250, 179, 135)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        }
+      ],
+      "tables": [
+        {
+          "width": 896,
+          "scrollWidth": 896
+        },
+        {
+          "width": 896,
+          "scrollWidth": 896
+        },
+        {
+          "width": 896,
+          "scrollWidth": 896
+        },
+        {
+          "width": 896,
+          "scrollWidth": 896
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-1440-profile.png"
+    },
+    {
+      "route": "home",
+      "theme": "mocha",
+      "width": 320,
+      "documentWidth": 320,
+      "accent": "#b4befe",
+      "lavender": "#b4befe",
+      "selectedTabBorder": "rgb(180, 190, 254)",
+      "nav": {
+        "x": 0,
+        "y": 779,
+        "width": 320,
+        "height": 65,
+        "top": 779,
+        "right": 320,
+        "bottom": 844,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 64,
+        "top": 0,
+        "right": 320,
+        "bottom": 64,
+        "left": 0
+      },
+      "search": {
+        "x": 160,
+        "y": 10,
+        "width": 44,
+        "height": 44,
+        "top": 10,
+        "right": 204,
+        "bottom": 54,
+        "left": 160
+      },
+      "navTargets": [
+        {
+          "text": "Home",
+          "width": 59.1875,
+          "height": 48
+        },
+        {
+          "text": "People",
+          "width": 59.203125,
+          "height": 48
+        },
+        {
+          "text": "Schools",
+          "width": 59.203125,
+          "height": 48
+        },
+        {
+          "text": "Counties",
+          "width": 59.203125,
+          "height": 48
+        },
+        {
+          "text": "Sources",
+          "width": 59.203125,
+          "height": 48
+        }
+      ],
+      "medals": [
+        {
+          "label": "Gold: 3",
+          "color": "rgb(249, 226, 175)",
+          "dot": "rgb(249, 226, 175)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Silver: 0",
+          "color": "rgb(186, 194, 222)",
+          "dot": "rgb(147, 153, 178)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Bronze: 0",
+          "color": "rgb(250, 179, 135)",
+          "dot": "rgb(250, 179, 135)",
+          "dotWidth": "5px"
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-320-home.png",
+      "keyboardSelected": "Schools\n102",
+      "schoolCount": 5,
+      "clickSelected": "Counties\n37",
+      "footerClearance": {
+        "footerBottom": 772.234375,
+        "navTop": 779
+      }
+    },
+    {
+      "route": "school",
+      "theme": "mocha",
+      "width": 320,
+      "documentWidth": 320,
+      "profileMedals": [
+        {
+          "medal": "gold",
+          "label": "Aur",
+          "value": "6",
+          "labelColor": "rgb(249, 226, 175)",
+          "valueColor": "rgb(249, 226, 175)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "silver",
+          "label": "Argint",
+          "value": "6",
+          "labelColor": "rgb(186, 194, 222)",
+          "valueColor": "rgb(186, 194, 222)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "bronze",
+          "label": "Bronz",
+          "value": "9",
+          "labelColor": "rgb(250, 179, 135)",
+          "valueColor": "rgb(250, 179, 135)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        }
+      ],
+      "tableMedals": [
+        {
+          "class": "m-gold",
+          "label": "Aur: 3",
+          "color": "rgb(249, 226, 175)",
+          "dot": "rgb(249, 226, 175)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-silver",
+          "label": "Argint: 0",
+          "color": "rgb(186, 194, 222)",
+          "dot": "rgb(147, 153, 178)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-bronze",
+          "label": "Bronz: 0",
+          "color": "rgb(250, 179, 135)",
+          "dot": "rgb(250, 179, 135)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        }
+      ],
+      "tables": [
+        {
+          "width": 280,
+          "scrollWidth": 280
+        },
+        {
+          "width": 280,
+          "scrollWidth": 280
+        },
+        {
+          "width": 280,
+          "scrollWidth": 280
+        },
+        {
+          "width": 280,
+          "scrollWidth": 280
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-320-profile.png"
+    },
+    {
+      "route": "home",
+      "theme": "latte",
+      "width": 1440,
+      "documentWidth": 1440,
+      "accent": "#7287fd",
+      "lavender": "#7287fd",
+      "selectedTabBorder": "rgb(114, 135, 253)",
+      "nav": {
+        "x": 0,
+        "y": 72,
+        "width": 176,
+        "height": 928,
+        "top": 72,
+        "right": 176,
+        "bottom": 1000,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 72,
+        "top": 0,
+        "right": 1440,
+        "bottom": 72,
+        "left": 0
+      },
+      "search": {
+        "x": 1197.484375,
+        "y": 14,
+        "width": 118.515625,
+        "height": 44,
+        "top": 14,
+        "right": 1316,
+        "bottom": 58,
+        "left": 1197.484375
+      },
+      "navTargets": [
+        {
+          "text": "Home",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "People",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "Schools",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "Counties",
+          "width": 143,
+          "height": 44
+        },
+        {
+          "text": "Sources",
+          "width": 143,
+          "height": 44
+        }
+      ],
+      "medals": [
+        {
+          "label": "Gold: 3",
+          "color": "color(srgb 0.568431 0.361961 0.0739216)",
+          "dot": "rgb(223, 142, 29)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Silver: 0",
+          "color": "rgb(92, 95, 119)",
+          "dot": "rgb(124, 127, 147)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Bronze: 0",
+          "color": "color(srgb 0.647451 0.254902 0.0280392)",
+          "dot": "rgb(254, 100, 11)",
+          "dotWidth": "5px"
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-1440-home.png",
+      "keyboardSelected": "Schools\n102",
+      "schoolCount": 5,
+      "clickSelected": "Counties\n37",
+      "footerClearance": {
+        "footerBottom": 999.671875,
+        "navTop": 72
+      }
+    },
+    {
+      "route": "school",
+      "theme": "latte",
+      "width": 1440,
+      "documentWidth": 1440,
+      "profileMedals": [
+        {
+          "medal": "gold",
+          "label": "Aur",
+          "value": "6",
+          "labelColor": "color(srgb 0.568431 0.361961 0.0739216)",
+          "valueColor": "color(srgb 0.568431 0.361961 0.0739216)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "silver",
+          "label": "Argint",
+          "value": "6",
+          "labelColor": "rgb(92, 95, 119)",
+          "valueColor": "rgb(92, 95, 119)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "bronze",
+          "label": "Bronz",
+          "value": "9",
+          "labelColor": "color(srgb 0.647451 0.254902 0.0280392)",
+          "valueColor": "color(srgb 0.647451 0.254902 0.0280392)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        }
+      ],
+      "tableMedals": [
+        {
+          "class": "m-gold",
+          "label": "Aur: 3",
+          "color": "color(srgb 0.568431 0.361961 0.0739216)",
+          "dot": "rgb(223, 142, 29)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-silver",
+          "label": "Argint: 0",
+          "color": "rgb(92, 95, 119)",
+          "dot": "rgb(124, 127, 147)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-bronze",
+          "label": "Bronz: 0",
+          "color": "color(srgb 0.647451 0.254902 0.0280392)",
+          "dot": "rgb(254, 100, 11)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        }
+      ],
+      "tables": [
+        {
+          "width": 896,
+          "scrollWidth": 896
+        },
+        {
+          "width": 896,
+          "scrollWidth": 896
+        },
+        {
+          "width": 896,
+          "scrollWidth": 896
+        },
+        {
+          "width": 896,
+          "scrollWidth": 896
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-1440-profile.png"
+    },
+    {
+      "route": "home",
+      "theme": "latte",
+      "width": 320,
+      "documentWidth": 320,
+      "accent": "#7287fd",
+      "lavender": "#7287fd",
+      "selectedTabBorder": "rgb(114, 135, 253)",
+      "nav": {
+        "x": 0,
+        "y": 779,
+        "width": 320,
+        "height": 65,
+        "top": 779,
+        "right": 320,
+        "bottom": 844,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 64,
+        "top": 0,
+        "right": 320,
+        "bottom": 64,
+        "left": 0
+      },
+      "search": {
+        "x": 160,
+        "y": 10,
+        "width": 44,
+        "height": 44,
+        "top": 10,
+        "right": 204,
+        "bottom": 54,
+        "left": 160
+      },
+      "navTargets": [
+        {
+          "text": "Home",
+          "width": 59.1875,
+          "height": 48
+        },
+        {
+          "text": "People",
+          "width": 59.203125,
+          "height": 48
+        },
+        {
+          "text": "Schools",
+          "width": 59.203125,
+          "height": 48
+        },
+        {
+          "text": "Counties",
+          "width": 59.203125,
+          "height": 48
+        },
+        {
+          "text": "Sources",
+          "width": 59.203125,
+          "height": 48
+        }
+      ],
+      "medals": [
+        {
+          "label": "Gold: 3",
+          "color": "color(srgb 0.568431 0.361961 0.0739216)",
+          "dot": "rgb(223, 142, 29)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Silver: 0",
+          "color": "rgb(92, 95, 119)",
+          "dot": "rgb(124, 127, 147)",
+          "dotWidth": "5px"
+        },
+        {
+          "label": "Bronze: 0",
+          "color": "color(srgb 0.647451 0.254902 0.0280392)",
+          "dot": "rgb(254, 100, 11)",
+          "dotWidth": "5px"
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-320-home.png",
+      "keyboardSelected": "Schools\n102",
+      "schoolCount": 5,
+      "clickSelected": "Counties\n37",
+      "footerClearance": {
+        "footerBottom": 772.234375,
+        "navTop": 779
+      }
+    },
+    {
+      "route": "school",
+      "theme": "latte",
+      "width": 320,
+      "documentWidth": 320,
+      "profileMedals": [
+        {
+          "medal": "gold",
+          "label": "Aur",
+          "value": "6",
+          "labelColor": "color(srgb 0.568431 0.361961 0.0739216)",
+          "valueColor": "color(srgb 0.568431 0.361961 0.0739216)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "silver",
+          "label": "Argint",
+          "value": "6",
+          "labelColor": "rgb(92, 95, 119)",
+          "valueColor": "rgb(92, 95, 119)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        },
+        {
+          "medal": "bronze",
+          "label": "Bronz",
+          "value": "9",
+          "labelColor": "color(srgb 0.647451 0.254902 0.0280392)",
+          "valueColor": "color(srgb 0.647451 0.254902 0.0280392)",
+          "borderBottomStyle": "none",
+          "borderBottomWidth": "0px",
+          "textDecoration": "none"
+        }
+      ],
+      "tableMedals": [
+        {
+          "class": "m-gold",
+          "label": "Aur: 3",
+          "color": "color(srgb 0.568431 0.361961 0.0739216)",
+          "dot": "rgb(223, 142, 29)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-silver",
+          "label": "Argint: 0",
+          "color": "rgb(92, 95, 119)",
+          "dot": "rgb(124, 127, 147)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        },
+        {
+          "class": "m-bronze",
+          "label": "Bronz: 0",
+          "color": "color(srgb 0.647451 0.254902 0.0280392)",
+          "dot": "rgb(254, 100, 11)",
+          "dotWidth": "4px",
+          "dotContent": "\"\""
+        }
+      ],
+      "tables": [
+        {
+          "width": 280,
+          "scrollWidth": 280
+        },
+        {
+          "width": 280,
+          "scrollWidth": 280
+        },
+        {
+          "width": 280,
+          "scrollWidth": 280
+        },
+        {
+          "width": 280,
+          "scrollWidth": 280
+        }
+      ],
+      "screenshot": "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-320-profile.png"
+    }
+  ],
+  "errors": [],
+  "profileRefresh": "Latest shared profile styling: colored values and labels, no underline"
+}

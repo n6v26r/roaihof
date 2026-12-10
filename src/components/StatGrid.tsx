@@ -7,26 +7,32 @@ interface StatGridProps {
   extras?: Array<{ label: string; value: string | number }>;
 }
 
+interface StatItem {
+  label: string;
+  value: string | number;
+  medal?: 'gold' | 'silver' | 'bronze';
+}
+
 export function StatGrid({ stats, variant = 'entity', extras = [] }: StatGridProps) {
   const items = statItems(stats, variant, extras);
 
   return (
-    <div className="stat-grid">
+    <dl className="stat-grid">
       {items.map((item) => (
-        <div className="stat-card" key={item.label}>
-          <span>{item.label}</span>
-          <strong>{typeof item.value === 'number' ? compactNumber(item.value) : item.value}</strong>
+        <div className="stat-card" data-medal={item.medal} key={item.label}>
+          <dt>{item.label}</dt>
+          <dd>{typeof item.value === 'number' ? compactNumber(item.value) : item.value}</dd>
         </div>
       ))}
-    </div>
+    </dl>
   );
 }
 
-function statItems(stats: Stats, variant: NonNullable<StatGridProps['variant']>, extras: Array<{ label: string; value: string | number }>) {
-  const medals = [
-    { label: 'Aur', value: stats.gold },
-    { label: 'Argint', value: stats.silver },
-    { label: 'Bronz', value: stats.bronze }
+function statItems(stats: Stats, variant: NonNullable<StatGridProps['variant']>, extras: Array<{ label: string; value: string | number }>): StatItem[] {
+  const medals: StatItem[] = [
+    { label: 'Aur', value: stats.gold, medal: 'gold' },
+    { label: 'Argint', value: stats.silver, medal: 'silver' },
+    { label: 'Bronz', value: stats.bronze, medal: 'bronze' }
   ];
   const participations = { label: 'Participări', value: stats.participations };
   if (variant === 'international') {

@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-10",
+  "status": "passed",
+  "scope": "New Ledger plus exact Classic presentation from f6ba424, cookie choice, mobile controls and anonymous voting with hidden page totals.",
+  "designs": [
+    "new",
+    "classic"
+  ],
+  "themes": [
+    "mocha",
+    "latte"
+  ],
+  "build": {
+    "command": "npm run build",
+    "status": "passed",
+    "prerendered_routes": 430,
+    "note": "Existing embedded-data JavaScript chunk still triggers the Vite >500 kB advisory.",
+    "css_kb": 119.93,
+    "css_gzip_kb": 16.65,
+    "js_kb": 903.59,
+    "js_gzip_kb": 152.21
+  },
+  "ui_tests": {
+    "command": "npm run test:ui",
+    "status": "passed",
+    "files": 5,
+    "passed": 44
+  },
+  "visual_regression": {
+    "command": "Two frozen runs: frontend.spec.ts + stability.spec.ts; then theme-menu.spec.ts, each with --update-snapshots=none",
+    "status": "passed",
+    "mode": "Frozen reviewed baselines; updates disabled.",
+    "passed": 62,
+    "failed": 0,
+    "skipped": 6,
+    "skip_reason": "Duplicate cross-tab and edge-width cases are skipped in mobile projects; desktop projects cover them in both color schemes.",
+    "duration_seconds_approx": 67.8,
+    "browser": "Chromium 158.0.8127.36 Arch Linux",
+    "projects": [
+      "mocha-desktop",
+      "latte-desktop",
+      "mocha-mobile",
+      "latte-mobile"
+    ],
+    "screenshot_viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "additional_layout_widths": [
+      320,
+      761,
+      1024,
+      1280
+    ],
+    "snapshot_count": 128,
+    "max_diff_pixel_ratio": 0.001,
+    "coverage": [
+      "13 route types in Mocha and Latte on desktop and mobile",
+      "Expanded source disclosures",
+      "Search, empty results and clear/reset controls",
+      "Original ranks retained after filtering",
+      "Competition and stage filters",
+      "Top-three ranking disclosure",
+      "Merged Lot target/value records",
+      "Guest results",
+      "Internal navigation and destination focus",
+      "Accessible compact-table column headers",
+      "Keyboard skip link and theme controls",
+      "Theme persistence, legacy dark/light values and OS theme changes",
+      "All 26 canonical palette colors, inverted-text and color-scheme",
+      "No horizontal page overflow at 320, 390, 761, 1024, 1280 and 1440 widths",
+      "Mobile place/score and result/medal pairing",
+      "No browser console or page errors",
+      "Multiple tabs, navigation and reload without repeated preference writes or layout changes",
+      "Global search shortcuts, dialog dismissal and focus restoration",
+      "Clearing directory search restores input focus",
+      "Theme controls and profile statistics remain reachable in 1440x320 windows",
+      "Neutral unhovered links and Lavender hover/focus accents",
+      "Passive divider colors and geometry unchanged on hover",
+      "Profile username labels, links and underlines keep the same muted color at rest, hover and focus.",
+      "Distinct medal count colors and subtle 4px table dots",
+      "Desktop title stays on one line; parent-link spacing and alignment",
+      "Design cookie is applied before first paint and survives reload/navigation.",
+      "Cross-tab synchronization does not write preferences back or loop.",
+      "Keyboard selection, Escape, outside dismissal and independent light/dark choice.",
+      "Classic home, ranking, person, school, contest and Sources layouts.",
+      "Menu fits 320px and vote/design controls have 44px targets.",
+      "Vote loading, explicit save, repeat/change behavior and error/retry states.",
+      "Go endpoint validates same-origin requests, browser identity and storage confirmation; Lua updates are atomic.",
+      "Classic matches original f6ba424 colors, typography, spacing and page body pixels.",
+      "Icon radio labels preserve native keyboard behavior; public vote totals are absent.",
+      "Single active page, with the cookie-selected SSR template applied before hydration."
+    ],
+    "baseline_policy": "88 New screenshots passed unchanged. 40 Classic/menu screenshots were reviewed after restoring f6ba424 and hiding totals; the frozen follow-up passed all 40. An independent 42-case comparison found Classic page-body pixels identical to the last commit."
+  },
+  "independent_reviews": {
+    "browser_reviewers": 4,
+    "reports": [
+      "browser-review-01.json",
+      "browser-review-02.json",
+      "browser-review-03.json",
+      "browser-review-04.json"
+    ],
+    "luna_hover_checks": 66,
+    "luna_conditional_checks": 12,
+    "status": "resolved",
+    "open_findings": 0,
+    "scope_note": "Reviewer 3 checked shared components and alternatives before the Ledger-only selection. Parent verified its shared search fix in the final Ledger build."
+  },
+  "protected_existing_files": {
+    "src/generated/app-data.json": {
+      "sha256": "31716d364f7803a0c8d66e3006142781855a017ed6b633cdbdbe4994bbf32f4f",
+      "unchanged": true
+    },
+    "public/data/app.json": {
+      "sha256": "31716d364f7803a0c8d66e3006142781855a017ed6b633cdbdbe4994bbf32f4f",
+      "unchanged": true
+    },
+    "src/pages/SourcesPage.tsx": {
+      "sha256": "bde6b11597e55f27f3de9c02f228a62e031e72df6d7ef987473cbfad08201d40",
+      "unchanged": true
+    }
+  },
+  "limitations": [
+    "Chromium visual baselines do not certify Firefox, Safari or physical-device rendering.",
+    "Different browser versions or system fonts can require a fresh screenshot review."
+  ],
+  "preview_server": "http://127.0.0.1:5173",
+  "comparison_gallery": "index.html",
+  "layout_measurements": "layout-metrics.json",
+  "revision": "Exact Classic restoration, icon choices and hidden vote totals",
+  "appearance": {
+    "themes": [
+      "mocha",
+      "latte"
+    ],
+    "accent": "Lavender interaction accents in both themes; normal text for unhovered links.",
+    "medals": "Subtle table dots with colored counts; colored profile labels and values without decorative underlines.",
+    "title_width": "23ch on desktop",
+    "designs": "New uses Catppuccin Mocha/Latte; Classic uses the exact f6ba424 original dark/light presentation.",
+    "username": "Profile username labels, links and underlines keep the same muted color at rest, hover and focus.",
+    "controls": "Icon New/Classic choices, hidden vote totals, separate light/dark toggle."
+  },
+  "initial_proposal_process": {
+    "sessions_reviewed": 41,
+    "proposal_agents": 10,
+    "judges": 5,
+    "changes_voted": 61,
+    "votes": "tally.json",
+    "note": "Original concept votes precede the structural overhaul; current implementation reviews are separate."
+  },
+  "flicker_fix": {
+    "status": "verified",
+    "evidence": "flicker-fix.json",
+    "summary": "Only one route tree mounts. Cookie-selected Classic markup replaces the inert prerender template synchronously before hydration; first visible paint, cross-tab switching and reload pass."
+  },
+  "current_reviews": [
+    "exact-classic-review.json"
+  ],
+  "initial_round": "initial-round/validation.json",
+  "selected_design": "new",
+  "final_user_adjustment": "Hide page vote totals, replace radio bullets with icons, restore exact last-commit Classic colors and layout.",
+  "seo": {
+    "status": "passed",
+    "routes": 430,
+    "record": "seo-validation.json",
+    "banner": "/og-ledger.png",
+    "favicon": "/favicon.svg?v=ledger",
+    "internal_links": "All generated internal links resolve after correcting the grade 7 guest scoreboard destination.",
+    "local_build_only": true
+  },
+  "reviewer_findings_resolved": [
+    "Back link: 8px gap and 44px target.",
+    "Search: one X control per field; Clear restores input focus.",
+    "320px placeholder: measured 108.9px inside 148px field in both themes.",
+    "Hover: passive dividers stay neutral, including Counties and ONIA edition rows.",
+    "Profile username labels, links and underlines keep the same muted color at rest, hover and focus."
+  ],
+  "follow_up_reviews": {
+    "reviewers": 2,
+    "browser_report": "latest-browser-review.json",
+    "source_report": "latest-code-review.json",
+    "browser_cases": 12,
+    "browser_checks_passed": 169,
+    "open_findings": 0
+  },
+  "seo_follow_up": {
+    "reviewer": "seo_verification",
+    "status": "passed",
+    "routes": 430,
+    "parseable_json_ld_blocks": 860,
+    "issues_remaining": 0,
+    "fix": "ROAI 2025 grade 7 guest result links point to the existing national ranking; grades 9\u201312 retain their class routes."
+  },
+  "new_classic_review": "new-classic-review.json",
+  "voting_storage": {
+    "provider": "Upstash Redis through Vercel",
+    "resource_name": "roaihof-theme-votes",
+    "resource_id": "store_wkf5QW8IQOvbbroi",
+    "plan": "free",
+    "paid_auto_upgrade": false,
+    "region": "fra1",
+    "status": "connected and verified against real storage",
+    "connected": true,
+    "project": "roaihof",
+    "environments": [
+      "production",
+      "preview",
+      "development"
+    ],
+    "credential_variables": [
+      "KV_REST_API_URL",
+      "KV_REST_API_TOKEN"
+    ],
+    "local_credentials": "gitignored .env.local; server-only",
+    "live_storage_verified": true,
+    "production_deployed": false,
+    "deployment_note": "The new API and frontend will collect public votes after the current code is deployed to Vercel. Local collection is working now.",
+    "dashboard_url": "https://vercel.com/d/dashboard/integrations/upstash/icfg_6aPnEi9WAzELgKmc2NiKKxeo/resources/store_wkf5QW8IQOvbbroi",
+    "verification": {
+      "api_get": "passed",
+      "first_vote": "passed",
+      "repeated_vote_does_not_increment": "passed",
+      "changed_vote_moves_count": "passed",
+      "cookie_reload_recovers_vote": "passed",
+      "test_vote_cleanup": "passed; only the fresh test voter and its contribution removed atomically",
+      "real_mobile_menu": "loaded real totals; both vote buttons enabled; no browser errors",
+      "production_endpoint": "not deployed or tested"
+    }
+  },
+  "api_tests": {
+    "production_build": "passed",
+    "ui_tests_passed": 44,
+    "browser_tests_passed": 62,
+    "browser_tests_skipped": 6,
+    "frozen_screenshots": 128,
+    "backend_tests_passed": 6,
+    "backend_subcases_passed": 21,
+    "race_detector": "passed",
+    "real_redis_lua": "passed in isolated local Redis",
+    "local_api_compile": "passed",
+    "seo_routes": 430
+  },
+  "exact_classic_review": "exact-classic-review.json"
+}

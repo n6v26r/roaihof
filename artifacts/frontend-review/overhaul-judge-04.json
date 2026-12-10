@@ -1,0 +1,131 @@
+{
+  "reviewer": "overhaul_judge_04",
+  "reviewed_on": "2026-12-10",
+  "review_type": "Implementation-owner review of Studio and its integration with the shared overhaul",
+  "independent": false,
+  "implementation_disclosure": "I implemented StudioHome.tsx and studio.css and made the earlier Studio integration fixes. This is a disclosed implementation-owner review, not an independent judgment.",
+  "target": "http://127.0.0.1:5173",
+  "scope": {
+    "designs": [
+      "studio"
+    ],
+    "routes": [
+      "/",
+      "/schools/school-colegiul-national-de-informatica-tudor-vianu"
+    ],
+    "themes": [
+      "mocha",
+      "latte"
+    ],
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 320,
+        "height": 844
+      }
+    ],
+    "screenshots_visually_inspected": 8,
+    "interactions": [
+      "Keyboard ArrowRight from People selects Schools and displays five school rows.",
+      "Pointer selection switches Schools to Counties.",
+      "Scroll to the page end verifies the footer remains above the fixed mobile navigation."
+    ],
+    "additional_prior_integration_review": "Previously inspected Studio at 761px, the global search dialog, the Appearance menu and the 1440px school results table; the final color review uses the eight fresh captures listed here.",
+    "evidence_directory": "artifacts/frontend-review/overhaul-judge-04-evidence",
+    "metrics_file": "artifacts/frontend-review/overhaul-judge-04-evidence/metrics.json",
+    "production_regression": "The parent owns production build and screenshot regression acceptance. This record reports fresh dev captures and focused checks; it does not claim an independent full route matrix or pixel-diff pass."
+  },
+  "latest_request_checks": {
+    "lavender_accents": {
+      "status": "pass",
+      "mocha": "--accent and --lavender both resolve to #b4befe; selected browse underline resolves to rgb(180, 190, 254).",
+      "latte": "--accent and --lavender both resolve to #7287fd; selected browse underline resolves to rgb(114, 135, 253).",
+      "source_confirmation": "Both Studio active navigation icon and selected browse tab use shared --accent; no hardcoded mauve remains in studio.css."
+    },
+    "colored_medal_counts": {
+      "status": "pass",
+      "observed": "Gold, silver and bronze counts are distinct in Studio home previews and ranking rows, including zero counts. Profile labels and values use the same corresponding ink.",
+      "mocha_inks": {
+        "gold": "rgb(249, 226, 175)",
+        "silver": "rgb(186, 194, 222)",
+        "bronze": "rgb(250, 179, 135)"
+      },
+      "latte_inks": {
+        "gold": "color(srgb 0.568431 0.361961 0.0739216)",
+        "silver": "rgb(92, 95, 119)",
+        "bronze": "color(srgb 0.647451 0.254902 0.0280392)"
+      },
+      "latte_note": "The shared theme intentionally uses darker derived gold/bronze ink for light-surface readability; this review verified the actual rendered values and did not redefine canonical palette variables."
+    },
+    "subtle_table_dots": {
+      "status": "pass",
+      "observed": "All three ranking medal counts retain a 4px dot in both themes and widths. Studio home uses its existing 5px markers."
+    },
+    "profile_underline_removal": {
+      "status": "pass",
+      "observed": "Refreshed all four profile captures after the latest shared update. Every medal value has border-bottom-style:none, border-bottom-width:0px and text-decoration:none."
+    }
+  },
+  "layout_and_runtime": {
+    "horizontal_overflow": "None in all eight page states; document width equals 320px or 1440px as appropriate.",
+    "desktop": "The 176px rail ends where the page allocation begins; the command header and school identity/results columns fit without overlap.",
+    "mobile": "Five labeled bottom navigation targets each meet 44px height. Search, appearance and theme targets fit the 320px header. Long identities wrap within the content width.",
+    "browsing": "People, Schools and Counties tabs update the visible list and preserve the original aggregate ranking model; final interaction checks passed in both themes and widths.",
+    "mobile_footer_clearance": [
+      {
+        "theme": "mocha",
+        "footerBottom": 772.234375,
+        "navTop": 779
+      },
+      {
+        "theme": "latte",
+        "footerBottom": 772.234375,
+        "navTop": 779
+      }
+    ],
+    "runtime_errors": []
+  },
+  "findings": [
+    {
+      "id": "J04-01",
+      "status": "resolved_and_verified",
+      "finding": "The selected browse underline and active navigation icon previously referenced mauve directly.",
+      "resolution": "Current Studio CSS references shared --accent, verified as the correct lavender in both themes."
+    },
+    {
+      "id": "J04-02",
+      "status": "resolved_and_verified",
+      "finding": "The intermediate shared profile medal styling added unwanted underlines.",
+      "resolution": "The parent removed those decorations; fresh screenshots and computed border/text-decoration checks confirm only the requested color remains."
+    }
+  ],
+  "votes": [
+    {
+      "design": "studio",
+      "vote": "accept",
+      "reason": "Studio now presents a distinct interactive entity browser with a clean desktop rail, usable labeled mobile navigation, consistent lavender accents, colored medal counts, subtle table dots and undecorated profile medal values. The inspected states fit without overlap or runtime errors.",
+      "independent": false
+    }
+  ],
+  "other_variants": "No final vote recorded for Ledger, Journal or Terminal because this reviewer did not inspect their latest states in this pass.",
+  "blocking_findings": [],
+  "evidence": [
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-1440-home.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-1440-profile.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-320-home.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-mocha-320-profile.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-1440-home.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-1440-profile.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-320-home.png",
+    "artifacts/frontend-review/overhaul-judge-04-evidence/studio-latte-320-profile.png"
+  ],
+  "limitations": [
+    "This is a disclosed implementation-owner review.",
+    "Coverage is limited to the listed Studio routes, viewports, themes and interactions.",
+    "Full-page phone screenshots place the fixed bottom bar at the initial viewport position; separate end-of-page geometry confirms it does not prevent access to the footer.",
+    "Original five-judge proposal votes are separate and have not been replaced by this review."
+  ]
+}

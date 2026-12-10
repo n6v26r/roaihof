@@ -14,16 +14,17 @@ export function RankingPage({ kind }: { kind: RankingKind }) {
   const title = kind === 'people' ? 'People ranking' : kind === 'schools' ? 'Schools ranking' : 'County ranking';
 
   return (
-    <div className="page-stack">
-      <section className="terminal-panel route-heading">
+    <div className="page-stack ranking-page">
+      <section className="terminal-panel route-heading ranking-heading">
         <div>
-          <p className="eyebrow">Ranking</p>
+          <p className="eyebrow">Rankings</p>
           <h1>{title}</h1>
-          <p className="muted-line">Sorted by medals, prizes, best places, selections, and international results by filter.</p>
+          <p className="muted-line">Medals, prizes, selections and results.</p>
         </div>
-        <FilterBar filters={filters} onChange={setFilters} />
+        <FilterBar filters={filters} onChange={setFilters} kind={kind} />
       </section>
-      <section className="terminal-panel">
+      <section className="terminal-panel ranking-content">
+        <p className="sr-only" role="status">{rows.length} matching {kind}.</p>
         <RankingTable rows={rows} kind={kind} />
       </section>
     </div>

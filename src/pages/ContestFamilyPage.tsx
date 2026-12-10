@@ -17,7 +17,7 @@ export function ContestFamilyPage({ family, indexes }: { family: ContestFamily; 
   const future = family === 'CEOAI' && scoreboards.length === 0;
 
   return (
-    <div className="page-stack">
+    <div className="page-stack contest-family-page">
       <section className="terminal-panel route-heading">
         <div>
           <p className="eyebrow">Contest</p>
@@ -33,7 +33,7 @@ export function ContestFamilyPage({ family, indexes }: { family: ContestFamily; 
         years.map((year) => {
           const editionScoreboards = scoreboards.filter((scoreboard) => scoreboard.year === year);
           return (
-            <section className="terminal-panel" key={year}>
+            <section className="terminal-panel edition-panel" key={year}>
               <SectionHeader icon={Database} title={`${family} ${year}`} />
               <div className="scoreboard-grid">
                 {editionScoreboards.map((scoreboard) => {

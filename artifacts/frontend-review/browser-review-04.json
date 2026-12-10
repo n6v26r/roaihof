@@ -1,0 +1,53 @@
+{
+  "reviewer": "Luna browser review 04",
+  "date": "2026-12-10",
+  "design": "Ledger",
+  "browser": "Chromium",
+  "themes": [
+    "mocha",
+    "latte"
+  ],
+  "viewportWidths": [
+    1440,
+    390,
+    320
+  ],
+  "routes": [
+    "/",
+    "/contests/onia",
+    "/rankings/people",
+    "/people/ilie-goga-radu",
+    "/people/dedu-razvan-matei",
+    "/sources"
+  ],
+  "results": {
+    "staticHoverChecks": 66,
+    "staticHoverFailures": 0,
+    "conditionalChecks": 12,
+    "conditionalFailures": 0,
+    "provenanceExpandedLinkChecks": 4,
+    "provenanceExpandedLinkFailures": 0
+  },
+  "verified": [
+    "Directory entries, competition links, navigation, scoreboard cards, table links, filters, profile breadcrumbs and pills, source links, and disclosure summaries were hovered across both palettes and all three widths.",
+    "No hover target changed width or height. Scroll-to-element during the long Sources page was excluded from layout movement; the disclosure divider kept its neutral color.",
+    "After entering search text, Filter reset appeared and used Lavender on hover in both themes at desktop and 320px.",
+    "Judge username label and plain-text value had matching neutral text at rest. The mlcompete username label and linked value matched neutral at rest and Lavender on hover; its underline followed the same color.",
+    "After opening a provenance disclosure, source rows were present as anchors (.provenance-row). Hover kept the parent divider neutral and preserved row dimensions in both themes at desktop and 320px."
+  ],
+  "screenshots": [
+    "browser-review-04/mocha-home.png",
+    "browser-review-04/latte-home.png",
+    "browser-review-04/mocha-contests-onia.png",
+    "browser-review-04/latte-contests-onia.png",
+    "browser-review-04/mocha-people-ilie-goga-radu.png",
+    "browser-review-04/latte-people-ilie-goga-radu.png"
+  ],
+  "fixes": [
+    "Neutral passive borders for scoreboard cards on hover/focus.",
+    "Inactive navigation keeps its transparent bottom edge; active navigation retains the Lavender underline while other edges stay neutral.",
+    "Judge and mlcompete username labels and values share neutral resting ink and Lavender hover/focus; username underline uses currentColor.",
+    "Removed obsolete Studio and Terminal interaction selectors."
+  ],
+  "source": "src/styles/interactions.css"
+}

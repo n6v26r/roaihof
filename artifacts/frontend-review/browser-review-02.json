@@ -1,0 +1,87 @@
+{
+  "reviewer": "browser-review-02",
+  "reviewed_on": "2026-12-10",
+  "design": "ledger",
+  "scope": "Shared ranking, profile, result, school, county and contest workflows in live Chromium. The latest user selection is Ledger only.",
+  "target": "http://127.0.0.1:5173",
+  "viewports": [
+    320,
+    390,
+    1440
+  ],
+  "themes": [
+    "mocha",
+    "latte"
+  ],
+  "workflow_results": {
+    "passes": [
+      "ONIA family to IX-X scoreboard and back navigation",
+      "ROAI and Lot filters, username search, original filtered rank preserved, reset",
+      "Ranking to Dedu person page navigation and scrolling to Lot results",
+      "County school list expansion beyond three entries and collapse back to three",
+      "Long school title layout at phone and desktop widths"
+    ],
+    "captured_states": 42,
+    "horizontal_overflow_cases": 0,
+    "pageerror_cases": 0,
+    "manifest": "/tmp/roaihof-browser-review-02/captures.json"
+  },
+  "final_screenshots_visually_inspected": [
+    "/tmp/roaihof-browser-review-02/latte-320-ranking-filtered.png",
+    "/tmp/roaihof-browser-review-02/latte-320-school-long-title.png",
+    "/tmp/roaihof-browser-review-02/mocha-390-county-expanded.png",
+    "/tmp/roaihof-browser-review-02/mocha-320-person-lot.png",
+    "/tmp/roaihof-browser-review-02/mocha-1440-school-long-title.png",
+    "/tmp/roaihof-browser-review-02/latte-back-focus.png"
+  ],
+  "interaction_state_results": {
+    "ledger_cases": 14,
+    "resting_link_ink": {
+      "mocha": "#cdd6f4",
+      "latte": "#4c4f69"
+    },
+    "hover_and_focus_ink": {
+      "mocha": "#b4befe",
+      "latte": "#7287fd"
+    },
+    "keyboard_focus_outline": "2px Lavender; focus-visible matched",
+    "tested_controls": [
+      "Directory entry",
+      "Ranking person link",
+      "Parent-page back link",
+      "Profile metadata link",
+      "Result source icon",
+      "Contest edition link",
+      "Source group summary"
+    ],
+    "all_tested_hover_and_focus_colors_pass": true,
+    "manifest": "/tmp/roaihof-browser-review-02/interaction-states.json"
+  },
+  "findings": [
+    {
+      "id": "BR02-01",
+      "status": "resolved_and_verified",
+      "route": "/scoreboards/onia-2026-ix-x",
+      "element": ".page-trail a",
+      "finding": "The earlier cramped arrow/text presentation is corrected.",
+      "verification": "Computed inline-flex, 8px gap and 44px target height. The final focused back-link screenshot shows clear separation and room for the focus ring.",
+      "evidence": "/tmp/roaihof-browser-review-02/latte-back-focus.png"
+    },
+    {
+      "id": "BR02-02",
+      "status": "final_recheck_pending",
+      "route": "/contests/onia",
+      "element": "a.scoreboard-card:hover",
+      "finding": "The interaction probe still observed the edition separator changing from surface0 to Lavender on hover: Mocha rgb(49, 50, 68) to rgb(180, 190, 254), Latte rgb(204, 208, 218) to rgb(114, 135, 253). Latest user instruction requires passive dividers to remain neutral.",
+      "recommendation": "Include the older scoreboard-card:hover border-color rule in the Luna hover audit, in addition to the generic interaction hover rule. Recheck after the parent correction.",
+      "evidence": "/tmp/roaihof-browser-review-02/interaction-states.json"
+    }
+  ],
+  "geometry_conclusion": "No clipping, overlap or awkward wrapping was found in the six final screenshots inspected. Lot result/score pairs, expanded school rows and long titles fit. Automated overflow and workflow checks passed in all six viewport/theme combinations.",
+  "limitations": [
+    "42 states were captured and measured; this reviewer visually inspected the six final screenshots listed, plus earlier ONIA scoreboard views before the neutral-link correction.",
+    "Final passive-divider hover verification is delegated to the newly requested Luna review.",
+    "No claim is made about favicon/banner changes or removal of the alternative designs, which were being implemented after this capture."
+  ],
+  "source_edits": []
+}

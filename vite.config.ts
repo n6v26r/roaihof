@@ -9,12 +9,16 @@ type CommitInfo = {
 };
 
 const repositoryUrl = 'https://github.com/n6v26r/roaihof';
+// Preserve Host and Origin so the voting API can verify same-origin requests.
+const apiProxy = { '/api/theme-vote': { target: 'http://127.0.0.1:5174' } };
 
 export default defineConfig(async () => {
   const commit = await resolveCommitInfo();
 
   return {
     plugins: [react()],
+    server: { proxy: apiProxy },
+    preview: { proxy: apiProxy },
     define: {
       __ROAIHOF_COMMIT__: JSON.stringify(commit)
     },

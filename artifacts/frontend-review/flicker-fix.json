@@ -1,0 +1,123 @@
+{
+  "issue": "Preview tabs repeatedly rewrote shared design preferences, causing other pages to alternate layouts and become unresponsive.",
+  "reproduction": "Open Ledger and Studio URL previews in the same browser context, then open an ordinary people ranking page.",
+  "cause": "The storage-event handler wrote the pinned URL design back to shared localStorage, creating a feedback loop between tabs.",
+  "fix": "URL previews are stored per tab in sessionStorage. The storage listener only reads preferences. Only an explicit menu choice writes the shared default. The root attribute is changed only when its value differs.",
+  "before": [
+    {
+      "url": "http://127.0.0.1:5173/?design=ledger",
+      "writes": 14611,
+      "storage": 14609,
+      "appearance": 14613,
+      "designChanges": 14612,
+      "designs": [
+        "ledger"
+      ],
+      "errors": [],
+      "currentDesign": "ledger"
+    },
+    {
+      "url": "http://127.0.0.1:5173/?design=studio",
+      "writes": 14617,
+      "storage": 14615,
+      "appearance": 14619,
+      "designChanges": 14618,
+      "designs": [
+        "studio"
+      ],
+      "errors": [],
+      "currentDesign": "studio"
+    },
+    {
+      "url": "http://127.0.0.1:5173/rankings/people",
+      "writes": 0,
+      "storage": 28900,
+      "appearance": 28347,
+      "designChanges": 28346,
+      "designs": [
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio",
+        "ledger",
+        "studio"
+      ],
+      "errors": [],
+      "currentDesign": "ledger"
+    }
+  ],
+  "after": [
+    {
+      "url": "http://127.0.0.1:5173/?design=ledger",
+      "writes": 0,
+      "storage": 0,
+      "appearance": 2,
+      "designChanges": 1,
+      "designs": [
+        "ledger"
+      ],
+      "errors": [],
+      "currentDesign": "ledger"
+    },
+    {
+      "url": "http://127.0.0.1:5173/?design=studio",
+      "writes": 0,
+      "storage": 0,
+      "appearance": 2,
+      "designChanges": 1,
+      "designs": [
+        "studio"
+      ],
+      "errors": [],
+      "currentDesign": "studio"
+    },
+    {
+      "url": "http://127.0.0.1:5173/rankings/people",
+      "writes": 0,
+      "storage": 0,
+      "appearance": 2,
+      "designChanges": 1,
+      "designs": [
+        "ledger"
+      ],
+      "errors": [],
+      "currentDesign": "ledger"
+    }
+  ],
+  "after_note": "One initial root design assignment is expected during prepaint initialization. There are no repeated writes, storage events or alternating designs.",
+  "regression_test": "tests/visual/stability.spec.ts covers four simultaneous previews, an ordinary tab, explicit saved preference, navigation, reload, search and a fresh tab, with normal motion settings."
+}

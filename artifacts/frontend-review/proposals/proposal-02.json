@@ -1,0 +1,77 @@
+{
+  "id": "A02",
+  "title": "Ledger: a compact, readable Hall of Fame",
+  "thesis": "Treat ROAIHOF as a clear results ledger: quiet surfaces, consistent compact geometry, full readable names, and mobile cards whose metrics flow horizontally. Apply the same structure across the full site and vary visual tokens without duplicating ranking/data logic.",
+  "changes": [
+    {
+      "id": "A02-1",
+      "title": "Create a coherent ledger visual system across every route",
+      "files": ["src/styles/app.css", "src/App.tsx", "src/components/layout/Header.tsx"],
+      "rationale": "The current heavy panel shadows, grid background, bordered metadata, and nested boxed metrics all compete with the data. A restrained shared system makes an alternative feel complete across dashboard, profiles, rankings, scoreboards, family pages, and the untouched Sources page.",
+      "implementation": "Introduce semantic spacing/radius/heading/table tokens and a data-frontend variant selector separate from data-theme. All four alternatives must use the exact Catppuccin Latte light and Mocha dark palettes, with actual data-theme=latte/mocha values, OS color-scheme detection, and migration from legacy dark/light preferences. Ledger uses the required base/text/surface colors with the palette's green accent, no body grid, subtle single-line borders, 4px corners, no panel shadows, and tabular numeric typography. Reuse shared components and existing content. Other alternatives vary layout, typography, borders and palette accent choice only, so four options stay internally consistent and all existing routes work. Keep selection persistable without changing canonical routes or producing hydration differences.",
+      "mobile": "Use 12px page gutters, 12–16px panel spacing, no nested surface decoration, and the same page-color record backgrounds requested in history. Typography stays at least 14px for primary table content.",
+      "acceptance": "Every route uses the selected variant consistently in exact Catppuccin Latte/Mocha colors; data-theme values are latte/mocha; OS detection and migration from legacy dark/light preferences work; source accordions inherit tokens without editing dirty SourcesPage.tsx; direct nested-route hydration has no warnings; choosing a variant adds no network dependency.",
+      "priority": "P1"
+    },
+    {
+      "id": "A02-2",
+      "title": "Make ranking cards read as compact records with reliable long-name wrapping",
+      "files": ["src/components/RankingTable.tsx", "src/styles/app.css"],
+      "rationale": "Current mobile ranking rows use a flex mixture of cells, abbreviated generated labels, nested medal boxes, and a potentially long subtitle. Dense information can be clearer without hiding names or changing ranks.",
+      "implementation": "Give ranking cells stable semantic classes instead of styling exclusively through data-label strings. Use a two-column mobile record grid: narrow rank rail plus a minmax(0,1fr) name area, followed by one wrapping horizontal metric strip for medals/prizes/selections/years. Preserve row.rank and matchedUsername. Set min-width:0 on name wrappers and overflow-wrap:anywhere only on names/usernames as a final fallback; allow natural multi-line names without ellipses. Use tabular-nums and aligned numeric cells on desktop. Retain all values and existing preview limits.",
+      "mobile": "At 390px common ranking rows should fit in roughly two to three content lines; long school names may grow naturally. Metric labels stay short, but actual accessible labels identify Gold/Silver/Bronze instead of relying on color alone. Years can wrap on their own at 320px, with no horizontal page scroll.",
+      "acceptance": "Search for a username preserves the original rank and colored username; a long Romanian school name and a long hyphenated contestant name remain fully readable at 320px; all medal/prize/selection/year values are present; the top-3 expansion behavior and home top-8 preview remain unchanged.",
+      "priority": "P0"
+    },
+    {
+      "id": "A02-3",
+      "title": "Stabilize mobile result-card geometry and recover wasted source width",
+      "files": ["src/components/ResultsTable.tsx", "src/styles/app.css"],
+      "rationale": "ResultsTable conditionally emits many columns, while mobile order/flex rules infer structure with :has(). In particular, the desktop source width of 70px survives mobile even when the icon shrinks to 12px. Optional fields and split Lot scores need a predictable compact layout.",
+      "implementation": "Keep the existing mergeDisplayRows and scoreboard-link helpers unchanged. Add presentation-only row classes for available heading/metric cells and define explicit mobile grid placement. Heading is contest/name plus source icon(s), with year aligned at the edge and no Year label. School gets a full-width secondary line only when present. Place and score form the first pair; result and medal form the second; absent fields expand the remaining member rather than leave empty slots. Reset mobile source cell width:auto and reserve only its actual hit area. Keep split Lot target/value chips stacked and aligned within place/score cells.",
+      "mobile": "Card background remains var(--bg). Source stays visually icon-only without a box, with a transparent 32–40px interaction area. Contest/grade stays together where possible; names can wrap; max-width:100% and min-width:0 prevent a long score or school from escaping. No forced horizontal table scrolling on phones.",
+      "acceptance": "At 320px and 390px verify a single-result profile, multi-student county, ROAI merged Lot with two targets, national medal+prize rows, and international rows with no medal. Year and contest remain present in grouped profiles; place/score precede result/medal; no source field appears on ROAI Lot scoreboards; no clipped chips or overlapping values.",
+      "priority": "P0"
+    },
+    {
+      "id": "A02-4",
+      "title": "Make desktop and tablet tables allocate space to names instead of fixed minimum widths",
+      "files": ["src/components/RankingTable.tsx", "src/components/ResultsTable.tsx", "src/styles/app.css"],
+      "rationale": "The unconditional 760px ranking and 900px results minimum widths create unnecessary scrolling for sparse tables, while wide county tables need deliberate readable name columns. A tablet should not fall into an awkward half-desktop state.",
+      "implementation": "Expose a narrow/wide presentation class from the number and kinds of visible columns. Sparse result tables can have min-width:0 and fill their container; genuinely wide tables keep a scoped horizontal overflow region. Allocate fixed compact widths only to year/place/source and use flexible bounded name/school columns. Keep numbers and short contest codes unbroken, while names wrap naturally. Use subtle row separators and hover/focus-within highlighting. Make overflow regions keyboard-focusable and label them when they genuinely scroll.",
+      "mobile": "Continue the compact-card switch for phone-sized containers. At 768px and 900px use either the readable card layout or a contained table based on the actual available width, never squeeze 10 columns into unreadable text. Avoid page-level overflow.",
+      "acceptance": "A sparse single-contest/single-school table does not scroll unnecessarily; a multi-column county table retains visible source/score data in its own scroll region; headings and numeric columns do not split mid-token; all routes pass document scrollWidth <= clientWidth at tested viewports.",
+      "priority": "P1"
+    },
+    {
+      "id": "A02-5",
+      "title": "Reduce mobile chrome while making controls easier to use",
+      "files": ["src/components/layout/Header.tsx", "src/components/FilterBar.tsx", "src/components/StatGrid.tsx", "src/styles/app.css"],
+      "rationale": "At mobile widths the three summary cards become three full rows, and filters stack individually while nav labels disappear. This consumes the first screen before users reach data and leaves navigation harder to identify.",
+      "implementation": "Keep a compact brand row with 44px theme target, then a short five-item navigation row with readable short labels and aria-current. Keep search full-width and place the two selectors side by side where they fit. Make home summary values one compact three-column strip and entity stats a stable two-column grid; use 56–64px stat heights instead of the current desktop-like blocks. Give selects and search real accessible names while retaining concise visual presentation.",
+      "mobile": "At 320px show compact text labels beneath or beside nav icons; at 390px two selectors fit on one row and search stays 44px tall. Long headings wrap with comfortable line-height. Normal browser zoom remains supported.",
+      "acceptance": "The first ranking or contest section begins substantially earlier than the current mobile baseline without hiding content; all nav/theme/filter controls have at least 44px primary hit targets; filters remain fully usable with keyboard and touch; no extra explanatory copy is introduced.",
+      "priority": "P1"
+    },
+    {
+      "id": "A02-6",
+      "title": "Add shared focus, table-label, and medal semantics without extra visual clutter",
+      "files": ["src/components/RankingTable.tsx", "src/components/ResultsTable.tsx", "src/components/ExpandableRankingBlock.tsx", "src/components/layout/Header.tsx", "src/styles/app.css"],
+      "rationale": "Only some controls have explicit focus styling; medal counts rely heavily on color, source links rely on title text, and expansion buttons do not expose state. These can be corrected while preserving the minimal appearance.",
+      "implementation": "Add a global high-contrast :focus-visible style for links/buttons/inputs/selects; make icon-only source links have aria-label values using the source title and mark icons decorative; use scope=col and a visually hidden table caption or label; give medal counts accessible Gold/Silver/Bronze labels; set aria-expanded and aria-controls on list toggles. Keep accessible table headers available when the visual mobile header row is hidden. Respect prefers-reduced-motion for the existing accordion transition.",
+      "mobile": "Invisible interaction padding helps source icons without drawing the box the user rejected. Focus rings remain inside the scrollable region or have enough inset space to avoid clipping. Record reading order follows visible heading/metrics order.",
+      "acceptance": "Tab through home, rankings, profile results, expansion buttons, and source links with visible focus; screen-reader names identify filters, medal counts, and source destinations; all active/focused states remain distinguishable in each frontend and both themes.",
+      "priority": "P0"
+    },
+    {
+      "id": "A02-7",
+      "title": "Use a fixed visual regression matrix for all four working alternatives",
+      "files": ["scripts/visual-regression.mjs (new)", "package.json", "visual-baselines or review artifacts (new, destination chosen by integrator)"],
+      "rationale": "A CSS-only palette check will miss conditional result fields, long Romanian names, breakpoint failures, and SSR mismatches. Four complete frontends need the same representative route and interaction coverage.",
+      "implementation": "Capture the untouched baseline first. For each alternative capture stable full-page screenshots at 320/390/768/1440 widths and both color modes on representative home, rankings, person, school, county, family, national scoreboard, merged Lot, international scoreboard, and Sources routes. Add overflow assertions, no console/hydration errors, filter/search interaction, username match with stable rank, expand/collapse, theme persistence, and direct nested route loads. Disable animation and fix viewport/theme before capture. Review intentional redesign differences, then save candidate baselines and compare a second identical run to catch nondeterminism. Produce a contact sheet/report linking each screenshot and any differences.",
+      "mobile": "The 320px pass specifically targets source/year collision, long names, two-target Lot chips, prize/medal wrapping, and touch controls. The 768px pass catches tablet gaps between desktop tables and phone cards.",
+      "acceptance": "All four alternatives render every representative route; zero page-level overflow, clipped controls, console errors, or hydration warnings; reviewed baseline changes are documented; repeated captures match within a small explicit antialiasing tolerance; frontend test suite and build pass without regenerating or modifying dirty data.",
+      "priority": "P0"
+    }
+  ]
+}

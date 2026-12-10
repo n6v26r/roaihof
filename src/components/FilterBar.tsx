@@ -1,10 +1,11 @@
-import { Filter, Search } from 'lucide-react';
-import type { CircuitFilter, Filters, StageFilter } from '../lib/types';
+import { Filter, Search, X } from 'lucide-react';
+import type { CircuitFilter, Filters, RankingKind, StageFilter } from '../lib/types';
 
 interface FilterBarProps {
   filters: Filters;
   onChange: (filters: Filters) => void;
   showSearch?: boolean;
+  kind?: RankingKind;
 }
 
 const circuits: Array<{ value: CircuitFilter; label: string }> = [
@@ -23,11 +24,24 @@ const stages: Array<{ value: StageFilter; label: string }> = [
   { value: 'lot', label: 'Lot' }
 ];
 
-export function FilterBar({ filters, onChange, showSearch = true }: FilterBarProps) {
+export function FilterBar({ filters, onChange, showSearch = true, kind = 'people' }: FilterBarProps) {
   return (
     <div className="filter-bar" aria-label="filters">
+      {showSearch ? (
+        <label className="field field-search">
+          <Search size={16} aria-hidden="true" />
+          <span className="sr-only">{kind === 'people' ? 'Search names or usernames' : `Search ${kind}`}</span>
+          <input
+            value={filters.query}
+            onChange={(event) => onChange({ ...filters, query: event.target.value })}
+            placeholder={kind === 'people' ? 'Name or username' : `Search ${kind}`}
+            type="search"
+          />
+        </label>
+      ) : null}
       <label className="field">
         <Filter size={16} aria-hidden="true" />
+        <span className="sr-only">Competition</span>
         <select
           value={filters.circuit}
           onChange={(event) => onChange({ ...filters, circuit: event.target.value as CircuitFilter })}
@@ -40,7 +54,7 @@ export function FilterBar({ filters, onChange, showSearch = true }: FilterBarPro
         </select>
       </label>
       <label className="field">
-        <span className="field-mark">ST</span>
+        <span className="sr-only">Stage</span>
         <select value={filters.stage} onChange={(event) => onChange({ ...filters, stage: event.target.value as StageFilter })}>
           {stages.map((stage) => (
             <option key={stage.value} value={stage.value}>
@@ -49,16 +63,10 @@ export function FilterBar({ filters, onChange, showSearch = true }: FilterBarPro
           ))}
         </select>
       </label>
-      {showSearch ? (
-        <label className="field field-search">
-          <Search size={16} aria-hidden="true" />
-          <input
-            value={filters.query}
-            onChange={(event) => onChange({ ...filters, query: event.target.value })}
-            placeholder="Search"
-            type="search"
-          />
-        </label>
+      {filters.query || filters.circuit !== 'merged' || filters.stage !== 'all' ? (
+        <button type="button" className="filter-reset" onClick={() => onChange({ circuit: 'merged', stage: 'all', query: '' })}>
+          <X size={14} aria-hidden="true" /> Reset filters
+        </button>
       ) : null}
     </div>
   );

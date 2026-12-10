@@ -1,0 +1,172 @@
+{
+  "id": "A06",
+  "title": "Journal — a compact editorial archive",
+  "thesis": "A complete, publication-like frontend: restrained serif headlines, readable sans-serif records, open page surfaces and fine horizontal rules. A narrow masthead and compact statistical ledger let the actual competitors and results carry the page. Every route uses the same visual grammar, with the supplied Catppuccin Mocha and Latte tokens as the only palette.",
+  "changes": [
+    {
+      "id": "A06-1",
+      "title": "Establish a shared editorial shell and exact Catppuccin roles",
+      "files": [
+        "src/styles/themes.css",
+        "src/styles/app.css",
+        "src/App.tsx",
+        "src/components/layout/Header.tsx",
+        "index.html"
+      ],
+      "rationale": "The current grid background, deep panel shadows and repeated framed boxes compete with the results. A consistent rule-based page system creates a visibly distinct alternative without extra content or heavier assets.",
+      "implementation": [
+        "Implement the Journal alternative through one root design attribute/class and shared CSS, preserving the existing route/data components. Keep the four-alternative selector separate from content and preserve the selected design across normal navigation.",
+        "Use the exact supplied [data-theme=mocha] and [data-theme=latte] variables, unchanged. Map page to --base, subtle sections to --mantle, primary content to --text, secondary content to --subtext1, hairline dividers to --surface0, links/focus to --mauve. The palette values must not differ by design.",
+        "Remove grid decoration and heavy shadows; use flat page surfaces with fine horizontal section rules. Limit filled surfaces to controls, selected navigation and small award tokens.",
+        "Use Georgia, Cambria, Times New Roman, serif for h1 and large family names; system sans-serif for body and records; tabular numerals for numerical fields. No external font requests. Desktop h1 clamp(2rem, 3.2vw, 3rem), line-height 1.14; mobile h1 clamp(1.7rem, 7vw, 2.2rem), line-height 1.16.",
+        "Preserve OS preference and immediate pre-paint theme initialization. Migrate saved dark/light to mocha/latte; the actual DOM and saved new choices use mocha/latte. Keep deterministic SSR/hydration and existing route/SEO behavior."
+      ],
+      "mobile": "Page gutters 14px at 320–430px; no fixed minimum page width. Headings wrap naturally at word boundaries, with overflow-wrap:anywhere only as a last resort for an unbreakable name. Section gaps 18px and interior spacing 12px keep the editorial treatment compact.",
+      "acceptance": [
+        "All supplied palette variables match exactly in both themes; no off-palette literal theme colors.",
+        "Every route, including not-found, uses the same typography, link, control, divider and focus treatment.",
+        "At 320px and 200% zoom, long school titles and Romanian diacritics remain visible with no clipping or page overflow.",
+        "No new remote assets, data requests, backend changes or route/SEO changes."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A06-2",
+      "title": "Make the masthead and search controls readable and shallow",
+      "files": [
+        "src/components/layout/Header.tsx",
+        "src/components/FilterBar.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "Five icon-only mobile navigation items hide the site structure, while stacked filters delay the content. The archive should be easy to navigate without a large toolbar.",
+      "implementation": [
+        "Use a single desktop masthead with the existing brand and five plain text navigation links; active links get a mauve underline and aria-current. A person detail activates People, a school detail Schools and a county detail Counties.",
+        "Below 640px use a compact brand/theme line followed by one five-column text navigation row. Retain the existing short labels and hide decorative nav icons if necessary instead of hiding the text. Keep the theme control at least 40px square.",
+        "Place search first in the FilterBar DOM. Below it, place the two selectors side by side with minmax(0,1fr). Give controls explicit accessible names such as Search, Circuit and Stage without adding a prose legend.",
+        "Style inputs with one soft filled surface and a bottom rule rather than nested framed boxes. Use a visible 2px focus outline and keyboard focus styling for all links and buttons."
+      ],
+      "mobile": "Navigation text can use 11–12px at 320px but touch cells stay at least 40px tall. Search and selectors each use 42–44px height; select content may truncate within its own field, while the full selected value remains programmatically available. Masthead stays at or below about 104px.",
+      "acceptance": [
+        "The five mobile destinations have visible labels at 320, 390 and 768px.",
+        "Keyboard navigation reaches search before its secondary selectors and all controls expose meaningful names.",
+        "Active navigation remains correct on each entity detail route.",
+        "No nav, selected option or theme control overlaps adjacent content."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A06-3",
+      "title": "Turn the home route into a concise editorial front page",
+      "files": [
+        "src/pages/DashboardPage.tsx",
+        "src/components/SummaryCard.tsx",
+        "src/components/layout/SectionHeader.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "The baseline mobile home spends roughly 300px on three summary cards before rankings. An editorial front page should put discovery and people within the first screen while retaining familiar family grouping.",
+      "implementation": [
+        "Retain the main title and short family line, but reduce their container to a page introduction without a surrounding panel. Keep the year span; omit the redundant entries/nominale chips.",
+        "Combine People, Schools and Counties summary values into a single compact three-column ledger with thin vertical separators, labels above tabular values and no icons or large tiles.",
+        "Use an asymmetrical desktop home body: ranking in an 8/12 column region and the vertically listed contest families in a 4/12 index region. Align both sections to the top without equal-height stretching.",
+        "Render family links as restrained one-line/short two-line entries with a prominent serif family abbreviation, year range below and a subtle directional affordance. Keep ONIA, ROAI, IAIO, IOAI and CEOAI distinct; do not group by year on home.",
+        "Search results use simple ruled rows with a clear primary name, small existing metadata and matched username. Preserve home-only commit footer and its first-line title behavior."
+      ],
+      "mobile": "Keep the three summary values on one row, approximately 56–64px tall, and maintain the current content order. The first ranking record should appear by roughly 540px at a 390px viewport. Family links remain vertical, but only 52–60px each rather than large blocks.",
+      "acceptance": [
+        "At 390x844, the home shows the beginning of actual ranking records without scrolling.",
+        "All five contest families remain independently linked and retain year context.",
+        "Desktop ranking and family sections start at the same vertical coordinate with no artificial blank height.",
+        "Search preserves the original ranks, matches usernames and works identically in all variants."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A06-4",
+      "title": "Unify rankings and result records as compact ruled tables",
+      "files": [
+        "src/components/RankingTable.tsx",
+        "src/components/ResultsTable.tsx",
+        "src/components/GroupedResultsTable.tsx",
+        "src/components/resultsTableModel.ts",
+        "src/styles/app.css"
+      ],
+      "rationale": "Long Romanian names are the primary content; they should have space and readable type. The current mobile frames, rank blocks and tiny labels consume space while some numerical context repeats.",
+      "implementation": [
+        "Desktop rankings use thin row separators, a narrow tabular rank column, a flexible name column and right-aligned metric columns. Table headings use small sentence-case sans-serif text rather than letterspaced mono.",
+        "Keep result tables semantically intact on desktop. Use widths that prioritize names and schools; allow school/name wrapping, but never break scores, years or short contest abbreviations.",
+        "On mobile preserve the established compact card model, using page-colored records separated only by rules. Put ranking rank beside the name, then one metrics line below. Do not duplicate the medal triplet in both the subtitle and the medal cells; retain participation context separately.",
+        "For mobile result records retain year and contest/grade in the top line, source affordance at the end, identity on a wrapping line when needed, place/score in one line and prize/medal in the next. Keep existing data-dependent deduplication rules; do not alter resultsTableModel semantics.",
+        "Map medal markers to canonical --yellow, --lavender and --peach while keeping their words/counts in --text for Latte contrast. Use --teal for selection accents. Give labels enough contrast using --subtext1 rather than low-contrast overlays.",
+        "Reset the fixed desktop source-cell width on mobile, retain a small discrete icon and provide at least a 32px target, 40px on coarse pointers. Keep Lot split destinations in compact stacked chips, and keep source omission where the current ROAI Lot rules require it."
+      ],
+      "mobile": "Cards must not revert to vertically stacked label-value lists or mandatory horizontally scrolling desktop tables. At 320px a long name may add a line without pushing place/score over its content. Use a breakpoint based on the table content, testing 640–900px as well as phones.",
+      "acceptance": [
+        "Long school/person names never overlap adjacent metrics at 320, 390, 768 and 1440px.",
+        "Every result still shows year plus contest/grade, including a person with one result.",
+        "Națională, Baraj, Lot and Internațional grouping, raw score/max, original rankings and prize-versus-medal distinctions remain unchanged.",
+        "Merged Lot rows retain named split destinations and exactly one qualification result, with no Medal field introduced.",
+        "Mobile records remain compact and source icons have distinct accessible names and usable targets."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A06-5",
+      "title": "Carry the editorial hierarchy through every detail and archive route",
+      "files": [
+        "src/components/layout/EntityPage.tsx",
+        "src/components/StatGrid.tsx",
+        "src/components/ExpandableRankingBlock.tsx",
+        "src/pages/EntityPages.tsx",
+        "src/pages/ScoreboardPage.tsx",
+        "src/pages/ContestFamilyPage.tsx",
+        "src/pages/RankingPage.tsx",
+        "src/pages/SourcesPage.tsx",
+        "src/pages/NotFoundPage.tsx",
+        "src/styles/app.css"
+      ],
+      "rationale": "A complete alternative must address each route rather than only restyling the dashboard. Shared page anatomy makes the site feel like one carefully edited reference work.",
+      "implementation": [
+        "Person, school, county and scoreboard routes share an open title block: eyebrow, serif title, existing usernames/meta links, then one compact statistical ledger underneath. Use four columns at desktop and three on phones, with 52–60px cells and no heavy boxes.",
+        "Keep username order, lowercase display and restrained platform distinction using canonical palette tokens; do not add pill borders. Keep title width fluid so a long school name cannot squeeze stats into unreadability.",
+        "Place county/school Top lists as short ruled sections above results. Preserve the three-row initial limit and existing expansion action. Place section labels on a single horizontal rule; keep stage order and all current stats semantics.",
+        "Contest family pages become a year index: a 96–120px serif year rail at desktop and a flexible list of scoreboard links to its right. On mobile each year is a compact full-width heading immediately followed by ruled board links. Keep classes, stages and existing canonical destinations unchanged.",
+        "Ranking routes use the same open page title and a search-first filter row immediately above the table; reduce repetitive eyebrow/title duplication where CSS can do so without adding text.",
+        "Sources becomes a clear reference index using its existing native disclosures: family heading, status, compact nested source rows, visible source links and natural URL wrapping. Apply CSS around the existing dirty file without overwriting its content; preserve disclaimer, contact, TODO and provenance behavior.",
+        "The not-found route uses the same serif title, short existing copy and home link; empty states, expanded lists and future-family states inherit the same spacing and link patterns."
+      ],
+      "mobile": "Place stats below the title rather than beside it at all phone sizes. A long school heading may wrap to three lines without colliding with the ledger. Edition year rails collapse before 640px; Sources URLs use overflow-wrap:anywhere while normal titles wrap at words.",
+      "acceptance": [
+        "Home, three ranking kinds, three entity kinds, contest family, national scoreboard, merged Lot scoreboard, international scoreboard, Sources and not-found all look intentionally designed.",
+        "Entity national-only statistics, international scoreboard medals, guest display and Baraj exclusions are identical to the current implementation.",
+        "Existing SourcesPage changes are preserved byte-for-byte unless a narrow additive presentation edit is required and reviewed.",
+        "Expanded Top lists and source disclosures remain functional and readable in both themes."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A06-6",
+      "title": "Validate Journal with a route, viewport and theme screenshot matrix",
+      "files": [
+        "scripts or tests for frontend visual checks",
+        "src/styles/app.css",
+        "src/components/layout/Header.tsx"
+      ],
+      "rationale": "The historic regressions cluster around long titles, tablet tables, mobile first-screen height and dense Lot records. A broad route matrix plus targeted interactions checks the actual risks of this alternative.",
+      "implementation": [
+        "Capture before/after screenshots at 320, 390, 768 and 1440 CSS pixels with both canonical themes, stable browser/font settings and reduced motion. Baseline comparison is for identifying accidental losses; the editorial design intentionally changes pixels.",
+        "Cover home, each ranking kind, a person with long name, a single-result person, a long school, a county, a contest family, national/merged Lot/international scoreboards, Sources expanded/collapsed and not-found.",
+        "Assert document width does not exceed the viewport, text boxes do not overlap neighboring metric cells and interactive controls remain within viewport bounds. Inspect screenshots manually for awkward wraps, oversized whitespace and low-contrast captions.",
+        "Exercise theme switch, legacy preference migration, OS default, filter/search, original rank retention, top-list expansion, source disclosures and direct nested-route hydration.",
+        "After deliberate visual approval, keep stable Journal snapshots for future regression diffs. Run the existing appropriate frontend type/build and relevant rendering/model checks without adding tests that merely mirror CSS declarations."
+      ],
+      "mobile": "Include a coarse-pointer phone run and a keyboard-only narrow viewport. Verify first-result visibility, long diacritics, mixed-width numbers, two-target Lot rows and real zero scores rather than only ideal short-name screenshots.",
+      "acceptance": [
+        "No horizontal page overflow or clipped content in the matrix.",
+        "No route throws, loses data context or changes ranking/result semantics.",
+        "No accidental visual regressions remain after reviewing screenshot differences; intentional Journal changes are documented.",
+        "Both exact themes pass a manual text/focus contrast inspection, with small text using appropriate foreground tokens."
+      ],
+      "priority": "P0"
+    }
+  ]
+}

@@ -76,8 +76,10 @@ export function scoreboardHrefForResult(result: Result, contest: Contest): strin
       if (section === 'IX-X') return '/scoreboards/roai-2026-ix-x';
       if (section === 'XI-XII') return '/scoreboards/roai-2026-xi-xii';
     }
-    if (result.circuit === 'ROAI' && result.year === 2025 && result.grade) {
-      return `/scoreboards/roai-2025-clasa-${result.grade}`;
+    if (result.circuit === 'ROAI' && result.year === 2025) {
+      return result.grade && ['9', '10', '11', '12'].includes(result.grade)
+        ? `/scoreboards/roai-2025-clasa-${result.grade}`
+        : '/scoreboards/roai-2025-national-ranking';
     }
   }
   return fallback;

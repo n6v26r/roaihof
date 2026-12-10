@@ -1,0 +1,172 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 900
+  },
+  "before": [
+    {
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "heading": "Romanian AI Hall Of Fame",
+      "pageWidth": 390,
+      "height": 2560,
+      "heroBottom": 483.40625,
+      "firstRowHeight": 121.109375
+    },
+    {
+      "name": "school",
+      "path": "/schools/school-colegiul-national-de-informatica-tudor-vianu",
+      "width": 390,
+      "heading": "Colegiul Național de Informatică \"Tudor Vianu\"",
+      "pageWidth": 390,
+      "height": 8858,
+      "heroBottom": 634.609375,
+      "firstRowHeight": 88.109375
+    },
+    {
+      "name": "person",
+      "path": "/people/dedu-razvan-matei",
+      "width": 390,
+      "heading": "Dedu Răzvan-Matei",
+      "pageWidth": 390,
+      "height": 1633,
+      "heroBottom": 576.203125,
+      "firstRowHeight": 102
+    }
+  ],
+  "after": [
+    {
+      "design": "ledger",
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "heading": "Romanian AI Hall Of Fame",
+      "pageWidth": 390,
+      "height": 1698,
+      "heroBottom": 364,
+      "firstRowHeight": 93.1875
+    },
+    {
+      "design": "ledger",
+      "name": "school",
+      "path": "/schools/school-colegiul-national-de-informatica-tudor-vianu",
+      "width": 390,
+      "heading": "Colegiul Național de Informatică \"Tudor Vianu\"",
+      "pageWidth": 390,
+      "height": 10028,
+      "heroBottom": 567.484375,
+      "firstRowHeight": 93.1875
+    },
+    {
+      "design": "ledger",
+      "name": "person",
+      "path": "/people/dedu-razvan-matei",
+      "width": 390,
+      "heading": "Dedu Răzvan-Matei",
+      "pageWidth": 390,
+      "height": 1834,
+      "heroBottom": 550.921875,
+      "firstRowHeight": 129
+    },
+    {
+      "design": "editorial",
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "heading": "Romanian AI Hall Of Fame",
+      "pageWidth": 390,
+      "height": 1731,
+      "heroBottom": 351.515625,
+      "firstRowHeight": 93.1875
+    },
+    {
+      "design": "editorial",
+      "name": "school",
+      "path": "/schools/school-colegiul-national-de-informatica-tudor-vianu",
+      "width": 390,
+      "heading": "Colegiul Național de Informatică \"Tudor Vianu\"",
+      "pageWidth": 390,
+      "height": 9971,
+      "heroBottom": 564.015625,
+      "firstRowHeight": 93.1875
+    },
+    {
+      "design": "editorial",
+      "name": "person",
+      "path": "/people/dedu-razvan-matei",
+      "width": 390,
+      "heading": "Dedu Răzvan-Matei",
+      "pageWidth": 390,
+      "height": 1710,
+      "heroBottom": 496.953125,
+      "firstRowHeight": 129
+    },
+    {
+      "design": "studio",
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "heading": "Romanian AI Hall Of Fame",
+      "pageWidth": 390,
+      "height": 1708,
+      "heroBottom": 366.609375,
+      "firstRowHeight": 92.6875
+    },
+    {
+      "design": "studio",
+      "name": "school",
+      "path": "/schools/school-colegiul-national-de-informatica-tudor-vianu",
+      "width": 390,
+      "heading": "Colegiul Național de Informatică \"Tudor Vianu\"",
+      "pageWidth": 390,
+      "height": 10101,
+      "heroBottom": 569.96875,
+      "firstRowHeight": 122.6875
+    },
+    {
+      "design": "studio",
+      "name": "person",
+      "path": "/people/dedu-razvan-matei",
+      "width": 390,
+      "heading": "Dedu Răzvan-Matei",
+      "pageWidth": 390,
+      "height": 1832,
+      "heroBottom": 549.734375,
+      "firstRowHeight": 129
+    },
+    {
+      "design": "terminal",
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "heading": "Romanian AI Hall Of Fame",
+      "pageWidth": 390,
+      "height": 1666,
+      "heroBottom": 370.734375,
+      "firstRowHeight": 92.53125
+    },
+    {
+      "design": "terminal",
+      "name": "school",
+      "path": "/schools/school-colegiul-national-de-informatica-tudor-vianu",
+      "width": 390,
+      "heading": "Colegiul Național de Informatică \"Tudor Vianu\"",
+      "pageWidth": 390,
+      "height": 10365,
+      "heroBottom": 598.671875,
+      "firstRowHeight": 122.53125
+    },
+    {
+      "design": "terminal",
+      "name": "person",
+      "path": "/people/dedu-razvan-matei",
+      "width": 390,
+      "heading": "Dedu Răzvan-Matei",
+      "pageWidth": 390,
+      "height": 1844,
+      "heroBottom": 553.9375,
+      "firstRowHeight": 131
+    }
+  ]
+}

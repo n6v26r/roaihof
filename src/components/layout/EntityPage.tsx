@@ -31,9 +31,9 @@ export function EntityPage({
   children: ReactNode;
 }) {
   return (
-    <div className="page-stack">
+    <div className="page-stack entity-page">
       <section className="terminal-panel entity-heading">
-        <div>
+        <div className="entity-identity">
           <p className="eyebrow">{eyebrow}</p>
           <h1>{title}</h1>
           {usernameMeta?.length ? (
@@ -83,7 +83,7 @@ export function EntityPage({
         </div>
         <StatGrid stats={stats} variant={statsVariant} extras={extras} />
       </section>
-      <section className="terminal-panel">{children}</section>
+      <section className="terminal-panel entity-results">{children}</section>
     </div>
   );
 }

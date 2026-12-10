@@ -1,0 +1,43 @@
+{
+  "reviewer": "J01",
+  "scope": "Final read-only frontend code review: appearance persistence, prerender hydration, navigation, accessibility and shared domain presentation. No source edits or broad tests run.",
+  "status": "accepted",
+  "acceptanceEvidence": [
+    "Generated data and protected SourcesPage SHA256 values exactly match /tmp/roaihof-review-context/initial-files.json.",
+    "Four designs share one component/data tree; appearance affects root attributes, not SSR markup structure.",
+    "AppearanceMenu initial React state is deterministic; effects synchronize saved/query preferences after hydration.",
+    "Theme bootstrap supports exact Mocha/Latte palettes, legacy dark/light values, OS default and explicit stored choices; system listener respects explicit selection.",
+    "Design selection persists locally, query previews are validated, and navigation/history synchronize root design state.",
+    "Internal links preserve modified clicks, targets, downloads, external protocols and same-page hashes; route navigation focuses main and entity routes retain parent section state.",
+    "Stat item generation, result merge logic, ranking aggregation and canonical result routes are unchanged. Top-list limit remains three and source destinations remain unchanged.",
+    "Both previously reported accessibility issues are resolved in the shared refinements layer. No remaining actionable findings within the reviewed scope."
+  ],
+  "limitations": [
+    "Read-only source recheck completed; no additional browser or broad tests run by this reviewer. Parent reports the production Playwright accessibility assertions passing and owns final visual matrix validation."
+  ],
+  "resolvedFindings": [
+    {
+      "id": "J01-R1",
+      "priority": "P2",
+      "file": "src/styles/app.css",
+      "line": 1397,
+      "title": "Keep table column headers available in compact layouts",
+      "detail": "The compact-layout breakpoint now extends to 1000px, but .data-table thead still uses display:none. This removes every column header from the accessibility tree on phones and now tablets, defeating the new scope=col attributes and preventing header association for table navigation. The visible record styling need not change.",
+      "recommendation": "Replace display:none with a visually hidden, out-of-flow header technique that preserves columnheader semantics; reset header-row layout as needed so the flex record styles do not introduce a phantom row. Verify headers remain present to accessibility tools at 390px/768px.",
+      "status": "resolved",
+      "resolution": "Verified src/styles/refinements.css:199 restores table-header-group, uses absolute 1px clipping without display:none, and resets the header row to table-row. Shared stylesheet ordering makes this override the compact rule in app.css. Parent reports production Playwright columnheader accessibility assertions passing."
+    },
+    {
+      "id": "J01-R2",
+      "priority": "P2",
+      "file": "src/styles/app.css",
+      "line": 128,
+      "title": "Legacy focus rules bypass the accessible design accent",
+      "detail": "The existing .theme-toggle:focus-visible and .site-footer a:focus-visible rules use --green and have higher specificity than refinements.css :where(...):focus-visible. In Latte, canonical green has only 2.96:1 contrast on base and 2.75:1 on mantle, below 3:1 for a focus indicator. These controls therefore retain a weaker focus ring than the rest of the redesigned interface.",
+      "recommendation": "Change both legacy outline colors to var(--accent), or override those selectors explicitly. Do not change canonical palette values. The equivalent footer selector is at approximately line 226.",
+      "status": "resolved",
+      "resolution": "Verified src/styles/refinements.css:16 explicitly includes .theme-toggle:focus-visible and .site-footer a:focus-visible with outline-color var(--accent). Equal specificity and later stylesheet loading override both legacy --green rules while leaving primitive palettes unchanged."
+    }
+  ],
+  "findings": []
+}

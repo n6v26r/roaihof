@@ -1,0 +1,144 @@
+{
+  "id": "A03",
+  "title": "Four coherent visual systems built on exact Catppuccin themes",
+  "thesis": "Keep one complete functional frontend core and express four meaningfully different layouts through consistent design tokens: Ledger, Observatory, Terminal, and Gallery. Every route must use exact Catppuccin Mocha/Latte palette tokens, readable hierarchy, compact summaries, and deliberate mobile rows. Do not touch generated data, ranking logic, source meanings, or backend code.",
+  "changes": [
+    {
+      "id": "A03-1",
+      "title": "Use exact Mocha/Latte tokens and migrate existing theme preferences",
+      "files": [
+        "src/styles/app.css",
+        "src/App.tsx",
+        "index.html",
+        "src/components/layout/Header.tsx"
+      ],
+      "rationale": "Current palettes are repeated in three CSS blocks, and --faint is only 3.16:1 on the light panel and 3.91:1 on the dark panel. A single semantic theme contract prevents four variants from drifting and satisfies the updated exact Catppuccin requirement.",
+      "implementation": "Define the official Mocha and Latte palette variables once each and map existing semantic surface/text/border/status roles to those tokens. Use data-theme=\"mocha\" and data-theme=\"latte\"; map persisted dark→mocha and light→latte, and use OS preference when no explicit choice exists. Update the early head bootstrap and toggle logic together. All variant colors must reference canonical palette tokens directly; use no invented warm/mint alternatives or color-mix backgrounds. Use text/subtext tokens for small labels, with accent colors restricted to decorations when their contrast is insufficient. Preserve gold/silver/bronze and qualification distinctions via label text plus palette colors.",
+      "mobile": "Keep the theme control at least 44px square. Check native form controls in both color schemes and before hydration.",
+      "acceptance": [
+        "A saved dark preference loads Mocha and a saved light preference loads Latte before the first painted frame; new visitors follow OS preference.",
+        "Every custom color in each variant resolves to a named canonical Mocha/Latte token; no old olive/cream literal remains.",
+        "Small text reaches 4.5:1 on its actual surface, and keyboard focus is visible in both themes."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A03-2",
+      "title": "Deliver four layout identities rather than four recolors",
+      "files": [
+        "src/App.tsx",
+        "src/components/layout/Header.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/styles/app.css",
+        "src/styles/alternatives.css (new)"
+      ],
+      "rationale": "The user explicitly selected four working alternatives. A shared functional core avoids divergence in data semantics while page-level composition, density, typography and shape provide real choices.",
+      "implementation": "Use a separate data-design attribute with four complete systems. Ledger: Georgia/system-serif headings, system-sans body, flat surfaces, horizontal rules, constrained title column and ranking-led dashboard. Observatory: system-sans headings, broad data canvas, 8px panels, top navigation, balanced overview and ranking columns. Terminal: system-monospace headings/metadata, square edges, compact rows and restrained canonical surface separators, cleaned-up existing dashboard hierarchy. Gallery: larger sans headings, 14px cards, contest-first dashboard with a responsive contest grid, generous section spacing. Every identity specifies panel/header/card/table/form/result styles and both Mocha/Latte modes. Keep accent choice within the required palette: Ledger blue, Observatory lavender/mauve, Terminal green, Gallery peach/mauve; low-contrast accents remain decorative. Provide a compact Design selector with a stable preview query or stored preference, preserving the selected design across normal internal navigation.",
+      "mobile": "All variants reduce to one content column, visible navigation labels and compact table rows. Gallery cards become a short one-column list at 320px, and desktop gutters shrink consistently to 12–16px.",
+      "acceptance": [
+        "Each of four choices is a usable complete site: dashboard, all rankings, entity pages, contest family, scoreboard, Sources, and not-found.",
+        "Changing design preserves current route, active filters and theme.",
+        "A contact sheet demonstrates differences in hierarchy/layout/type/shape beyond accent hue; no page falls back to an incompatible unstyled system."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A03-3",
+      "title": "Give headings and spacing a readable site-wide scale",
+      "files": [
+        "src/styles/app.css",
+        "src/components/layout/EntityPage.tsx",
+        "src/components/layout/SectionHeader.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/pages/RankingPage.tsx"
+      ],
+      "rationale": "The current hero is up to 4.2rem with 0.95 line-height and entity titles use line-height 1. Long Romanian school names dominate pages, while tiny secondary labels become hard to scan. The same geometry is reused despite different title lengths.",
+      "implementation": "Define a compact shared spacing scale (4, 8, 12, 16, 24, 32px) and type roles for title, section, body and metadata, then allow each design controlled overrides. Use title line-height at least 1.12 with max-inline-size around 24ch for normal headings; allow long entity headings a broader measure and overflow-wrap:anywhere. Keep body text at 1rem and meaningful table metadata at least 0.75rem. Use min-width:0 on heading/layout children. Match section action alignment across routes. Remove the heavy shadow from every nested panel; hierarchy should come from exact palette surfaces, rules and spacing.",
+      "mobile": "Use a 1.65–2rem title range and 1.15 line-height; preserve Romanian diacritics and full school names at 320px. Let section actions share the first row when they fit and wrap naturally without a forced full-width extra row.",
+      "acceptance": [
+        "Longest school heading wraps without overlapping stats or clipping diacritics at 320, 390, 768 and 1440px.",
+        "There is no desktop-style giant empty title area on Sources, contest-family or ranking pages.",
+        "All section titles and table metadata follow the chosen design scale, including expanded provenance."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A03-4",
+      "title": "Compress summary blocks so mobile shows useful content sooner",
+      "files": [
+        "src/styles/app.css",
+        "src/components/SummaryCard.tsx",
+        "src/components/StatGrid.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/components/layout/EntityPage.tsx"
+      ],
+      "rationale": "At ≤760px the three dashboard summary cards each occupy at least 92px, consuming roughly 296px before ranking/contests. Entity statistics also compete heavily with the identity heading.",
+      "implementation": "Render the three dataset totals as one compact semantic metric strip using consistent label/value roles, subtle separators and no repeated bulky icon column. Keep all existing values. Entity metrics use the same style, four across on desktop and two across on phones; visually separate medal totals from participation/selection context using spacing rather than another box. Remove align-self:stretch from stats where it creates unnecessary height. Use minmax(0,1fr) for all metric columns.",
+      "mobile": "Keep the three short dashboard totals on one line even at 320px, with tabular values and readable labels. Entity metrics remain two columns with approximately 58–64px metric height.",
+      "acceptance": [
+        "At 390px, the three dashboard totals together use no more than 92px vertical space and no label/value overflows.",
+        "All existing metric labels and values remain visible in every variant and theme.",
+        "A representative person and county page reaches results/rankings substantially sooner than the baseline without hiding content."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A03-5",
+      "title": "Make tables and controls readable at phone sizes",
+      "files": [
+        "src/styles/app.css",
+        "src/components/RankingTable.tsx",
+        "src/components/ResultsTable.tsx",
+        "src/components/FilterBar.tsx",
+        "src/components/layout/Header.tsx"
+      ],
+      "rationale": "Current mobile labels shrink to 0.58rem at ≤430px, source icons become approximately 12px targets, navigation labels disappear, and every metadata value gets a separate boxed chip. These are concrete scanability and touch weaknesses.",
+      "implementation": "Retain semantic desktop tables and the current data meanings, but style mobile rows with a stable name/context header, full-width school subtitle, and a compact metadata grid. Reserve filled pills for awards/qualification/GUEST rather than every numeric cell. Use text/subtext for data labels at least 0.75rem and tabular numeric alignment. Add visible compact mobile nav labels, aria-current for active navigation, universal focus-visible outlines, and explicit accessible labels for circuit/stage/search controls. Inputs/selects use 16px text to avoid phone zoom. Maintain source icons with a generous hit area even if the glyph stays small.",
+      "mobile": "Use at least 44px primary nav/theme/filter controls and at least 32px unobstructed source link targets within comfortably spaced rows. Long names and school text wrap anywhere when needed; place/score metadata can wrap instead of forcing page overflow.",
+      "acceptance": [
+        "No document-level horizontal overflow at 320, 360, 390, 430, 768, 1024 and 1440px.",
+        "Phone screenshots include long school names, multiple Lot targets, GUEST rows, international badges and true zero scores with all data readable.",
+        "Keyboard can reach every control/link with a visible focus ring, and select/search controls expose meaningful accessible names.",
+        "Changing filters and opening entity links remains functional; no ranking/result computation changes."
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "A03-6",
+      "title": "Unify contest cards, source disclosures and nested panels",
+      "files": [
+        "src/styles/app.css",
+        "src/pages/ContestFamilyPage.tsx",
+        "src/pages/DashboardPage.tsx",
+        "src/pages/SourcesPage.tsx",
+        "src/components/SourceCoverage.tsx"
+      ],
+      "rationale": "The current page mixes shadowed outer panels, bordered inner cards, further bordered source bundles and tiny source ID chips. Repeated framing adds noise, while Sources already has carefully curated grouping that must survive a redesign.",
+      "implementation": "Apply the chosen design surface hierarchy consistently: page, section, row. Use a single strong boundary per level; do not shadow every nested element. Give contest entries a consistent text block and affordance, keeping scoreboard counts and edition order intact. Keep provenance native details/summary; title, count and metadata share the same scale used for contest cards. Ensure source URLs and source ID strings use overflow-wrap:anywhere with min-width:0 on their containing flex items. Preserve all deduplication/grouping behavior and keep TODO content hidden only when the list is empty.",
+      "mobile": "Disclosure counts can wrap beside or below the heading without pushing the chevron out of view. Expanded URL/source ID strings cannot exceed the viewport. Contest cards stay large enough to tap without padding every line into a tall panel.",
+      "acceptance": [
+        "Sources collapsed and all-expanded screenshots have no clipping, nested-border clutter, or impossible-to-read source IDs in either theme.",
+        "ONIA Lot provenance still contains the real leaderboard 1 and 2 entries, and all official links remain present.",
+        "Family/edition/scoreboard navigation has consistent visual affordances and survives narrow layouts."
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "A03-7",
+      "title": "Treat visual regression as an actual four-system acceptance gate",
+      "files": [
+        "scripts/visual-regression.mjs (new)",
+        "visual-regression/ (new, generated artifacts or documented artifact path)"
+      ],
+      "rationale": "Historical verification often only established that a screenshot file was nonempty. The requested redesign needs reviewable comparisons, interaction states and phone edge cases, not a build-only claim.",
+      "implementation": "Capture baseline current UI before edits, then capture each complete design in Mocha and Latte at representative phone/tablet/desktop widths. Use a deterministic local preview, fixed viewport/device scale, disabled animation and a stable dataset. Create contact sheets and compare same-build recaptures for stability; intentional redesign screenshots require visual inspection rather than treating every pixel change as a failure. Add geometry assertions for page overflow, clipped controls and unexpectedly empty content. Exercise expanded Sources, filtered/empty ranking, long school title, person with Baraj/Lot/international sections, and theme/design switching. Do not regenerate data as part of these checks.",
+      "mobile": "Include 320px narrow phone and 390px typical phone, plus 768px and 1440px. Inspect both default and expanded/filtered states, particularly source tap targets and heading/stat placement.",
+      "acceptance": [
+        "All four alternatives have inspectable screenshots for every route family in both exact themes.",
+        "A second deterministic capture matches the approved screenshots within the documented rendering tolerance.",
+        "Zero unexpected page overflow, clipped primary controls, console errors or hydration failures; all visual differences are reviewed and explained."
+      ],
+      "priority": "P0"
+    }
+  ]
+}

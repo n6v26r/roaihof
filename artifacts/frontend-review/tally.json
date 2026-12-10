@@ -1,0 +1,199 @@
+{
+  "judges": 5,
+  "scores": {
+    "ledger": 20,
+    "editorial": 13,
+    "studio": 6,
+    "terminal": 11
+  },
+  "votes": {
+    "A01-1": {
+      "accept": 5
+    },
+    "A01-2": {
+      "accept": 5
+    },
+    "A01-3": {
+      "accept": 5
+    },
+    "A01-4": {
+      "accept": 5
+    },
+    "A01-5": {
+      "accept": 5
+    },
+    "A01-6": {
+      "defer": 5
+    },
+    "A02-1": {
+      "accept": 5
+    },
+    "A02-2": {
+      "accept": 5
+    },
+    "A02-3": {
+      "accept": 5
+    },
+    "A02-4": {
+      "defer": 1,
+      "accept": 4
+    },
+    "A02-5": {
+      "accept": 5
+    },
+    "A02-6": {
+      "accept": 5
+    },
+    "A02-7": {
+      "accept": 5
+    },
+    "A03-1": {
+      "accept": 5
+    },
+    "A03-2": {
+      "reject": 2,
+      "defer": 2,
+      "accept": 1
+    },
+    "A03-3": {
+      "accept": 5
+    },
+    "A03-4": {
+      "accept": 5
+    },
+    "A03-5": {
+      "accept": 5
+    },
+    "A03-6": {
+      "accept": 5
+    },
+    "A03-7": {
+      "accept": 5
+    },
+    "A04-1": {
+      "accept": 5
+    },
+    "A04-2": {
+      "accept": 5
+    },
+    "A04-3": {
+      "accept": 5
+    },
+    "A04-4": {
+      "accept": 5
+    },
+    "A04-5": {
+      "accept": 5
+    },
+    "A04-6": {
+      "accept": 5
+    },
+    "A05-1": {
+      "accept": 5
+    },
+    "A05-2": {
+      "accept": 5
+    },
+    "A05-3": {
+      "accept": 5
+    },
+    "A05-4": {
+      "accept": 5
+    },
+    "A05-5": {
+      "accept": 5
+    },
+    "A05-6": {
+      "accept": 5
+    },
+    "A06-1": {
+      "accept": 5
+    },
+    "A06-2": {
+      "accept": 5
+    },
+    "A06-3": {
+      "accept": 5
+    },
+    "A06-4": {
+      "accept": 5
+    },
+    "A06-5": {
+      "accept": 5
+    },
+    "A06-6": {
+      "accept": 5
+    },
+    "A07-1": {
+      "accept": 5
+    },
+    "A07-2": {
+      "accept": 5
+    },
+    "A07-3": {
+      "accept": 5
+    },
+    "A07-4": {
+      "accept": 5
+    },
+    "A07-5": {
+      "accept": 5
+    },
+    "A07-6": {
+      "accept": 5
+    },
+    "A08-1": {
+      "accept": 5
+    },
+    "A08-2": {
+      "accept": 5
+    },
+    "A08-3": {
+      "defer": 4,
+      "accept": 1
+    },
+    "A08-4": {
+      "accept": 5
+    },
+    "A08-5": {
+      "accept": 5
+    },
+    "A09-1": {
+      "accept": 5
+    },
+    "A09-2": {
+      "accept": 5
+    },
+    "A09-3": {
+      "accept": 5
+    },
+    "A09-4": {
+      "accept": 5
+    },
+    "A09-5": {
+      "accept": 5
+    },
+    "A09-6": {
+      "accept": 5
+    },
+    "A10-1": {
+      "accept": 5
+    },
+    "A10-2": {
+      "accept": 5
+    },
+    "A10-3": {
+      "accept": 5
+    },
+    "A10-4": {
+      "accept": 5
+    },
+    "A10-5": {
+      "defer": 2,
+      "accept": 3
+    },
+    "A10-6": {
+      "accept": 5
+    }
+  }
+}

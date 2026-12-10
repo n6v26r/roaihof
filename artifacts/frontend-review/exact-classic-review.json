@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-10",
+  "status": "passed",
+  "commit": "f6ba424",
+  "scope": "Exact Classic presentation, icon design choices, and hidden public vote counts",
+  "source_snapshot": "../../src/classic/snapshot.json",
+  "comparison_summary": {
+    "cases": 42,
+    "pageOrConsoleErrors": 0,
+    "unexpectedElementDifferences": 0,
+    "expectedHeaderWidthDifferences": 14,
+    "bodyPixelIdenticalCases": 42,
+    "bodyPixelDifferences": [],
+    "incorrectFirstVisiblePaints": [],
+    "remainingTemplates": 0
+  },
+  "reference_method": "Original commit running in an isolated Vite checkout, with current dataset copied in so only presentation is compared. Page-body pixels and computed colors/fonts/borders/geometry compared in 42 cases.",
+  "intentional_additions": [
+    "Shared New/Classic menu remains available in Classic.",
+    "One active route tree; Classic HTML selected from an inert template before hydration.",
+    "Menu uses icons with accessible native radio semantics; totals are absent."
+  ],
+  "nonvisual_fixes_preserved": [
+    "Current Sources contact anchor.",
+    "Shared corrected grade 7 scoreboard link."
+  ],
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "themes": {
+    "new": [
+      "Catppuccin Mocha",
+      "Catppuccin Latte"
+    ],
+    "classic": [
+      "Original olive dark",
+      "Original warm ivory light"
+    ]
+  },
+  "voting_identity": {
+    "identifier": "Cryptographically random 32-byte browser cookie",
+    "cookie_name": "roaihof-theme-voter",
+    "max_age_days": 365,
+    "http_only": true,
+    "secure_on_https": true,
+    "ip_based": false,
+    "repeated_vote": "No aggregate change",
+    "changed_vote": "Moves the same browser vote atomically",
+    "cookie_reset": "Another vote possible after clearing cookies or changing browser",
+    "stored_record_expiry": null,
+    "public_menu_totals": false,
+    "api_returns_totals": true
+  },
+  "limitations": [
+    "Classic page content matches the original; the newly added header control necessarily adds width.",
+    "Chromium coverage; no physical Safari or Firefox validation."
+  ],
+  "header_review": [
+    {
+      "scheme": "dark",
+      "width": 320,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 115
+      },
+      "rect": {
+        "x": 18,
+        "y": 56,
+        "width": 288,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "dark",
+      "width": 760,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 115
+      },
+      "rect": {
+        "x": 445.203125,
+        "y": 56,
+        "width": 292,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "dark",
+      "width": 761,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 99
+      },
+      "rect": {
+        "x": 242.828125,
+        "y": 76,
+        "width": 292,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "dark",
+      "width": 1440,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 59
+      },
+      "rect": {
+        "x": 252,
+        "y": 56,
+        "width": 292,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "light",
+      "width": 320,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 115
+      },
+      "rect": {
+        "x": 18,
+        "y": 56,
+        "width": 288,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "light",
+      "width": 760,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 115
+      },
+      "rect": {
+        "x": 445.203125,
+        "y": 56,
+        "width": 292,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "light",
+      "width": 761,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 99
+      },
+      "rect": {
+        "x": 242.828125,
+        "y": 76,
+        "width": 292,
+        "height": 268.6875
+      },
+      "fits": true
+    },
+    {
+      "scheme": "light",
+      "width": 1440,
+      "header": {
+        "collisions": [],
+        "control": {
+          "width": 44,
+          "height": 44
+        },
+        "height": 59
+      },
+      "rect": {
+        "x": 252,
+        "y": 56,
+        "width": 292,
+        "height": 268.6875
+      },
+      "fits": true
+    }
+  ],
+  "verification": {
+    "build": "passed",
+    "ui_tests": 44,
+    "new_browser_tests": 38,
+    "new_browser_skipped": 2,
+    "new_frozen_screenshots": 88,
+    "classic_menu_browser_tests": 24,
+    "classic_menu_browser_skipped": 4,
+    "classic_menu_frozen_screenshots": 40,
+    "total_browser_tests_passed": 62,
+    "total_reviewed_frozen_screenshots": 128,
+    "classic_reference_pixel_matches": 42,
+    "seo_routes": 430,
+    "active_h1_per_route": 1,
+    "inert_classic_h1_per_template": 1,
+    "data_and_sources_content_hashes": "unchanged"
+  },
+  "header_fixes": [
+    "Dropdown aligned inside viewport on each side of the original 760px breakpoint.",
+    "Added menu cannot compress the Classic brand row into navigation at 761px.",
+    "44px palette hit target preserves the original 34px visible control and header height."
+  ]
+}

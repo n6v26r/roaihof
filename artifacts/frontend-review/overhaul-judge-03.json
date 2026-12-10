@@ -1,0 +1,126 @@
+{
+  "reviewer": "overhaul_judge_03",
+  "reviewed_on": "2026-12-10",
+  "review_type": "Independent read-only review of the structural frontend overhaul",
+  "target": "http://127.0.0.1:5173",
+  "scope": {
+    "designs": [
+      "ledger",
+      "editorial",
+      "studio",
+      "terminal"
+    ],
+    "home_views": [
+      "1440x1000 Mocha",
+      "390x844 Latte"
+    ],
+    "person_views": [
+      "320x900 Mocha"
+    ],
+    "ranking_views": [
+      "761x1000 Latte"
+    ],
+    "additional_interactions": [
+      "Ledger: username search at 320x900 Latte",
+      "Journal: global search dialog at 320x900 Latte, including first Escape with a nonempty query",
+      "Studio: click Schools, then keyboard ArrowRight to Counties at 320x900 Latte",
+      "Studio: scroll to footer at 320x900 Latte",
+      "Terminal: switch the home workbench to Schools at 320x900 Latte"
+    ],
+    "screenshots_visually_inspected": 38,
+    "capture_manifest": "/tmp/roaihof-judge-03/captures.json",
+    "interaction_manifest": "/tmp/roaihof-judge-03/interactions.json",
+    "evidence_directory": "/tmp/roaihof-judge-03",
+    "baseline_comparison": "Not performed by this reviewer; the parent is running production visual regression. These judgments use fresh dev screenshots, not stale baselines.",
+    "followup_review": {
+      "focus": "Final lavender accents, colored medal values and labels, subtle ranking dots, removal of profile underlines, and single Ledger clear control",
+      "designs": [
+        "ledger",
+        "editorial",
+        "studio",
+        "terminal"
+      ],
+      "pages": [
+        "/people/dedu-razvan-matei",
+        "/rankings/people"
+      ],
+      "viewports": [
+        "390x844 Latte",
+        "1440x1000 Mocha"
+      ],
+      "additional_state": "Ledger filled home search at 320x900 Latte",
+      "screenshots_visually_inspected": 17,
+      "capture_manifest": "/tmp/roaihof-judge-03/final-medals/captures.json",
+      "evidence_directory": "/tmp/roaihof-judge-03/final-medals",
+      "supersedes": "Intermediate captures with short colored profile underlines were discarded and recaptured after the final user correction."
+    }
+  },
+  "observations": {
+    "structural_distinction": "The four homes now have distinct primary tasks and structures: direct directory search; a competition archive; an entity browser; and a filterable ranking workbench.",
+    "consistency": "Each design carries its typography, spacing and navigation treatment through the inspected ranking and person pages. Shared result semantics and the palette remain recognizable.",
+    "mobile": "All inspected viewports fit horizontally. The 320px person layouts retain side-by-side place/score and result/medal pairs. Studio uses labeled bottom navigation; its footer is reachable above the fixed bar.",
+    "runtime": "The 16 initial page captures and 16 final person/ranking captures produced no pageerror events. Every captured document scrollWidth equaled its viewport width.",
+    "studio_footer_clearance": {
+      "viewport": "320x900",
+      "footer_bottom_px": 828.421875,
+      "navigation_top_px": 835
+    },
+    "search_escape": "Verified that the first Escape closes the global dialog with the nonempty query \"razv\".",
+    "final_accents": "Computed --accent equals --lavender in all four designs: #7287fd in Latte and #b4befe in Mocha. Final Studio mobile navigation and the other visible active/focus states use lavender.",
+    "final_medals": "All four person layouts show colored medal values and labels without the removed short underlines. All four ranking layouts retain small colored dots beside colored counts; baseline alignment and spacing remain intact at 390px and 1440px.",
+    "ledger_clear": "Visually confirmed one clear X in the filled Ledger home search at 320px. The prior duplicate native cancel affordance is gone."
+  },
+  "findings": [
+    {
+      "id": "J03-01",
+      "severity": "minor",
+      "design": "ledger",
+      "status": "resolved_and_rechecked",
+      "finding": "The original capture displayed 255 People under Browse the rankings while the ranking contains 251.",
+      "resolution": "The parent changed the displayed count to the existing aggregate ranking length; a fresh browser check confirmed 251."
+    },
+    {
+      "id": "J03-02",
+      "severity": "cosmetic",
+      "design": "ledger",
+      "status": "resolved_and_rechecked",
+      "finding": "A filled home search shows both Chromium's native search cancel icon and the custom Clear search button, giving two adjacent clear actions.",
+      "recommendation": "Hide the native search cancel affordance for the Ledger input while retaining the accessible custom clear button.",
+      "evidence": "/tmp/roaihof-judge-03/final-medals/ledger-clear-320.png",
+      "resolution": "The parent hid the native cancel affordance; the final 320px screenshot shows only the custom Clear search button."
+    }
+  ],
+  "votes": [
+    {
+      "design": "ledger",
+      "vote": "accept",
+      "reason": "A concise search-led directory with large direct destination rows. The ranking count and duplicate-clear findings are resolved and visually rechecked.",
+      "final_palette_and_medals": "accept"
+    },
+    {
+      "design": "editorial",
+      "vote": "accept",
+      "reason": "A clear archive-first composition with numbered competition entries, a separate honor roll, serif hierarchy and responsive stacking.",
+      "final_palette_and_medals": "accept"
+    },
+    {
+      "design": "studio",
+      "vote": "accept",
+      "reason": "A functional entity browser with keyboard-operable tabs, contextual identities, desktop side navigation and accessible mobile bottom navigation.",
+      "final_palette_and_medals": "accept"
+    },
+    {
+      "design": "terminal",
+      "vote": "accept",
+      "reason": "A compact filterable ranking workspace whose mobile rows wrap long school names without clipping.",
+      "final_palette_and_medals": "accept"
+    }
+  ],
+  "blocking_findings": [],
+  "limitations": [
+    "This review covers the listed pages and interaction states, not every route or theme-width combination.",
+    "The multi-tab flicker reproduction and exact palette assertions are handled by the parent's automated checks; this reviewer does not claim independent coverage of those checks.",
+    "The Terminal mobile home is intentionally longer than the other alternatives because it includes twelve ranking rows before the competition directory."
+  ],
+  "open_findings": []
+}

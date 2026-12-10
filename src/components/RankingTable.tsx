@@ -1,6 +1,6 @@
 import { Medal, Trophy } from 'lucide-react';
 import { AppLink } from '../lib/router';
-import { routeFor, statLine } from '../lib/format';
+import { routeFor } from '../lib/format';
 import type { RankingKind, RankingRow } from '../lib/types';
 
 interface RankingTableProps {
@@ -19,15 +19,15 @@ export function RankingTable({ rows, kind, limit }: RankingTableProps) {
   const visible = limit ? rows.slice(0, limit) : rows;
   return (
     <div className="table-shell">
-      <table className={limit ? 'data-table ranking-table preview-table' : 'data-table ranking-table'}>
+      <table aria-label={`${kind === 'people' ? 'People' : kind === 'schools' ? 'Schools' : 'County'} ranking`} className={limit ? 'data-table ranking-table preview-table' : 'data-table ranking-table'}>
         <thead>
           <tr>
-            <th>#</th>
-            <th>Name</th>
-            <th>Medals</th>
-            <th>Prizes</th>
-            <th>Selections</th>
-            <th>Years</th>
+            <th scope="col">#</th>
+            <th scope="col">Name</th>
+            <th scope="col">Medals</th>
+            <th scope="col">Prizes</th>
+            <th scope="col">Selections</th>
+            <th scope="col">Years</th>
           </tr>
         </thead>
         <tbody>
@@ -53,13 +53,13 @@ export function RankingTable({ rows, kind, limit }: RankingTableProps) {
                       </span>
                     ) : null}
                   </span>
-                  <span className="row-subtitle">{statLine(row.stats)}</span>
+                  <span className="row-subtitle">{row.stats.participations} participări</span>
                 </td>
                 <td data-label="Medals">
                   <span className="medal-stack">
-                    <b className="m-gold">{row.stats.gold}</b>
-                    <b className="m-silver">{row.stats.silver}</b>
-                    <b className="m-bronze">{row.stats.bronze}</b>
+                    <b className="m-gold" title="Aur"><span className="sr-only">Aur: </span>{row.stats.gold}</b>
+                    <b className="m-silver" title="Argint"><span className="sr-only">Argint: </span>{row.stats.silver}</b>
+                    <b className="m-bronze" title="Bronz"><span className="sr-only">Bronz: </span>{row.stats.bronze}</b>
                   </span>
                 </td>
                 <td data-label="Prizes">{row.stats.prizes}</td>

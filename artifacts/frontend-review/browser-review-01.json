@@ -1,0 +1,98 @@
+{
+  "reviewer": "browser-review-01",
+  "scope": "Ledger/shared header, navigation, breadcrumbs and search/appearance overlays",
+  "status": "one narrow-screen polish issue remains",
+  "palette": "Current neutral-at-rest links and controls, Lavender hover/focus/active accents; semantic medals retained",
+  "environment": {
+    "url": "http://127.0.0.1:5173",
+    "browser": "Chromium",
+    "themes": [
+      "mocha",
+      "latte"
+    ],
+    "viewports": [
+      "1440x1000",
+      "390x844",
+      "320x844"
+    ],
+    "screenshots": 54
+  },
+  "findings": [
+    {
+      "id": "BR01-01",
+      "classification": "mandatory",
+      "status": "resolved-by-parent",
+      "title": "Cramped ONIA back link",
+      "evidence": "ONIA link now has an 8px icon/text gap, a 44px tall target and a clean focus outline within the viewport. It navigates to /contests/onia and focuses main at all reviewed sizes.",
+      "screenshots": [
+        "artifacts/frontend-review/browser-review-01/latte-320-breadcrumb-focus.png",
+        "artifacts/frontend-review/browser-review-01/mocha-320-scoreboard.png"
+      ]
+    },
+    {
+      "id": "BR01-02",
+      "classification": "mandatory",
+      "status": "resolved",
+      "title": "Ledger search placeholder clipped at 320px",
+      "change": "Changed visible placeholder to Find people or places; retained the complete accessible label.",
+      "file": "src/components/home/LedgerHome.tsx",
+      "screenshots": [
+        "artifacts/frontend-review/browser-review-01/latte-320-home.png"
+      ]
+    },
+    {
+      "id": "BR01-03",
+      "classification": "mandatory",
+      "status": "resolved",
+      "title": "Clear search removed keyboard focus",
+      "evidence": "Before the fix, clicking the disappearing Clear search button left document.activeElement on BODY. The input now regains focus and this passed all six viewport/theme combinations.",
+      "change": "Added an input ref and focus restoration to the Clear action.",
+      "file": "src/components/home/LedgerHome.tsx",
+      "measurements": "artifacts/frontend-review/browser-review-01/measurements.json"
+    },
+    {
+      "id": "BR01-04",
+      "classification": "mandatory",
+      "status": "resolved-by-parent",
+      "title": "Native search cancel icon duplicated the modal Close icon",
+      "evidence": "Final filled-search screenshots show a single deliberate Close icon. Ledger already hid the native cancel icon; its existing Clear control remains the only X.",
+      "screenshots": [
+        "artifacts/frontend-review/browser-review-01/latte-390-search.png",
+        "artifacts/frontend-review/browser-review-01/latte-320-inline-search.png"
+      ]
+    },
+    {
+      "id": "BR01-05",
+      "classification": "mandatory",
+      "status": "open",
+      "title": "Modal placeholder still clips at 320px",
+      "evidence": "Even the shortened Name, school or county placeholder measures 177.97px but has only 148px available in the 320px modal. Screenshot visibly truncates the last word. It fits at 390px and desktop.",
+      "proposedFix": "In the <=360px modal, hide the decorative direct-child Search SVG and reduce .search-dialog-field gap from 12px to 8px. This should recover about 36px without reducing input font size or the 44px Close target. Parent owns shared CSS.",
+      "screenshots": [
+        "artifacts/frontend-review/browser-review-01/mocha-320-search-empty.png"
+      ],
+      "measurements": "artifacts/frontend-review/browser-review-01/measurements.json"
+    },
+    {
+      "id": "BR01-06",
+      "classification": "preference",
+      "status": "optional",
+      "title": "Some mobile navigation targets are slightly smaller than the preferred 44px square",
+      "evidence": "Header action widths are 40px; navigation height is 42px, and Home is 35px wide. Targets remain separated and operable with no overlap at 320px.",
+      "proposedFix": "If desired, use 44px header action widths and 44px mobile nav height; no correctness blocker was observed."
+    }
+  ],
+  "checks": [
+    "No page-level horizontal overflow in reviewed routes or widths.",
+    "No browser page errors in the six review contexts.",
+    "Search opens and Escape closes the modal; Appearance opens and Escape closes its popover.",
+    "Parent breadcrumb navigation restores main focus at every reviewed viewport/theme.",
+    "Search and navigation text now use the requested neutral rest color; hovered/focused/active accents use Lavender.",
+    "Ledger Clear restores input focus after clearing at every reviewed viewport/theme."
+  ],
+  "filesChanged": [
+    "src/components/home/LedgerHome.tsx",
+    "src/components/layout/GlobalSearch.tsx"
+  ],
+  "limits": "This report covers Ledger and shared navigation only. The user subsequently selected Ledger alone; removal of other alternatives and new favicon/banner are owned by the parent. Final narrow-modal CSS verification remains with the parent/new hover reviewer."
+}

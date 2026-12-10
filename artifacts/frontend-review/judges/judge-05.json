@@ -1,0 +1,523 @@
+{
+  "judge": "J05",
+  "lens": "Regression QA, real end-to-end flows and fidelity to session history",
+  "votes": [
+    {
+      "changeId": "A01-1",
+      "vote": "accept",
+      "reason": "Visible navigation, parent routes and focused destinations close real browse-flow gaps; keep native link behavior."
+    },
+    {
+      "changeId": "A01-2",
+      "vote": "accept",
+      "reason": "Competition-first home follows history and exposes useful links sooner than the baseline 483px hero plus stacked totals."
+    },
+    {
+      "changeId": "A01-3",
+      "vote": "accept",
+      "reason": "Search-first named controls improve touch and keyboard use; use A10-1 home scope separation and A10-2 reset contract."
+    },
+    {
+      "changeId": "A01-4",
+      "vote": "accept",
+      "reason": "Compact metrics directly address the measured 576px person and 635px school preambles while preserving all values."
+    },
+    {
+      "changeId": "A01-5",
+      "vote": "accept",
+      "reason": "A flat ledger system is consistent and low risk across routes; blue is decorative where Latte small-text contrast fails."
+    },
+    {
+      "changeId": "A01-6",
+      "vote": "defer",
+      "reason": "Disclosure ARIA is accepted through A04-5; extra section-link UI and anchor behavior add scope without demonstrated navigation need."
+    },
+    {
+      "changeId": "A02-1",
+      "vote": "accept",
+      "reason": "Shared component tree and finite persisted designs avoid semantic drift; reconcile accent with the selected Ledger system."
+    },
+    {
+      "changeId": "A02-2",
+      "vote": "accept",
+      "reason": "Rank rail and wrapping identity fields resolve concrete mobile risks while retaining original ranks and username matches."
+    },
+    {
+      "changeId": "A02-3",
+      "vote": "accept",
+      "reason": "Explicit mobile geometry and removal of the 70px source width address known regressions; preserve model-controlled optional fields."
+    },
+    {
+      "changeId": "A02-4",
+      "vote": "accept",
+      "reason": "Sparse tables should not inherit wide-table minimums; validate narrow desktop panels and retain local overflow only where necessary."
+    },
+    {
+      "changeId": "A02-5",
+      "vote": "accept",
+      "reason": "A shorter accessible shell is a direct improvement; use three metric columns when legible so seven statistics do not remain four rows."
+    },
+    {
+      "changeId": "A02-6",
+      "vote": "accept",
+      "reason": "Focus, table semantics and named medals are shared nonvisual improvements with straightforward keyboard verification."
+    },
+    {
+      "changeId": "A02-7",
+      "vote": "accept",
+      "reason": "Deterministic second captures, functional assertions and manual review satisfy actual regression testing rather than screenshot existence."
+    },
+    {
+      "changeId": "A03-1",
+      "vote": "accept",
+      "reason": "Exact canonical primitives, migration and pre-paint OS theme handling are mandatory and must remain shared."
+    },
+    {
+      "changeId": "A03-2",
+      "vote": "reject",
+      "reason": "The shared four-design architecture is accepted in A08-1; these extra family identities and contest grid conflict with chosen batches and vertical contest history."
+    },
+    {
+      "changeId": "A03-3",
+      "vote": "accept",
+      "reason": "A shared type scale and adequate heading line-height protect Romanian diacritics and long school names."
+    },
+    {
+      "changeId": "A03-4",
+      "vote": "accept",
+      "reason": "Compact totals improve the initial viewport; retain all statistic meanings and avoid forcing long labels into clipped columns."
+    },
+    {
+      "changeId": "A03-5",
+      "vote": "accept",
+      "reason": "Readable controls and horizontal mobile records preserve the accepted historical layout with measurable accessibility gains."
+    },
+    {
+      "changeId": "A03-6",
+      "vote": "accept",
+      "reason": "Unified source and contest hierarchy is safe through CSS; the dirty SourcesPage file and all provenance behavior remain untouched."
+    },
+    {
+      "changeId": "A03-7",
+      "vote": "accept",
+      "reason": "The representative route/state matrix plus repeated comparisons is the necessary release gate for four complete frontends."
+    },
+    {
+      "changeId": "A04-1",
+      "vote": "accept",
+      "reason": "Skip link and deliberate SPA focus restore keyboard continuity; aria-current location correctly describes entity parent sections."
+    },
+    {
+      "changeId": "A04-2",
+      "vote": "accept",
+      "reason": "Named filters and a concise result status improve comprehension without changing rank calculations; prevent live-region chatter."
+    },
+    {
+      "changeId": "A04-3",
+      "vote": "accept",
+      "reason": "Visible mobile names and usable targets solve baseline issues; source targets must not collide with adjacent contest links."
+    },
+    {
+      "changeId": "A04-4",
+      "vote": "accept",
+      "reason": "Provenance naming and focus are needed; substitute text/subtext1 for subtext0 on small Latte content."
+    },
+    {
+      "changeId": "A04-5",
+      "vote": "accept",
+      "reason": "Accessible medal/table/disclosure meaning preserves current concise visuals and three-row behavior."
+    },
+    {
+      "changeId": "A04-6",
+      "vote": "accept",
+      "reason": "Exact palettes and destination-aware theme controls are mandatory; validate actual contrast and avoid subtext0 for small Latte labels."
+    },
+    {
+      "changeId": "A05-1",
+      "vote": "accept",
+      "reason": "Terminal is a coherent historical continuation; green small text must use readable text tokens in Latte while retaining green accents."
+    },
+    {
+      "changeId": "A05-2",
+      "vote": "accept",
+      "reason": "Small masthead and shared metric strip reduce the known mobile preamble without dropping facts."
+    },
+    {
+      "changeId": "A05-3",
+      "vote": "accept",
+      "reason": "Tabular alignment and stable Lot destination columns improve scanning while preserving displayed scores and placement."
+    },
+    {
+      "changeId": "A05-4",
+      "vote": "accept",
+      "reason": "Thin ruled records preserve the previously accepted page-colored, horizontal mobile card model."
+    },
+    {
+      "changeId": "A05-5",
+      "vote": "accept",
+      "reason": "Search-first named controls and labeled navigation fit Terminal without inventing interaction behavior."
+    },
+    {
+      "changeId": "A05-6",
+      "vote": "accept",
+      "reason": "Complete route coverage and a repeat comparison are required to certify Terminal beyond its dashboard."
+    },
+    {
+      "changeId": "A06-1",
+      "vote": "accept",
+      "reason": "Serif headings and flat ruled sections give Journal a distinct full-site identity using only canonical theme roles."
+    },
+    {
+      "changeId": "A06-2",
+      "vote": "accept",
+      "reason": "Shallow text masthead preserves wayfinding and prioritizes content; increase the theme target to the shared 44px rule."
+    },
+    {
+      "changeId": "A06-3",
+      "vote": "accept",
+      "reason": "An editorial home with vertical family index and compact totals respects history; keep search scope and footer behavior intact."
+    },
+    {
+      "changeId": "A06-4",
+      "vote": "accept",
+      "reason": "Ruled records and text-colored medal numbers offer clear Latte rendering while retaining Lot/source semantics."
+    },
+    {
+      "changeId": "A06-5",
+      "vote": "accept",
+      "reason": "Year rails, compact title ledgers and CSS-only source styling make Journal a genuinely complete alternative."
+    },
+    {
+      "changeId": "A06-6",
+      "vote": "accept",
+      "reason": "Journal needs full state/theme coverage and same-build repeat comparisons after deliberate visual review."
+    },
+    {
+      "changeId": "A07-1",
+      "vote": "accept",
+      "reason": "A desktop rail creates a real fourth layout; it must collapse before tables become cramped and retain DOM reading order."
+    },
+    {
+      "changeId": "A07-2",
+      "vote": "accept",
+      "reason": "The compact Studio workspace uses existing content and vertical contests; test actual remaining panel width after the rail."
+    },
+    {
+      "changeId": "A07-3",
+      "vote": "accept",
+      "reason": "One rounded surface hierarchy is coherent across all routes, provided nesting does not restore baseline visual clutter."
+    },
+    {
+      "changeId": "A07-4",
+      "vote": "accept",
+      "reason": "Shared compact statistic band keeps Studio detail routes consistent with its dashboard while retaining every statistic."
+    },
+    {
+      "changeId": "A07-5",
+      "vote": "accept",
+      "reason": "Stable horizontal records and source-width reset are useful; retain at least 14px primary record content rather than 12px body."
+    },
+    {
+      "changeId": "A07-6",
+      "vote": "accept",
+      "reason": "Exact palettes and full-route testing are mandatory; small Latte labels use text/subtext1 instead of subtext0."
+    },
+    {
+      "changeId": "A08-1",
+      "vote": "accept",
+      "reason": "One component tree with four complete presentation contracts is the safest way to deliver all alternatives with equal functionality."
+    },
+    {
+      "changeId": "A08-2",
+      "vote": "accept",
+      "reason": "Deterministic prerender hydration and early preferences preserve an explicit historical SEO and theme contract."
+    },
+    {
+      "changeId": "A08-3",
+      "vote": "defer",
+      "reason": "Aggregation refactoring adds semantic risk without demonstrated performance need; deliver the frontend geometry and validate behavior first."
+    },
+    {
+      "changeId": "A08-4",
+      "vote": "accept",
+      "reason": "One semantic data-row tree prevents variant drift and container-sensitive sizing addresses the Studio narrow-panel risk."
+    },
+    {
+      "changeId": "A08-5",
+      "vote": "accept",
+      "reason": "Semantic parity, interaction states, direct nested routes and repeat captures are the strongest acceptance plan."
+    },
+    {
+      "changeId": "A09-1",
+      "vote": "accept",
+      "reason": "The 761px cliff is a credible regression boundary; use content-width rules and explicitly cover 760/761/768px."
+    },
+    {
+      "changeId": "A09-2",
+      "vote": "accept",
+      "reason": "Measured baseline preambles justify compact headers and metrics; primary controls should meet the stronger shared 44px rule."
+    },
+    {
+      "changeId": "A09-3",
+      "vote": "accept",
+      "reason": "Resetting source width and providing a named nonoverlapping target fixes both wasted width and poor usability."
+    },
+    {
+      "changeId": "A09-4",
+      "vote": "accept",
+      "reason": "A scoped clear-query recovery path is needed; match count is contextual and should not clutter idle home."
+    },
+    {
+      "changeId": "A09-5",
+      "vote": "accept",
+      "reason": "Parent-section state and intentional route focus support real navigation; filter typing must retain focus."
+    },
+    {
+      "changeId": "A09-6",
+      "vote": "accept",
+      "reason": "Theme-wide contrast and corrected person baseline routing make this essential QA evidence rather than cosmetic compliance."
+    },
+    {
+      "changeId": "A10-1",
+      "vote": "accept",
+      "reason": "Global home search and ranking scope are distinct behaviors; placing controls with what they affect prevents user confusion."
+    },
+    {
+      "changeId": "A10-2",
+      "vote": "accept",
+      "reason": "Separate clear-query and reset-all behavior provides predictable recovery while preserving ranks and selected scope."
+    },
+    {
+      "changeId": "A10-3",
+      "vote": "accept",
+      "reason": "Compact parent links support full drilldown/back flows; preserve modified clicks, native hashes and official-source destinations."
+    },
+    {
+      "changeId": "A10-4",
+      "vote": "accept",
+      "reason": "Clickable compact totals turn existing facts into useful navigation and reduce the mobile preamble."
+    },
+    {
+      "changeId": "A10-5",
+      "vote": "accept",
+      "reason": "Ruled edition rows improve scanability with unchanged ordering; add year jumps only for genuinely multi-year lists and native anchors."
+    },
+    {
+      "changeId": "A10-6",
+      "vote": "accept",
+      "reason": "Provenance is a core end-to-end journey; style its existing content, preserve source helpers and review expanded long URLs."
+    }
+  ],
+  "batches": [
+    {
+      "id": "ledger",
+      "name": "Ledger",
+      "score": 4,
+      "changeIds": [
+        "A03-1",
+        "A03-3",
+        "A03-5",
+        "A04-1",
+        "A04-2",
+        "A04-3",
+        "A04-4",
+        "A04-5",
+        "A04-6",
+        "A02-2",
+        "A02-3",
+        "A02-4",
+        "A08-1",
+        "A08-2",
+        "A08-4",
+        "A08-5",
+        "A09-1",
+        "A09-3",
+        "A09-6",
+        "A10-1",
+        "A10-2",
+        "A10-3",
+        "A10-4",
+        "A10-5",
+        "A10-6",
+        "A01-1",
+        "A01-2",
+        "A01-3",
+        "A01-4",
+        "A01-5",
+        "A02-1",
+        "A02-5",
+        "A02-6",
+        "A02-7"
+      ],
+      "home": "Compact top masthead, sans title, global search, linked three-cell totals; vertical competition index first in DOM, approximately 320px left column beside ranking on desktop, first on mobile. No duplicate entries/nominale chips.",
+      "rankings": "Flat ruled tables with 4px geometry, flexible name columns and tabular metrics; query toolbar above records and clear/reset beside relevant scope.",
+      "entities": "Short parent link, wrapping title, plain platform usernames, compact 2-3-column mobile statistics; compact top-three tables and existing ordered result groups.",
+      "contests": "Vertical home family index; year headings and compact board link rows; scoreboards use the same parent-link, title and metric strip pattern.",
+      "sources": "Existing native disclosures restyled with flat rows and readable wrapping metadata; preserve all copy, grouping, IDs, TODO and link destinations.",
+      "mobile": "Use labeled 44px navigation/theme/filter targets, 16px input text, compact horizontal page-colored ranking/result records, wrapping full names, year/contest retained even for one result, source width auto, and nonoverlapping discreet source targets. Place/score precede prize/medal; preserve stacked Lot destinations. Test 320/390/760/761/768/1024/1440, with actual table container width determining responsive layout.",
+      "risks": "No backend, generated data, ranking logic, resultsTableModel or dirty SourcesPage edits. Retain national/Baraj/Lot/international order, raw score/max, original ranks, true zero and GUEST rows, current source omission rules, lowercase searchable usernames, three-row top lists, SEO and direct-route hydration. Canonical palette values remain verbatim; small Latte text uses text/subtext1 and accents remain decorative where contrast is insufficient. Verify exact theme values, legacy migration and OS following. Capture all route families in both themes plus expanded Sources, filter/empty, username, top-list expansion and focus; manually inspect and compare a second identical capture. Use corrected /people/dedu-razvan-matei baseline. Lowest layout risk and strongest history fit; verify sidebar/index ordering is consistent for keyboard and visual readers. Blue accent text must meet actual Latte contrast."
+    },
+    {
+      "id": "editorial",
+      "name": "Journal",
+      "score": 2,
+      "changeIds": [
+        "A03-1",
+        "A03-3",
+        "A03-5",
+        "A04-1",
+        "A04-2",
+        "A04-3",
+        "A04-4",
+        "A04-5",
+        "A04-6",
+        "A02-2",
+        "A02-3",
+        "A02-4",
+        "A08-1",
+        "A08-2",
+        "A08-4",
+        "A08-5",
+        "A09-1",
+        "A09-3",
+        "A09-6",
+        "A10-1",
+        "A10-2",
+        "A10-3",
+        "A10-4",
+        "A10-5",
+        "A10-6",
+        "A06-1",
+        "A06-2",
+        "A06-3",
+        "A06-4",
+        "A06-5",
+        "A06-6"
+      ],
+      "home": "Open serif title and plain text masthead, global search and thin three-cell totals; ranking occupies 8/12 desktop width and distinct vertically listed family index occupies 4/12, both top aligned.",
+      "rankings": "Sentence-case sans headings, serif page titles, thin rules, tabular metrics and compact page-colored phone records; search and scope clearly associated.",
+      "entities": "Open serif identity title, parent link and plain usernames, then a short statistics ledger. Keep top-three sections and stage groups with flat ruled section headings.",
+      "contests": "Desktop edition pages use a narrow serif year rail and flexible board rows; phone years become full-width headings. Scoreboard titles and metadata use the same editorial hierarchy.",
+      "sources": "Native disclosure hierarchy becomes a reference index using serif family headings, sans entries and fine rules; the protected component content remains intact.",
+      "mobile": "Use labeled 44px navigation/theme/filter targets, 16px input text, compact horizontal page-colored ranking/result records, wrapping full names, year/contest retained even for one result, source width auto, and nonoverlapping discreet source targets. Place/score precede prize/medal; preserve stacked Lot destinations. Test 320/390/760/761/768/1024/1440, with actual table container width determining responsive layout.",
+      "risks": "No backend, generated data, ranking logic, resultsTableModel or dirty SourcesPage edits. Retain national/Baraj/Lot/international order, raw score/max, original ranks, true zero and GUEST rows, current source omission rules, lowercase searchable usernames, three-row top lists, SEO and direct-route hydration. Canonical palette values remain verbatim; small Latte text uses text/subtext1 and accents remain decorative where contrast is insufficient. Verify exact theme values, legacy migration and OS following. Capture all route families in both themes plus expanded Sources, filter/empty, username, top-list expansion and focus; manually inspect and compare a second identical capture. Use corrected /people/dedu-razvan-matei baseline. Serif long titles can add height; explicitly inspect Romanian diacritics and the longest school at 320px. Maintain 44px controls despite the original 40px suggestion."
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "score": 1,
+      "changeIds": [
+        "A03-1",
+        "A03-3",
+        "A03-5",
+        "A04-1",
+        "A04-2",
+        "A04-3",
+        "A04-4",
+        "A04-5",
+        "A04-6",
+        "A02-2",
+        "A02-3",
+        "A02-4",
+        "A08-1",
+        "A08-2",
+        "A08-4",
+        "A08-5",
+        "A09-1",
+        "A09-3",
+        "A09-6",
+        "A10-1",
+        "A10-2",
+        "A10-3",
+        "A10-4",
+        "A10-5",
+        "A10-6",
+        "A07-1",
+        "A07-2",
+        "A07-3",
+        "A07-4",
+        "A07-5",
+        "A07-6"
+      ],
+      "home": "At 1100px and above use a 208px navigation rail; compact workspace title, search, linked totals and a 1.7:1 ranking/vertical-contests grid. Below the threshold return to compact top navigation.",
+      "rankings": "Single rounded base panel on mantle canvas, shared toolbar and thin row rules; container-aware records prevent the rail or split home view from squeezing columns.",
+      "entities": "Rounded identity card with parent link, title, usernames and compact statistics band; nested top lists/results use dividers instead of repeated raised cards.",
+      "contests": "Vertically stacked edition sections with compact board links; scoreboards use the same header card, band and table styling as entities.",
+      "sources": "One rounded outer surface with restrained native disclosure rows, wrapping URL/source-ID metadata and unchanged provenance/disclaimer content.",
+      "mobile": "Use labeled 44px navigation/theme/filter targets, 16px input text, compact horizontal page-colored ranking/result records, wrapping full names, year/contest retained even for one result, source width auto, and nonoverlapping discreet source targets. Place/score precede prize/medal; preserve stacked Lot destinations. Test 320/390/760/761/768/1024/1440, with actual table container width determining responsive layout.",
+      "risks": "No backend, generated data, ranking logic, resultsTableModel or dirty SourcesPage edits. Retain national/Baraj/Lot/international order, raw score/max, original ranks, true zero and GUEST rows, current source omission rules, lowercase searchable usernames, three-row top lists, SEO and direct-route hydration. Canonical palette values remain verbatim; small Latte text uses text/subtext1 and accents remain decorative where contrast is insufficient. Verify exact theme values, legacy migration and OS following. Capture all route families in both themes plus expanded Sources, filter/empty, username, top-list expansion and focus; manually inspect and compare a second identical capture. Use corrected /people/dedu-razvan-matei baseline. Highest regression risk due to rail and nested width; explicitly test 1099/1100px, sidebar focus and footer placement, and use at least 14px primary record text."
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "score": 3,
+      "changeIds": [
+        "A03-1",
+        "A03-3",
+        "A03-5",
+        "A04-1",
+        "A04-2",
+        "A04-3",
+        "A04-4",
+        "A04-5",
+        "A04-6",
+        "A02-2",
+        "A02-3",
+        "A02-4",
+        "A08-1",
+        "A08-2",
+        "A08-4",
+        "A08-5",
+        "A09-1",
+        "A09-3",
+        "A09-6",
+        "A10-1",
+        "A10-2",
+        "A10-3",
+        "A10-4",
+        "A10-5",
+        "A10-6",
+        "A05-1",
+        "A05-2",
+        "A05-3",
+        "A05-4",
+        "A05-5",
+        "A05-6"
+      ],
+      "home": "Compact square masthead and 24-32px title; short totals strip, search-first controls and top-aligned ranking/vertical-contest columns with no decorative grid or shadows.",
+      "rankings": "Monospace labels and tabular numbers with system-sans names; single thin record rules, fixed compact numeric ranges and flexible identity columns.",
+      "entities": "Square open title block, parent link, plain usernames and compact wrapping metric strip; stacked Lot target/value columns align consistently across result groups.",
+      "contests": "Ruled family index and edition rows, compact scoreboard masthead, same type scale and square controls throughout canonical drilldowns.",
+      "sources": "Thin dividers and mono identifier details around existing native disclosure content; readable body copy and unchanged official/provenance links.",
+      "mobile": "Use labeled 44px navigation/theme/filter targets, 16px input text, compact horizontal page-colored ranking/result records, wrapping full names, year/contest retained even for one result, source width auto, and nonoverlapping discreet source targets. Place/score precede prize/medal; preserve stacked Lot destinations. Test 320/390/760/761/768/1024/1440, with actual table container width determining responsive layout.",
+      "risks": "No backend, generated data, ranking logic, resultsTableModel or dirty SourcesPage edits. Retain national/Baraj/Lot/international order, raw score/max, original ranks, true zero and GUEST rows, current source omission rules, lowercase searchable usernames, three-row top lists, SEO and direct-route hydration. Canonical palette values remain verbatim; small Latte text uses text/subtext1 and accents remain decorative where contrast is insufficient. Verify exact theme values, legacy migration and OS following. Capture all route families in both themes plus expanded Sources, filter/empty, username, top-list expansion and focus; manually inspect and compare a second identical capture. Use corrected /people/dedu-razvan-matei baseline. Keep terminal density readable instead of reproducing tiny baseline metadata. Green remains an accent; small Latte green text is replaced by canonical text/subtext1."
+    }
+  ],
+  "sharedChangeIds": [
+    "A03-1",
+    "A03-3",
+    "A03-5",
+    "A04-1",
+    "A04-2",
+    "A04-3",
+    "A04-4",
+    "A04-5",
+    "A04-6",
+    "A02-2",
+    "A02-3",
+    "A02-4",
+    "A08-1",
+    "A08-2",
+    "A08-4",
+    "A08-5",
+    "A09-1",
+    "A09-3",
+    "A09-6",
+    "A10-1",
+    "A10-2",
+    "A10-3",
+    "A10-4",
+    "A10-5",
+    "A10-6"
+  ]
+}
