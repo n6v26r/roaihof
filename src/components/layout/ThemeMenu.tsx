@@ -128,7 +128,7 @@ export function ThemeMenu() {
             <button type="button" aria-label="Yes, I prefer New" aria-pressed={result?.vote === 'up'} disabled={loading || saving || !result} onClick={() => void vote('up')}><ThumbsUp size={18} aria-hidden="true" /><span>Yes</span></button>
             <button type="button" aria-label="No, I prefer Classic" aria-pressed={result?.vote === 'down'} disabled={loading || saving || !result} onClick={() => void vote('down')}><ThumbsDown size={18} aria-hidden="true" /><span>No</span></button>
           </div>
-          <p className="theme-vote-status" role="status">{loading ? 'Loading votes…' : message || (result?.vote ? 'Your vote is saved. You can change it.' : 'One vote per browser. You can change it.')}</p>
+          <p className="theme-vote-status" role="status">{loading ? 'Loading votes…' : message}</p>
           {failed ? <button className="theme-vote-retry" type="button" disabled={loading || saving} onClick={() => void loadVotes()}>Try again</button> : null}
         </div>
       </div> : null}
